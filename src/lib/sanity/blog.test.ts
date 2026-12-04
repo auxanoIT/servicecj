@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { evaluate, parse } from "groq-js";
-import { blogClustersQuery, clusterArticlesQuery } from "./blog";
+import { blogClustersQuery, clusterArticlesQuery, resourceArticlesQuery } from "./blog";
 import { guideArticleQuery } from "./queries";
 import { blogClusters } from "../../data/blog-clusters";
 import { serviceGroups } from "../../data/business";
@@ -35,4 +35,12 @@ test("direct article queries hide drafts and future content and resolve cluster/
   for (const hidden of [{ ...article, _id: "drafts.only" }, { ...article, publishedAt: "2027-01-01T10:00:00Z" }, { ...article, body: [] }]) {
     assert.equal(await query(guideArticleQuery, [cluster, hidden], { slug: article.slug.current }), null);
   }
+});
+
+test("resource library returns more than twelve published articles with topic and service fields", async () => {
+  const published = Array.from({ length: 18 }, (_, index) => ({ ...article, _id: `article-${index}`, slug: { current: `computer-guide-${index}` } }));
+  const docs = [cluster, ...published, { ...article, _id: "drafts.hidden" }, { ...article, _id: "future", publishedAt: "2027-01-01T10:00:00Z" }, { ...article, _id: "empty", body: [] }, { ...article, _id: "hidden", indexStatus: "noindex" }];
+  const result = await query(resourceArticlesQuery, docs);
+  assert.equal(result.length, 18);
+  assert.ok(result.every((item: { topicSlug: string; services: string[] }) => item.topicSlug === "computer-buying" && item.services.includes("equipment-supply")));
 });
