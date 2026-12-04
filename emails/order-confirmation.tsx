@@ -26,13 +26,13 @@ export default function OrderConfirmationEmail({
   return (
     <Html>
       <Head />
-      <Preview>Your ITShop rental request has been received</Preview>
+      <Preview>Your Service Centre NG rental request has been received</Preview>
       <Body style={{ backgroundColor: "#f7faf8", color: "#111812", fontFamily: "Arial, sans-serif" }}>
         <Container style={{ margin: "0 auto", maxWidth: 560, padding: "32px 20px" }}>
           <Heading style={{ color: "#087443", fontSize: 24 }}>Rental request received</Heading>
           <Text>Hello {name},</Text>
           <Text>
-            Your rental request <strong>{reference}</strong> has been received by ITShop Equipment
+            Your rental request <strong>{reference}</strong> has been received by Service Centre NG Equipment
             Leasing.
           </Text>
           <Section style={{ border: "1px solid #d9e2dc", borderRadius: 8, padding: 16 }}>

@@ -15,21 +15,21 @@
 .panel { position: absolute; bottom: 22px; left: 20px; right: 20px; padding: 22px 20px; border-radius: 9px; background: #fff; box-shadow: 0 5px 20px #08234a12; }
 .title { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
 .title h3 { font-size: 18px; font-weight: 700; line-height: 1.3; }
-.title svg { flex-shrink: 0; transition: transform 250ms ease; color: #0075ed; }
+.title svg { flex-shrink: 0; transition: transform 250ms ease; color: #006cdb; }
 .description { display: grid; grid-template-rows: 0fr; opacity: 0; transition: grid-template-rows 350ms ease, opacity 250ms ease; }
 .description > div { overflow: hidden; }
 .description p { padding-top: 12px; color: #506177; font-size: 14px; line-height: 1.6; }
 .card:hover .image, .card:focus-visible .image { transform: scale(1.04); }
 .card:hover .description, .card:focus-visible .description { grid-template-rows: 1fr; opacity: 1; }
 .card:hover .title svg, .card:focus-visible .title svg { transform: translateX(3px); }
-.card:focus-visible, .arrows button:focus-visible { outline: 3px solid #0075ed; outline-offset: 3px; }
+.card:focus-visible, .arrows button:focus-visible { outline: 3px solid #006cdb; outline-offset: 3px; }
 .controls { display: flex; align-items: center; gap: 24px; margin-top: 28px; }
 .arrows { display: flex; gap: 8px; }
 .arrows button { width: 38px; height: 38px; border: 1px solid #dce5ef; border-radius: 8px; background: #fff; color: #08234a; display: grid; place-items: center; cursor: pointer; transition: background 180ms ease; }
 .arrows button:hover:not(:disabled) { background: #edf5fe; }
 .arrows button:disabled { opacity: .3; cursor: default; }
 .track { position: relative; flex: 1; height: 3px; border-radius: 5px; background: #e4ebf2; overflow: hidden; }
-.track span { position: absolute; height: 100%; background: #0075ed; border-radius: inherit; }
+.track span { position: absolute; height: 100%; background: #006cdb; border-radius: inherit; }
 @media (max-width: 900px) {
   .card { flex-basis: calc((100% - 24px) / 2.25); height: 440px; }
   .panel { left: 16px; right: 16px; padding: 20px 16px; }

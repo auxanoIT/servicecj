@@ -1,6 +1,6 @@
 import type { LaunchProduct } from "@/lib/catalog";
 
-const storageKey = "itshop:recently-viewed-products";
+const storageKey = "service-centre:recently-viewed-products";
 const maxItems = 6;
 
 function serializeForInlineScript(value: unknown) {
@@ -27,8 +27,8 @@ export function RecentlyViewedTracker({ product }: { product: LaunchProduct }) {
         const next = [item, ...current.filter((entry) => entry && entry.id !== item.id)].slice(0, ${maxItems});
         const value = JSON.stringify(next);
         window.localStorage.setItem(key, value);
-        document.cookie = "itshop_recently_viewed=" + encodeURIComponent(value) + "; path=/; max-age=2592000; SameSite=Lax";
-        window.dispatchEvent(new Event("itshop-recently-viewed"));
+        document.cookie = "service-centre_recently_viewed=" + encodeURIComponent(value) + "; path=/; max-age=2592000; SameSite=Lax";
+        window.dispatchEvent(new Event("service-centre-recently-viewed"));
       } catch {}
     })();
   `;

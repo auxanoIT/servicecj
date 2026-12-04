@@ -34,11 +34,11 @@
 .description { margin: 22px auto 0; max-width: 650px; font-size: 18px; line-height: 1.7; color: #41536c; }
 .actions { display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap; margin-top: 28px; }
 .primary, .secondary { display: inline-flex; min-height: 48px; justify-content: center; align-items: center; gap: 10px; font-size: 15px; font-weight: 600; text-decoration: none; }
-.primary { background: #0075ed; color: #fff; border-radius: 6px; padding: 12px 23px; transition: background-color 150ms; }
+.primary { background: #006cdb; color: #fff; border-radius: 6px; padding: 12px 23px; transition: background-color 150ms; }
 .primary:hover { background: #005fc4; }
 .secondary { color: #08234a; }
 .secondary:hover { color: #0066ce; }
-.section a:focus-visible, .pause:focus-visible { outline: 3px solid #0075ed; outline-offset: 4px; }
+.section a:focus-visible, .pause:focus-visible { outline: 3px solid #006cdb; outline-offset: 4px; }
 
 @keyframes showcaseDrift {
   from { transform: translate3d(0, 0, 0); }

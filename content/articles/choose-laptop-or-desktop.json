@@ -1,0 +1,1012 @@
+{
+  "expectedRevision": "3ebff7c3-abb5-4e19-bea9-84955a104721",
+  "title": "How to choose a laptop or desktop for your needs",
+  "slug": {
+    "_type": "slug",
+    "current": "how-to-choose-a-laptop-or-desktop-for-your-needs"
+  },
+  "excerpt": "Start with your everyday tasks, compare laptop and desktop setups, and check the specifications, condition and costs before you choose.",
+  "quickAnswer": "Choose around your everyday tasks, where you will work and your total budget. A laptop is usually more convenient when you move between locations; a desktop can suit a fixed workspace. Check the exact specifications, software compatibility, condition and included support before buying.",
+  "articleRole": "pillar",
+  "topicCluster": {
+    "_type": "reference",
+    "_ref": "cluster-buying-computers"
+  },
+  "services": [
+    "equipment-supply"
+  ],
+  "industries": [
+    "individuals",
+    "businesses",
+    "education"
+  ],
+  "author": "Service Centre NG Team",
+  "authorProfile": {
+    "_type": "reference",
+    "_ref": "author-service-centre-team"
+  },
+  "primaryKeyword": "how to choose a laptop or desktop",
+  "metaTitle": "How to Choose a Laptop or Desktop | Service Centre NG",
+  "metaDescription": "Choose a laptop or desktop around your tasks, budget and workspace. Compare specifications, check pre-owned computers and prepare a clear buying brief.",
+  "indexStatus": "index",
+  "editorialStatus": "review",
+  "editorialBrief": "Completed pillar draft for editorial review. Natural, practical buying advice; suggested memory and storage sizes are starting points, not universal requirements. Technical references checked 4 December 2026: Microsoft Windows 11 requirements and Windows 10 lifecycle guidance; Intel laptop/desktop comparison; Adobe Photoshop requirements. No stock, pricing, warranty length or performance guarantees are asserted. Review the draft, add the intended publication date and publish in Sanity when approved.",
+  "body": [
+    {
+      "_type": "block",
+      "_key": "buying-1",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-1-s0",
+          "text": "You might be replacing a laptop that has become painfully slow. Or buying your first computer for school, work or a business. Either way, it helps to know what you need before comparing the models on offer.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-2",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-2-s0",
+          "text": "A good choice should suit the work you do, the places you work and the amount you can comfortably spend. Here’s how to narrow the options without getting lost in the specifications.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-3",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-3-s0",
+          "text": "Start with an ordinary working day",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-4",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-4-s0",
+          "text": "Write down the things you expect to do most often: documents, spreadsheets, online classes, video calls, accounting software, design work or games. Be specific about the applications. “Office work” can mean a few emails or large spreadsheets running alongside several other tools.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-5",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-5-s0",
+          "text": "Think about what stays open together, too. A browser, video meeting, presentation and spreadsheet all competing for resources is a different workload from one document at a time.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-6",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "buying-6-link0",
+          "href": "https://helpx.adobe.com/photoshop/desktop/get-started/technical-requirements-installation/adobe-photoshop-on-desktop-technical-requirements.html"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-6-s0",
+          "text": "If you use specialist software, check its current recommended system requirements before you shortlist a computer. The version matters. Adobe, for example, publishes separate ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "buying-6-s1",
+          "text": "Photoshop hardware requirements",
+          "marks": [
+            "buying-6-link0"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "buying-6-s2",
+          "text": ", including memory, graphics and operating-system requirements.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-7",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-7-s0",
+          "text": "Laptop or desktop: where will you use it?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-8",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-8-s0",
+          "text": "A laptop makes sense when your work moves with you",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-9",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-9-s0",
+          "text": "If you carry your computer to class, meetings or different work locations, a laptop is usually the more convenient starting point. Its screen, keyboard and battery are built in. You can also discuss an external monitor and keyboard if you spend long hours at a desk.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-10",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-10-s0",
+          "text": "Pay attention to the weight of the laptop and charger together. With a pre-owned machine, ask about the battery’s condition rather than relying on a runtime quoted for the model when it was new.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-11",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-11-s0",
+          "text": "A desktop is worth considering for a regular workstation",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-12",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-12-s0",
+          "text": "For a reception desk, home office, computer lab or other fixed workspace, a desktop may suit the job well. Many tower systems offer room for component changes, although compact PCs and all-in-one models can be more limited. Check the exact model before assuming you can upgrade it later.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-13",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "buying-13-link0",
+          "href": "https://www.intel.com/content/www/us/en/gaming/resources/gaming-laptop-vs-desktop.html"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-13-s0",
+          "text": "Compare the complete setup: system unit, monitor, keyboard, mouse and any Wi-Fi adapter or other accessories you need. A desktop price that excludes these items is not directly comparable with a laptop package that includes them. ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "buying-13-s1",
+          "text": "Intel’s laptop-versus-desktop comparison",
+          "marks": [
+            "buying-13-link0"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "buying-13-s2",
+          "text": " explains the practical differences in portability and upgrade options.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-14",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-14-s0",
+          "text": "Understand the specifications that affect your work",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-15",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-15-s0",
+          "text": "Processor: ask for the full model",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-16",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-16-s0",
+          "text": "A listing that says only “Core i5” or “Ryzen 5” leaves out useful information. Ask for the full processor model and the computer’s exact model number. The processor’s age, design and the complete system matter when comparing performance and software compatibility.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-17",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-17-s0",
+          "text": "For everyday documents and browsing, a suitable mainstream processor may be enough. For demanding applications, use the software requirements and relevant performance information to compare the actual machines being offered.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-18",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-18-s0",
+          "text": "RAM: leave room for the way you multitask",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-19",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-19-s0",
+          "text": "RAM is the working memory used by applications while they are open. As shopping starting points, 8GB may suit lighter everyday use; 16GB gives more room for office multitasking. Heavier creative work, large datasets or virtual machines may call for 32GB or more, depending on the software and workload. These are practical starting points, not a promise that one configuration will suit every user.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-20",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-20-s0",
+          "text": "Ask whether the RAM can be upgraded and what the model supports. Some computers have memory fixed to the board, while others have accessible slots. An upgrade plan is only useful if the device supports it.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-21",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-21-s0",
+          "text": "Storage: look for an SSD and enough space for your files",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-22",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-22-s0",
+          "text": "An SSD is generally a sensible choice for the operating system and applications. Consider your files as well: a light document-based setup might work with 256GB, while 512GB offers more room. Large photo collections, video projects and other substantial files can justify more storage.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-23",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-23-s0",
+          "text": "Remember that some capacity is used by the operating system and installed software. Ask what storage is included, whether it can be changed, and how you will back up important files. Extra storage on its own is not a backup.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-24",
+      "style": "h3",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-24-s0",
+          "text": "Graphics: choose around the applications",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-25",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-25-s0",
+          "text": "You do not need to choose a computer because it has a dedicated graphics card if your work does not call for one. For games, video editing, 3D work and some design applications, check the required GPU features and memory. A general claim that a computer is “good for graphics” is not enough to establish suitability.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-26",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-26-s0",
+          "text": "Try the things you will use every day",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-27",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-27-s0",
+          "text": "The screen and keyboard deserve attention alongside the processor. Read some text, type a paragraph and check whether the display is comfortable at the distance you normally sit. A Full HD screen is a useful comparison point for many everyday setups, but size, brightness and viewing comfort matter too.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-28",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-28-s0",
+          "text": "Check the connections you actually need. That might include a monitor, projector, printer, wired network, headset or external drive. Ask whether the particular ports support your intended accessories, including charging or display output where relevant.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-29",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-29-s0",
+          "text": "If video meetings are part of your routine, test the webcam, microphone and speakers. For a desktop, confirm which of these are built into the package and which need to be added.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-30",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-30-s0",
+          "text": "New or pre-owned? Check the individual computer",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-31",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-31-s0",
+          "text": "A pre-owned computer can be worth considering when its condition, specifications and price fit your needs. A new machine can also be the right choice. Compare the actual equipment and terms offered rather than treating either label as a complete description.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-32",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-32-s0",
+          "text": "Before accepting a pre-owned computer, ask to check:",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-33",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-33-s0",
+          "text": "The screen, hinges, casing, keyboard and touchpad for damage or faults.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "buying-34",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-34-s0",
+          "text": "The battery condition, charger and charging port on a laptop.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "buying-35",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-35-s0",
+          "text": "Wi-Fi, audio, camera and the ports you intend to use.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "buying-36",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-36-s0",
+          "text": "The installed processor, RAM and storage against the quotation.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "buying-37",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-37-s0",
+          "text": "That the machine can be set up for you without an undisclosed password or organisation-management restriction.",
+          "marks": []
+        }
+      ],
+      "listItem": "bullet",
+      "level": 1
+    },
+    {
+      "_type": "block",
+      "_key": "buying-38",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-38-s0",
+          "text": "Ask what has been tested or replaced, what is included and what happens if a fault is found. Get the applicable warranty, exclusions and after-sales arrangements in writing. Terms can differ between products and suppliers.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-39",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-39-s0",
+          "text": "Check the operating system before you pay",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-40",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "buying-40-link0",
+          "href": "https://learn.microsoft.com/en-us/windows/whats-new/windows-11-requirements"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-40-s0",
+          "text": "Choose a computer that supports the operating system and applications you intend to use. For a Windows purchase, ask for confirmation that the exact hardware meets ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "buying-40-s1",
+          "text": "Microsoft’s Windows 11 requirements",
+          "marks": [
+            "buying-40-link0"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "buying-40-s2",
+          "text": ", including the supported processor, TPM 2.0 and Secure Boot capability. Seeing Windows 11 installed is not, by itself, confirmation of official hardware eligibility.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-41",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "buying-41-link0",
+          "href": "https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-10-support-has-ended-on-october-14-2025"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-41-s0",
+          "text": "Standard Windows 10 support ended on 14 October 2025. If a computer is offered with Windows 10, clarify the plan for a supported operating system or an applicable extended-support arrangement before buying. See ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "buying-41-s1",
+          "text": "Microsoft’s Windows 10 support guidance",
+          "marks": [
+            "buying-41-link0"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "buying-41-s2",
+          "text": " for the available routes.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-42",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-42-s0",
+          "text": "If you are considering another operating system or processor platform, check the exact applications, licences and connected devices you need. Resolve compatibility questions before making the purchase.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-43",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-43-s0",
+          "text": "Budget for the whole setup",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-44",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-44-s0",
+          "text": "Leave room for the items that make the computer useful to you: legitimate software, accessories, delivery and any installation or configuration you need. For a desktop, include the monitor and peripherals. For a laptop, confirm the correct charger is part of the offer.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-45",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-45-s0",
+          "text": "Think about power and connectivity in your workspace. A laptop battery can keep the computer running through a short power interruption, but your router may need its own backup. If you plan to use a UPS or another backup source for a desktop setup, ask your supplier to size the backup for the equipment you plan to connect.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-46",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-46-s0",
+          "text": "For a team or school, list the different roles before buying several identical machines. Someone preparing documents may have different requirements from a designer or a staff member running specialist software.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-47",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-47-s0",
+          "text": "Bring a short brief when you ask for a quote",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-48",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-48-s0",
+          "text": "You do not need to arrive with a finished specification. A description like this gives a supplier something useful to work with:",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-49",
+      "style": "blockquote",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-49-s0",
+          "text": "I use spreadsheets, browser-based tools and video meetings. I work at home and take the computer out twice a week. I need it to connect to a monitor. I’m open to new or pre-owned options within my budget.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-50",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-50-s0",
+          "text": "Add your budget, quantity, location and preferred timeline. If you have a particular application or accessory, name it. Then ask for the exact model, specifications, condition, included items and warranty terms in the quotation.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-51",
+      "style": "normal",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-51-s0",
+          "text": "The aim is a computer you can use comfortably for the work in front of you, with a clear understanding of what you are buying.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-52",
+      "style": "h2",
+      "markDefs": [],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-52-s0",
+          "text": "Need a hand with your shortlist?",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-53",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "buying-53-link0",
+          "href": "/services/equipment-supply"
+        },
+        {
+          "_type": "link",
+          "_key": "buying-53-link1",
+          "href": "/services/repairs-maintenance"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-53-s0",
+          "text": "At Service Centre NG, we can discuss ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "buying-53-s1",
+          "text": "new and pre-owned laptops and desktops",
+          "marks": [
+            "buying-53-link0"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "buying-53-s2",
+          "text": " around your tasks and budget. If you already own a computer, you can also ask whether a ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "buying-53-s3",
+          "text": "compatible repair or upgrade",
+          "marks": [
+            "buying-53-link1"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "buying-53-s4",
+          "text": " is worth considering before replacing it.",
+          "marks": []
+        }
+      ]
+    },
+    {
+      "_type": "block",
+      "_key": "buying-54",
+      "style": "normal",
+      "markDefs": [
+        {
+          "_type": "link",
+          "_key": "buying-54-link0",
+          "href": "/contact?request=laptop-desktop-buying-guide"
+        },
+        {
+          "_type": "link",
+          "_key": "buying-54-link1",
+          "href": "tel:+2348064600743"
+        }
+      ],
+      "children": [
+        {
+          "_type": "span",
+          "_key": "buying-54-s0",
+          "text": "Send us your requirements",
+          "marks": [
+            "buying-54-link0"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "buying-54-s1",
+          "text": ", or call ",
+          "marks": []
+        },
+        {
+          "_type": "span",
+          "_key": "buying-54-s2",
+          "text": "0806 460 0743",
+          "marks": [
+            "buying-54-link1"
+          ]
+        },
+        {
+          "_type": "span",
+          "_key": "buying-54-s3",
+          "text": ". Tell us what you need the computer to do, and we’ll talk you through suitable options, availability and the next step.",
+          "marks": []
+        }
+      ]
+    }
+  ],
+  "relatedPages": [
+    {
+      "_key": "computer-sales",
+      "_type": "object",
+      "label": "Laptop & Desktop Sales",
+      "href": "/services/equipment-supply"
+    },
+    {
+      "_key": "repairs",
+      "_type": "object",
+      "label": "Computer Repairs & Upgrades",
+      "href": "/services/repairs-maintenance"
+    },
+    {
+      "_key": "quote",
+      "_type": "object",
+      "label": "Discuss your computer requirements",
+      "href": "/contact?request=laptop-desktop-buying-guide"
+    }
+  ],
+  "faqs": [
+    {
+      "_key": "buying-faq-0",
+      "_type": "object",
+      "question": "Should I buy a laptop or a desktop?",
+      "answer": "A laptop is usually more convenient if you move between home, work, classes or meetings. A desktop can suit a regular workstation. Compare the complete setup, including accessories, power arrangements and the applications you need."
+    },
+    {
+      "_key": "buying-faq-1",
+      "_type": "object",
+      "question": "Is 8GB RAM enough, or should I choose 16GB?",
+      "answer": "8GB may suit lighter everyday tasks. 16GB provides more room for multitasking, while demanding applications may need more. Check the software requirements and whether the specific computer supports a later memory upgrade."
+    },
+    {
+      "_key": "buying-faq-2",
+      "_type": "object",
+      "question": "Is a Core i7 always a better choice than a Core i5?",
+      "answer": "The family label alone is not enough to compare computers. Ask for the full processor model, its generation and the complete system specifications. Match those details to your applications and budget."
+    },
+    {
+      "_key": "buying-faq-3",
+      "_type": "object",
+      "question": "Is a pre-owned computer worth considering?",
+      "answer": "It can be, provided the condition, specifications and terms suit your needs. Check the actual device, battery where applicable, included charger, software compatibility, warranty coverage and after-sales arrangements before deciding."
+    },
+    {
+      "_key": "buying-faq-4",
+      "_type": "object",
+      "question": "Do I need a dedicated graphics card?",
+      "answer": "It depends on your applications. Many everyday tasks do not call for a dedicated graphics card, while certain games, creative tools and technical applications have specific GPU requirements. Check the requirements for the software version you plan to use."
+    },
+    {
+      "_key": "buying-faq-5",
+      "_type": "object",
+      "question": "What should I send when requesting a computer quote?",
+      "answer": "Share your main tasks, application names, budget, quantity, location and preferred timeline. Say whether you need to carry the computer, connect accessories or consider pre-owned options. Ask for the exact model, specifications and included items in the quote."
+    }
+  ]
+}

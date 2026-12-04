@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import { getSiteUrl } from "@/lib/utils";
+import { site, canonicalUrl, isSiteIndexable } from "@/lib/site-config";
 
 type SeoOptions = {
   title: string;
@@ -21,8 +22,8 @@ export function buildMetadata({
   openGraphType = "website",
   publishedTime
 }: SeoOptions): Metadata {
-  const siteUrl = "https://servicecentre.ng";
-  const canonical = new URL(path, siteUrl).toString();
+  const siteUrl = site.url;
+  const canonical = canonicalUrl(path);
   const ogImage = image
     ? new URL(image, siteUrl).toString()
     : new URL("/opengraph-image", siteUrl).toString();
@@ -34,13 +35,13 @@ export function buildMetadata({
     alternates: {
       canonical
     },
-    robots: (noIndex || process.env.SITE_INDEXABLE !== "true") ? { index: false, follow: false } : { index: true, follow: true },
+    robots: (noIndex || !isSiteIndexable()) ? { index: false, follow: true } : { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 } },
     openGraph: {
       title,
       description,
       url: canonical,
       siteName: "Service Centre NG Limited",
-      images: [{ url: ogImage, width: 1200, height: 630 }],
+      images: [{ url: ogImage, alt: title, ...(!image ? { width: 1200, height: 630 } : {}) }],
       locale: "en_NG",
       ...(openGraphType === "article"
         ? { type: "article" as const, ...(publishedTime ? { publishedTime } : {}) }
@@ -55,8 +56,8 @@ export function buildMetadata({
   };
 }
 
-export function organizationJsonLd(){const siteUrl='https://servicecentre.ng';return {'@context':'https://schema.org','@type':'Organization','@id':siteUrl+'/#organization',name:'Service Centre NG Limited',url:siteUrl,logo:new URL('/brand/service-centre-refined-v1.png',siteUrl).toString(),email:'info@servicecentre.com.ng',telephone:'+2348064600743',address:{'@type':'PostalAddress',streetAddress:'Plot 131, Block B, 2nd Floor, Suite 17, Alausa Shopping Mall, Obafemi Awolowo Way',addressLocality:'Ikeja',addressRegion:'Lagos',addressCountry:'NG'},areaServed:'Nigeria',contactPoint:{'@type':'ContactPoint',contactType:'sales and technical support',email:'info@servicecentre.com.ng',telephone:'+2348064600743',areaServed:'NG'}}}
-export function websiteJsonLd(){return {'@context':'https://schema.org','@type':'WebSite','@id':'https://servicecentre.ng/#website',name:'Service Centre NG Limited',url:'https://servicecentre.ng',inLanguage:'en-NG',publisher:{'@id':'https://servicecentre.ng/#organization'}}}
+export function organizationJsonLd(){const siteUrl='https://servicecentre.com.ng';return {'@context':'https://schema.org','@type':['Organization','ComputerStore'],'@id':siteUrl+'/#organization',name:'Service Centre NG Limited',url:siteUrl,logo:new URL('/brand/service-centre-refined-v1.png',siteUrl).toString(),email:'info@servicecentre.com.ng',telephone:'+2348064600743',address:{'@type':'PostalAddress',streetAddress:'Plot 131, Block B, 2nd Floor, Suite 17, Alausa Shopping Mall, Obafemi Awolowo Way',addressLocality:'Ikeja',addressRegion:'Lagos',addressCountry:'NG'},areaServed:'Nigeria',contactPoint:{'@type':'ContactPoint',contactType:'sales and technical support',email:'info@servicecentre.com.ng',telephone:'+2348064600743',areaServed:'NG'}}}
+export function websiteJsonLd(){return {'@context':'https://schema.org','@type':'WebSite','@id':'https://servicecentre.com.ng/#website',name:'Service Centre NG Limited',url:'https://servicecentre.com.ng',inLanguage:'en-NG',publisher:{'@id':'https://servicecentre.com.ng/#organization'}}}
 
 export function productJsonLd(product: {
   name: string;
@@ -81,7 +82,7 @@ export function productJsonLd(product: {
     sku: product.slug,
     brand: {
       "@type": "Brand",
-      name: product.specs?.brand || "ITShop"
+      name: product.specs?.brand || "Service Centre NG"
     },
     offers: {
       "@type": "Offer",
@@ -111,7 +112,7 @@ export function articleJsonLd(article: {
   publishedAt?: string;
   image?: string;
 }) {
-  const siteUrl = getSiteUrl();
+  const siteUrl = site.url;
   const url = new URL(article.path, siteUrl).toString();
 
   return {
@@ -125,9 +126,9 @@ export function articleJsonLd(article: {
     ...(article.image ? { image: new URL(article.image, siteUrl).toString() } : {}),
     ...(article.publishedAt ? { datePublished: article.publishedAt } : {}),
     author:
-      article.author && article.author !== "ITShop Team"
+      article.author && article.author !== "Service Centre NG Team"
         ? { "@type": "Person", name: article.author }
-        : { "@type": "Organization", name: "ITShop Team", url: siteUrl },
+        : { "@type": "Organization", name: "Service Centre NG Team", url: siteUrl },
     publisher: {
       "@type": "Organization",
       "@id": `${siteUrl}/#organization`,
@@ -164,7 +165,11 @@ export function breadcrumbJsonLd(items: Array<{ name: string; href: string }>) {
       "@type": "ListItem",
       position: index + 1,
       name: item.name,
-      item: new URL(item.href, getSiteUrl()).toString()
+      item: canonicalUrl(item.href)
     }))
   };
+}
+
+export function serviceJsonLd(service: { title: string; description: string; path: string; image?: string }) {
+  return { "@context": "https://schema.org", "@type": "Service", "@id": `${canonicalUrl(service.path)}#service`, name: service.title, serviceType: service.title, description: service.description, url: canonicalUrl(service.path), provider: { "@id": `${site.url}/#organization` }, areaServed: { "@type": "Country", name: "Nigeria" }, ...(service.image ? { image: canonicalUrl(service.image) } : {}) };
 }

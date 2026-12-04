@@ -1,4 +1,5 @@
 import { publishedGuideFilter, indexableGuideFilter } from "./publication";
+import { optimiseSanityImageUrl } from "../site-config";
 import { getSanityClient } from "@/lib/sanity/client";
 import type { SeoLandingPage } from "@/lib/catalog";
 import type { PolicyPageContent } from "@/lib/policies";
@@ -24,6 +25,7 @@ type SanitySeoLandingPage = {
 };
 
 export type SanityGuideArticle = {
+  updatedAt?: string;
   quickAnswer?: string; metaTitle?: string; metaDescription?: string; indexStatus?: string;
   services?: string[]; industries?: string[];
   topicCluster?: { title: string; slug: string };
@@ -346,7 +348,7 @@ export const guideArticleQuery = `*[
     ${publishedGuideFilter}
     && slug.current == $slug
   ][0]{
-    title,
+    title, "updatedAt": _updatedAt,
     "slug": slug.current,
     excerpt,
     body[]{
@@ -373,6 +375,7 @@ export async function getGuideArticleFromSanity(slug: string) {
 
 
   let guide: {
+    updatedAt?: string;
     quickAnswer?: string; metaTitle?: string; metaDescription?: string; indexStatus?: string;
     services?: string[]; industries?: string[]; topicCluster?: { title: string; slug: string }; coverImage?: { url: string; alt?: string };
     title?: string;
@@ -400,13 +403,14 @@ export async function getGuideArticleFromSanity(slug: string) {
   if (!guide?.title || !guide.slug || !guide.excerpt) return null;
 
   return {
+    updatedAt: guide.updatedAt,
     title: guide.title,
     slug: guide.slug,
     excerpt: guide.excerpt,
-    body: guide.body ?? [],
+    body: (guide.body ?? []).map(block => block._type === "image" ? { ...block, url: optimiseSanityImageUrl((block as SanityGuideImage).url)! } : block),
     primaryKeyword: guide.primaryKeyword,
     quickAnswer: guide.quickAnswer, metaTitle: guide.metaTitle, metaDescription: guide.metaDescription, indexStatus: guide.indexStatus,
-    services: guide.services, industries: guide.industries, topicCluster: guide.topicCluster, coverImage: guide.coverImage,
+    services: guide.services, industries: guide.industries, topicCluster: guide.topicCluster, coverImage: guide.coverImage?.url ? { ...guide.coverImage, url: optimiseSanityImageUrl(guide.coverImage.url)! } : undefined,
     author: guide.author,
     publishedAt: guide.publishedAt,
     relatedPages:

@@ -1,4 +1,4 @@
-.page{--navy:#08234a;--blue:#0075ed;--line:#cfdded;color:var(--navy);background:#fff;padding:0 28px 72px}
+.page{--navy:#08234a;--blue:#006cdb;--line:#cfdded;color:var(--navy);background:#fff;padding:0 28px 72px}
 .heading{max-width:1250px;margin:auto;padding:64px 0 46px;text-align:center}
 .heading h1{font-size:clamp(2.35rem,4.5vw,4.8rem);font-weight:700;line-height:1.1;letter-spacing:-.05em;text-wrap:balance}
 .heading p{margin:20px auto 0;color:#46546a;font-size:clamp(1rem,1.5vw,1.25rem);line-height:1.7;text-wrap:balance}
@@ -30,7 +30,7 @@
 .service>svg{color:var(--blue);flex-shrink:0}
 .service>span:not(.check){flex:1;min-width:0}
 .service input{position:absolute;opacity:0;width:1px;height:1px}
-.service:has(input:focus-visible){outline:3px solid #0075ed;outline-offset:3px}
+.service:has(input:focus-visible){outline:3px solid #006cdb;outline-offset:3px}
 .service:hover{border-color:#589ce5;background:#f4f8fe}
 .selected{border-color:var(--blue);background:#edf5ff;box-shadow:inset 0 0 0 1px var(--blue)}
 .check{display:grid;place-items:center;border-radius:50%;background:var(--blue);color:white;flex-shrink:0;width:19px;height:19px}
@@ -43,7 +43,7 @@
 .fields input,.fields select,.fields textarea{width:100%;min-width:0;border:1px solid #b8cbe0;border-radius:8px;background:#fff;padding:11px 12px;font-size:1rem;line-height:1.5;font-weight:400;color:var(--navy);outline:none;transition:border-color .15s,box-shadow .15s}
 .fields input,.fields select{min-height:46px}
 .fields input::placeholder,.fields textarea::placeholder{color:#748198;opacity:1;font-size:.9rem}
-.fields :is(input,select,textarea):focus{border-color:var(--blue);box-shadow:0 0 0 3px #0075ed20}
+.fields :is(input,select,textarea):focus{border-color:var(--blue);box-shadow:0 0 0 3px #006cdb20}
 .fields textarea{resize:vertical;min-height:122px}
 .full{grid-column:1/-1}
 .hint{font-size:.875rem;line-height:1.6;font-weight:400;color:#53637a}
@@ -57,7 +57,7 @@
 .submit:hover{background:#0063cd}.submit:disabled{cursor:wait;opacity:.65}
 .note{font-size:.875rem;line-height:1.6;text-align:center;margin-top:12px;color:#53637a}
 .error{border:1px solid #f5c2c2;background:#fff3f3;color:#8d2424;padding:14px;font-size:.95rem;line-height:1.6;border-radius:8px;margin-top:18px}
-.success{padding:46px 32px;scroll-margin-top:150px}.success>svg{color:#0075ed;margin-bottom:22px}
+.success{padding:46px 32px;scroll-margin-top:150px}.success>svg{color:#006cdb;margin-bottom:22px}
 .success h2{font-size:2rem;font-weight:700;letter-spacing:-.04em}.success p{font-size:1rem;line-height:1.8;margin-top:18px}
 .success a{color:#0062cc;text-decoration:underline;overflow-wrap:anywhere}
 .reference{border-radius:9px;background:#edf5ff;padding:15px}
@@ -70,7 +70,7 @@
 .nextSteps article>svg{color:var(--blue);flex-shrink:0}
 .nextSteps h3{font-size:1rem;font-weight:650;line-height:1.5}
 .nextSteps p{font-size:.95rem;line-height:1.7;color:#40536e;margin-top:5px}
-.page :is(a,button):focus-visible{outline:3px solid #0075ed;outline-offset:4px}
+.page :is(a,button):focus-visible{outline:3px solid #006cdb;outline-offset:4px}
 @media(min-width:1400px){.talkContent{padding:36px 34px 18px}.formCard{padding:34px}.service{padding:16px;font-size:.95rem}}
 @media(max-width:1000px){.layout{grid-template-columns:minmax(240px,.66fr) minmax(0,1.15fr);gap:20px}.formCard{padding:24px}.talkContent,.visitCard{padding:24px}.service{padding:12px 10px;gap:9px;font-size:.875rem}.service>svg{width:22px}.heading{padding-top:45px}.nextSteps article{padding:0 14px}}
 @media(max-width:760px){.page{padding:0 18px 42px}.heading{padding:38px 0 30px}.heading h1{font-size:2.65rem}.heading p{font-size:1rem;margin-top:16px}.layout{display:flex;flex-direction:column;gap:24px}.formCard{order:0;width:100%;padding:22px}.sidebar{order:1;width:100%;grid-template-columns:1fr 1fr;align-items:start}.talkContent{padding:24px}.talkContent h2{font-size:1.7rem}.talkContent a{font-size:1.12rem}.talkContent .email{font-size:.875rem}.adviserImage{aspect-ratio:1.2}.visitCard{padding:24px}.visitCard h2{font-size:1.3rem}.formCard legend{font-size:1.5rem}.nextSteps{padding:24px}.nextSteps>div{grid-template-columns:1fr;gap:22px}.nextSteps article{padding:0 0 20px;border:0;border-bottom:1px solid #b5d2f0}.nextSteps article:last-child{padding:0}}

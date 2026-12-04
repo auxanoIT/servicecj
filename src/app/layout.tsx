@@ -4,14 +4,14 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 import { AppShell } from "@/components/app-shell";
-import { buildMetadata } from "@/lib/seo";
+import { buildMetadata, organizationJsonLd, websiteJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/json-ld";
 
 export const metadata: Metadata = {
-  robots: { index: false, follow: false },
   ...buildMetadata({
-    title: "Laptop Sales & Computer Repairs in Lagos | Service Centre NG",
+    title: "Laptop Sales & Repairs in Nigeria | Service Centre NG",
     description:
-      "Buy a new or pre-owned laptop, arrange computer repairs or upgrades, and get practical IT support in Alausa, Ikeja, Lagos. Request a quotation.",
+      "Shop new and pre-owned laptops and desktops, request computer repairs, and plan IT support. Visit Service Centre NG in Ikeja, Lagos or request a quote.",
     path: "/"
   }),
   icons: {
@@ -35,6 +35,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
 
       </head>
       <body className="min-h-screen antialiased">
+        <JsonLd data={organizationJsonLd()} />
+        <JsonLd data={websiteJsonLd()} />
         <AppShell>{children}</AppShell>
       </body>
     </html>

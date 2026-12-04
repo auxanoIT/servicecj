@@ -1,12 +1,12 @@
 import { blogClusters } from "./blog-clusters";
 import { serviceCentreFaqs } from "./service-centre-faqs";
+import { isResourceTopicVisible } from "./resource-topic-visibility";
 import type { BlogCluster, ResourceArticle } from "../lib/sanity/blog";
 
 export const resourceHeroImage = "/images/resources/insights-desk-v1.webp";
 export const resourceTopicCopy: Record<string, { label: string; heading: string }> = {
   "buying-computers": { label: "Buying computers", heading: "Find a computer that fits your day." },
   "computer-repairs-upgrades": { label: "Repairs & upgrades", heading: "Understand the fault. Consider the next step." },
-  "it-equipment-maintenance": { label: "Maintenance", heading: "Make equipment care part of the plan." },
   "printers-copiers": { label: "Printers & copiers", heading: "Make sense of your printing needs." },
   "networking-infrastructure": { label: "Networking", heading: "Get a clearer picture of your connections." },
   "cctv-security": { label: "CCTV & security", heading: "Start with your space. Plan your surveillance." },
@@ -14,7 +14,7 @@ export const resourceTopicCopy: Record<string, { label: string; heading: string 
 };
 export function resourceTopics(published: BlogCluster[]): BlogCluster[] {
   const known = blogClusters.map(topic => published.find(item => item.slug === topic.slug) ?? ({ title: topic.title, slug: topic.slug, description: topic.description, services: [topic.service], articleCount: 0 }));
-  return [...known, ...published.filter(topic => !known.some(item => item.slug === topic.slug))];
+  return [...known, ...published.filter(topic => !known.some(item => item.slug === topic.slug))].filter(topic => isResourceTopicVisible(topic.slug));
 }
 export function searchText(text: string) { return text.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim(); }
 export function filterResourceArticles(articles: ResourceArticle[], query: string, topic: string, topics: BlogCluster[]) {

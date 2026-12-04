@@ -1,15 +1,15 @@
 .wrapper { min-width: 0; }
 .grid { display: grid; grid-template-columns: repeat(var(--card-count), minmax(0, 1fr)); gap: 18px; }
-.rail { display: flex; align-items: stretch; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 5px 4px 14px; margin-inline: -4px; scroll-padding-inline: 4px; scrollbar-width: thin; scrollbar-color: #0075ed #e5edf6; }
+.rail { display: flex; align-items: stretch; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 5px 4px 14px; margin-inline: -4px; scroll-padding-inline: 4px; scrollbar-width: thin; scrollbar-color: #006cdb #e5edf6; }
 .rail > a { flex: 0 0 calc((100% - 54px) / 4); min-width: 0; scroll-snap-align: start; }
 .grid > a { min-width: 0; }
 .navigation { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-top: 14px; }
 .navigation p { font-size: 12px; color: #526982; }
 .arrows { display: flex; gap: 10px; }
 .arrows button { display: grid; place-items: center; width: 42px; height: 42px; border: 1px solid #cdddec; border-radius: 50%; color: #08234a; background: white; cursor: pointer; }
-.arrows button:hover:not(:disabled) { background: #edf5ff; border-color: #0075ed; }
+.arrows button:hover:not(:disabled) { background: #edf5ff; border-color: #006cdb; }
 .arrows button:disabled { opacity: .3; cursor: default; }
-.arrows button:focus-visible { outline: 3px solid #0075ed; outline-offset: 3px; }
+.arrows button:focus-visible { outline: 3px solid #006cdb; outline-offset: 3px; }
 @media (max-width: 1000px) {
   .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .rail > a { flex-basis: calc((100% - 18px) / 2); }

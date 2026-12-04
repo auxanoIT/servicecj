@@ -1,5 +1,6 @@
 import { serviceGroups } from "./business";
 import { getServiceOverview } from "./service-overviews";
+import { subserviceArtwork } from "./subservice-artwork";
 
 // Each brief defines the outcome and the details needed to scope this particular service.
 const briefs: Record<string, [string, string, string]> = {
@@ -47,13 +48,14 @@ export const subserviceLandings = serviceGroups.flatMap(group => group.items.map
   const overview = getServiceOverview(group.slug)!;
   const brief = briefs[item.slug];
   if (!brief) throw new Error(`Missing landing-page brief: ${group.slug}/${item.slug}`);
-  const category = overview.categories.find(category => category.slug === item.slug);
+  const artwork = subserviceArtwork[`${group.slug}/${item.slug}`];
+  if (!artwork) throw new Error(`Missing artwork: ${group.slug}/${item.slug}`);
   const provisional = group.slug === "cctv-security";
   return {
     groupSlug: group.slug, groupTitle: group.title, slug: item.slug, title: item.title,
     headline: brief[0], description: item.text, requirements: brief[1], scope: brief[2],
-    overview, image: category?.image ?? overview.quote.image ?? overview.hero.image,
-    photo: overview.hero, provisional,
+    overview, image: artwork.image, imageAlt: artwork.alt,
+    photo: artwork, provisional,
     faqs: [
       { question: `What should I share about ${item.title.toLowerCase()}?`, answer: brief[1] },
       { question: "What will my quotation cover?", answer: `${brief[2]} Our team will confirm availability, the proposed scope, any assessment charges and costs before you approve.` },

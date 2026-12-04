@@ -27,7 +27,7 @@ export const useCheckoutStore = create<CheckoutStore>()(
       setPurpose: (purpose) => set({ purpose })
     }),
     {
-      name: "itshop-rental-checkout"
+      name: "service-centre-checkout"
     }
   )
 );

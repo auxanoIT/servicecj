@@ -1,3 +1,4 @@
+import { subserviceArtwork } from "./subservice-artwork";
 import { ClipboardList, Wrench, Settings, Network, ShieldCheck, Building2, Printer, MessageCircle, Search, CheckCircle2 } from "lucide-react";
 import { serviceGroups } from "./business";
 import { equipmentSalesOverview } from "./equipment-sales-overview";
@@ -150,17 +151,6 @@ const seeds: ServiceSeed[] = [
 
 const guidanceIcons = [Search, Settings, Building2];
 const serviceIcons = [Wrench, Settings, Printer, Network, ShieldCheck, MessageCircle];
-// Explicit selections take priority over the service's general illustration.
-// Do not infer artwork from words such as "storage": device upgrades are not network racks.
-const subserviceImages: Record<string, { image: string; alt: string }> = {
-  "repairs-maintenance/laptop-desktop-repairs": { image: "/images/hero-services/repairs-v1.webp", alt: "Technician repairing a laptop" },
-  "repairs-maintenance/computer-upgrades": { image: "/images/subservices/ram-ssd-v1.webp", alt: "Laptop RAM modules, a SATA SSD and an M.2 SSD for memory and storage upgrades" },
-  "repairs-maintenance/system-optimisation": { image: "/images/subservices/system-optimisation-v1.webp", alt: "Laptop showing software settings and performance controls" },
-  "upgrades-maintenance/server-network-maintenance": { image: "/images/hero-services/networking-v1.webp", alt: "Network rack with switches and cabling for equipment maintenance" },
-  "network-infrastructure/data-storage": { image: "/images/subservices/ram-ssd-v1.webp", alt: "Computer memory and solid-state storage components" },
-  "technical-support/software-support": { image: "/images/subservices/system-optimisation-v1.webp", alt: "Laptop software settings and configuration controls" },
-  "technical-support/troubleshooting": { image: "/images/subservices/system-optimisation-v1.webp", alt: "Laptop illustrating system settings and performance troubleshooting" },
-};
 export const serviceOverviews: ServiceOverviewContent[] = [equipmentSalesOverview, ...seeds.map((seed, seedIndex) => {
   const group = serviceGroups.find(item => item.slug === seed.slug)!;
   const photo = `/images/why-choose-us/${seed.photo}-v1.webp`;
@@ -171,7 +161,8 @@ export const serviceOverviews: ServiceOverviewContent[] = [equipmentSalesOvervie
     benefits: seed.provisional ? ["Requirements review", "Scope confirmed individually", "Quotation before agreement"] : ["Experienced technicians", "Agreed service scope", "Practical technical support"],
     optionsTitle: "What can we help you with?", optionsIntro: seed.provisional ? "Explore the proposed CCTV services, then confirm the scope with our team." : `Explore what’s covered in ${group.title.toLowerCase()}.`,
     categories: group.items.map(item => {
-      const artwork = subserviceImages[`${seed.slug}/${item.slug}`] ?? { image: cutout, alt: `Illustration of ${item.title.toLowerCase()}` };
+      const artwork = subserviceArtwork[`${seed.slug}/${item.slug}`];
+      if (!artwork) throw new Error(`Missing specific artwork for ${seed.slug}/${item.slug}`);
       return { slug: item.slug, title: item.title, text: item.text, ...artwork };
     }),
     categoryIcon: serviceIcons[seedIndex],

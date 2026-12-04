@@ -14,7 +14,7 @@ const heroSlides = [
     cta: "Get a Quote",
     explore: "Explore Laptops",
     href: "/services/equipment-supply",
-    image: "/images/menu-equipment.png",
+    image: "/images/menu-equipment.webp",
     alt: "Laptop and computer equipment on a desk"
   },
   {
@@ -23,7 +23,7 @@ const heroSlides = [
     cta: "Request a Repair",
     explore: "Explore Repairs",
     href: "/services/repairs-maintenance",
-    image: "/images/menu-repairs.png",
+    image: "/images/menu-repairs.webp",
     alt: "Technician repairing a laptop"
   },
   {
@@ -32,7 +32,7 @@ const heroSlides = [
     cta: "Get a Quote",
     explore: "Explore IT Support",
     href: "/services/technical-support",
-    image: "/images/menu-corporate.png",
+    image: "/images/menu-corporate.webp",
     alt: "Technician maintaining business network equipment"
   }
 ];

@@ -43,7 +43,7 @@ export function AdminLoginForm({ nextPath = "/admin/dashboard" }: { nextPath?: s
     <form onSubmit={handleSubmit} className="grid gap-4 rounded-lg border bg-card p-6">
       <div>
         <h1 className="text-2xl font-semibold">Admin login</h1>
-        <p className="mt-2 text-sm text-muted-foreground">Use your ITShop admin credentials.</p>
+        <p className="mt-2 text-sm text-muted-foreground">Use your Service Centre NG admin credentials.</p>
       </div>
       <div className="grid gap-2">
         <Label htmlFor="email">Email</Label>

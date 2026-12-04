@@ -77,7 +77,7 @@ export async function updateDelivery(id: string, payload: unknown) {
     },
     FAILED: {
       title: "Delivery needs attention",
-      message: "delivery could not be completed. ITShop will follow up with the next step.",
+      message: "delivery could not be completed. Service Centre NG will follow up with the next step.",
       eventTitle: "Delivery failed"
     }
   } as const;

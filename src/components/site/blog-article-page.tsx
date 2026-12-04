@@ -2,9 +2,11 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
+import { breadcrumbJsonLd } from "@/lib/seo";
 import { GuideArticleBody } from "@/components/seo/guide-article-body";
 import { serviceGroups } from "@/data/business";
 import { industries } from "@/data/industries";
+import { isResourceTopicVisible } from "@/data/resource-topic-visibility";
 import { prepareArticleReading } from "@/lib/resource-reading";
 import type { SanityGuideArticle } from "@/lib/sanity/queries";
 import type { ClusterArticle } from "@/lib/sanity/blog";
@@ -18,9 +20,10 @@ export function BlogArticlePage({ article, related }: { article: SanityGuideArti
   const { body, sections, headingAnchors } = prepareArticleReading(article.body);
   const published = article.publishedAt && Number.isFinite(Date.parse(article.publishedAt)) ? article.publishedAt : undefined;
   return <main className={styles.page}><div className={styles.container}>
-    <JsonLd data={{ "@context": "https://schema.org", "@type": "BlogPosting", headline: article.title, description: article.excerpt, ...(article.coverImage?.url ? { image: article.coverImage.url } : {}), author: { "@type": "Organization", name: article.author ?? "Service Centre NG Team" }, publisher: { "@id": "https://servicecentre.ng/#organization" }, datePublished: published, mainEntityOfPage: "https://servicecentre.ng/guides/" + article.slug }} />
+    <JsonLd data={breadcrumbJsonLd([{ name: "Home", href: "/" }, { name: "Insights", href: "/resources/insights" }, ...(article.topicCluster ? [{ name: article.topicCluster.title, href: `/resources/insights/${article.topicCluster.slug}` }] : []), { name: article.title, href: `/guides/${article.slug}` }])} />
+    <JsonLd data={{ "@context": "https://schema.org", "@type": "BlogPosting", headline: article.title, description: article.excerpt, ...(article.coverImage?.url ? { image: article.coverImage.url } : {}), author: { "@type": "Organization", name: article.author ?? "Service Centre NG Team" }, publisher: { "@id": "https://servicecentre.com.ng/#organization" }, datePublished: published, mainEntityOfPage: "https://servicecentre.com.ng/guides/" + article.slug }} />
     {article.faqs.length > 0 && <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: article.faqs.map(item => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })) }} />}
-    <nav aria-label="Breadcrumb" className={styles.breadcrumbs}><Link href="/resources/insights">Insights</Link>{article.topicCluster && <><span aria-hidden>/</span><Link href={"/resources/insights/" + article.topicCluster.slug}>{article.topicCluster.title}</Link></>}<span aria-hidden>/</span><span aria-current="page">{article.title}</span></nav>
+    <nav aria-label="Breadcrumb" className={styles.breadcrumbs}><Link href="/resources/insights">Insights</Link>{article.topicCluster && isResourceTopicVisible(article.topicCluster.slug) && <><span aria-hidden>/</span><Link href={"/resources/insights/" + article.topicCluster.slug}>{article.topicCluster.title}</Link></>}<span aria-hidden>/</span><span aria-current="page">{article.title}</span></nav>
     <article>
       <header className={styles.articleHeader}><h1>{article.title}</h1><p>{article.excerpt}</p><div className={styles.articleByline}>By {article.author ?? "Service Centre NG Team"}{published && <> · <time dateTime={published}>{new Intl.DateTimeFormat("en-NG", { day: "numeric", month: "long", year: "numeric", timeZone: "Africa/Lagos" }).format(new Date(published))}</time></>}</div></header>
       {article.coverImage?.url && <div className={styles.articleCover}><Image src={article.coverImage.url} alt={article.coverImage.alt ?? ""} width={1440} height={960} priority sizes="(min-width: 1100px) 1020px, 94vw" /></div>}

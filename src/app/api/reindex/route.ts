@@ -10,7 +10,7 @@ import { submitUrlsToIndexNow } from "@/lib/server/indexnow";
  * Protected by a simple bearer token from ADMIN_SESSION_SECRET.
  *
  * Usage:
- *   curl -X POST https://servicecentre.ng/api/reindex \
+ *   curl -X POST https://servicecentre.com.ng/api/reindex \
  *     -H "Authorization: Bearer <ADMIN_SESSION_SECRET>"
  *
  * You can also call this from a Vercel deploy hook to auto-ping on every deploy.

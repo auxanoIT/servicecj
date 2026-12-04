@@ -119,7 +119,7 @@ export const launchCategories: LaunchCategory[] = [
     description:
       "Business-ready Dell Latitude laptops for training, exams, events, field teams, and temporary staff.",
     status: "ACTIVE",
-    seoTitle: "Laptop Rental in Nigeria | ITShop Equipment Leasing",
+    seoTitle: "Laptop Rental in Nigeria | Service Centre NG Limited",
     seoDescription:
       "Rent verified Dell Latitude laptops in Nigeria with flexible daily pricing, delivery support, and bulk rental options.",
   },
@@ -130,7 +130,7 @@ export const launchCategories: LaunchCategory[] = [
     description:
       "Projectors for meetings, classes, and events. Available by request.",
     status: "REQUEST_ONLY",
-    seoTitle: "Projector Rental in Nigeria | ITShop Equipment Leasing",
+    seoTitle: "Projector Rental in Nigeria | Service Centre NG Limited",
     seoDescription:
       "Request projectors for business meetings, classrooms, events, and presentations.",
   },
@@ -142,7 +142,7 @@ export const launchCategories: LaunchCategory[] = [
       "Routers, switches, and Wi-Fi equipment for temporary deployments.",
     status: "REQUEST_ONLY",
     seoTitle:
-      "Networking Equipment Rental in Nigeria | ITShop Equipment Leasing",
+      "Networking Equipment Rental in Nigeria | Service Centre NG Limited",
     seoDescription:
       "Request networking equipment for temporary offices, training rooms, and events.",
   },
@@ -390,7 +390,7 @@ export const launchProducts: LaunchProduct[] = [
     },
     seoTitle: "Special Laptop Rental Specification Request in Nigeria",
     seoDescription:
-      "Request custom laptop rental specifications, bulk quantities, operating systems, and project requirements from ITShop Equipment Leasing.",
+      "Request custom laptop rental specifications, bulk quantities, operating systems, and project requirements from Service Centre NG Limited.",
   },
 ];
 
@@ -429,17 +429,17 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
     metaDescription:
       "Rent laptops in Lagos with fast delivery to Lekki, Victoria Island, and Ikeja. Transparent pricing, no hidden deposit, flexible daily to monthly plans.",
     intro:
-      "Buying laptops for a two-week project is like buying a generator for one blackout. When you rent laptops in Lagos through ITShop, you pay for exactly the days you use, nothing more.",
+      "Buying laptops for a two-week project is like buying a generator for one blackout. When you rent laptops in Lagos through Service Centre NG, you pay for exactly the days you use, nothing more.",
     primaryCta: "Check it out",
     secondaryCta: "Request bulk rental",
     sections: [
       {
         title: "Rent Laptops in Lagos Without the Guesswork",
-        body: "Buying laptops for a two-week project is like buying a generator for one blackout. When you rent laptops in Lagos through ITShop, you pay for exactly the days you use, nothing more.",
+        body: "Buying laptops for a two-week project is like buying a generator for one blackout. When you rent laptops in Lagos through Service Centre NG, you pay for exactly the days you use, nothing more.",
       },
       {
         title: "We Deliver Across Lagos",
-        body: "ITShop supports laptop hire in high-demand Lagos areas including Ikeja, Lekki, Victoria Island, Ajah, and Yaba, with delivery timing confirmed honestly before fulfilment.",
+        body: "Service Centre NG supports laptop hire in high-demand Lagos areas including Ikeja, Lekki, Victoria Island, Ajah, and Yaba, with delivery timing confirmed honestly before fulfilment.",
       },
     ],
     faqs: [
@@ -489,7 +489,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
     title: "Laptop Rental for Training",
     eyebrow: "Training centres and corporate classes",
     h1: "Laptop rental for training in Nigeria",
-    metaTitle: "Laptop Rental for Training in Nigeria | ITShop",
+    metaTitle: "Laptop Rental for Training in Nigeria | Service Centre NG",
     metaDescription:
       "Rent laptops for corporate training, bootcamps, school programmes, NGO workshops, and short courses in Nigeria.",
     intro:
@@ -600,7 +600,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
     title: "Laptop Rental for CBT Exams",
     eyebrow: "Exam centres and assessment teams",
     h1: "Laptop rental for CBT exams in Nigeria",
-    metaTitle: "Laptop Rental for CBT Exams in Nigeria | ITShop",
+    metaTitle: "Laptop Rental for CBT Exams in Nigeria | Service Centre NG",
     metaDescription:
       "Rent laptops for CBT exams, assessments, registration desks, and temporary testing centres in Nigeria.",
     intro:
@@ -640,7 +640,7 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
     title: "Laptop Rental Price",
     eyebrow: "Transparent starting rates",
     h1: "Laptop rental price in Nigeria",
-    metaTitle: "Laptop Rental Price in Nigeria | ITShop",
+    metaTitle: "Laptop Rental Price in Nigeria | Service Centre NG",
     metaDescription:
       "Compare laptop rental prices in Nigeria. Dell Latitude Core i5 starts from ₦5,000 daily and Core i7 starts from ₦10,000 daily.",
     intro:
@@ -680,11 +680,11 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
     title: "IT Equipment Rental Nigeria",
     eyebrow: "Laptops first, broader IT equipment next",
     h1: "IT equipment rental in Nigeria",
-    metaTitle: "IT Equipment Rental in Nigeria | ITShop Equipment Leasing",
+    metaTitle: "IT Equipment Rental in Nigeria | Service Centre NG Limited",
     metaDescription:
       "Rent laptops and request other IT equipment including projectors, networking devices, monitors, printers, UPS units, and accessories.",
     intro:
-      "ITShop Equipment Leasing starts with laptop rental and is structured to support wider equipment categories for organisations across Nigeria.",
+      "Service Centre NG Limited starts with laptop rental and is structured to support wider equipment categories for organisations across Nigeria.",
     primaryCta: "Browse equipment",
     secondaryCta: "Request equipment",
     sections: [

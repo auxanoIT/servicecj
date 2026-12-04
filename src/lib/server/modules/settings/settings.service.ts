@@ -20,7 +20,7 @@ export async function getBusinessSettings() {
   if (!hasDatabaseUrl()) {
     return {
       contact: {
-        email: "support@itshop.ng",
+        email: "info@servicecentre.com.ng",
         market: "Nigeria"
       },
       rentalRules: {

@@ -86,22 +86,22 @@ export async function updateAdminDocumentReview(id: string, payload: unknown) {
     const messages = {
       VALID: {
         title: "Identity approved",
-        message: "your identity document has been approved by ITShop.",
+        message: "your identity document has been approved by Service Centre NG.",
         eventTitle: "Identity approved"
       },
       INVALID: {
         title: "Identity document not approved",
-        message: "your identity document could not be approved. ITShop may request another document.",
+        message: "your identity document could not be approved. Service Centre NG may request another document.",
         eventTitle: "Document not approved"
       },
       NEEDS_RESUBMISSION: {
         title: "Identity document needs resubmission",
-        message: "please resubmit your identity document so ITShop can continue reviewing your rental.",
+        message: "please resubmit your identity document so Service Centre NG can continue reviewing your rental.",
         eventTitle: "Document resubmission needed"
       },
       SENT_BY_EMAIL: {
         title: "Document received by email",
-        message: "ITShop has marked your identity document as received by email.",
+        message: "Service Centre NG has marked your identity document as received by email.",
         eventTitle: "Document received by email"
       }
     } as const;

@@ -18,7 +18,7 @@
 .description { max-width: 345px; margin: 22px 0 30px; color: #41536c; font-size: 16px; line-height: 1.65; }
 .actions { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
 .primary, .explore { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 9px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 150ms, color 150ms; }
-.primary { padding: 0 20px; border-radius: 6px; background: #0075ed; color: #fff; box-shadow: 0 6px 18px #001a391a; }
+.primary { padding: 0 20px; border-radius: 6px; background: #006cdb; color: #fff; box-shadow: 0 6px 18px #001a391a; }
 .primary:hover { background: #005fc4; }
 .explore { color: #08234a; }
 .explore:hover { color: #0066ce; }
@@ -26,11 +26,11 @@
 .dots { display: flex; align-items: center; gap: 3px; }
 .dot { display: grid; place-items: center; min-height: 44px; min-width: 28px; padding: 10px 5px; border: 0; background: transparent; cursor: pointer; }
 .dot span { display: block; width: 7px; height: 7px; border-radius: 12px; background: #08234a33; transition: width 180ms; }
-.dot[aria-pressed="true"] span { width: 24px; background: #0075ed; }
+.dot[aria-pressed="true"] span { width: 24px; background: #006cdb; }
 .arrows { display: flex; gap: 8px; }
 .arrow { display: grid; place-items: center; height: 44px; width: 44px; border-radius: 50%; border: 1px solid #08234a1c; background: #ffffffed; color: #08234a; cursor: pointer; }
 .arrow:hover { background: #edf5ff; }
-.stage a:focus-visible, .stage button:focus-visible { outline: 3px solid #0075ed; outline-offset: 4px; }
+.stage a:focus-visible, .stage button:focus-visible { outline: 3px solid #006cdb; outline-offset: 4px; }
 @media (min-width: 768px) and (max-width: 1023px) {
   .content { max-width: 490px; padding-left: 36px; }
   .heading { font-size: 44px; }

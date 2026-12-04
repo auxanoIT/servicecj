@@ -64,7 +64,7 @@ export function ContactForm({ defaultSubject = "", defaultMessage = "", guided =
       className="rounded-lg border bg-card p-5 shadow-sm md:p-8"
     >
       {!embedded && <div className="border-b pb-6">
-        <p className="text-sm font-semibold text-[#0075ed]">Quote request</p>
+        <p className="text-sm font-semibold text-[#006cdb]">Quote request</p>
         <h2 className="mt-2 text-2xl font-semibold md:text-3xl">
           {guided ? "Your details & request" : "Tell us what you need"}
         </h2>
@@ -159,7 +159,7 @@ export function ContactForm({ defaultSubject = "", defaultMessage = "", guided =
         <Button
           type="submit"
           size="lg"
-          className="min-w-40 bg-[#0075ed] hover:bg-[#005fc4] sm:self-end"
+          className="min-w-40 bg-[#006cdb] hover:bg-[#005fc4] sm:self-end"
           disabled={state === "submitting"}
         >
           {state === "submitting" ? (

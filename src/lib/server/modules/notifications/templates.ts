@@ -7,7 +7,7 @@ export function orderConfirmationText(params: {
 }) {
   return `Hello ${params.name},
 
-Your ITShop rental request ${params.reference} has been received.
+Your Service Centre NG rental request ${params.reference} has been received.
 
 Estimated total: ${formatNaira(params.total)}
 

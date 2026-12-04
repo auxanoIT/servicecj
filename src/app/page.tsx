@@ -24,8 +24,6 @@ import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
 export default function HomePage() {
 return (
     <>
-      <JsonLd data={organizationJsonLd()} />
-      <JsonLd data={websiteJsonLd()} />
       <main>
       <HomeServiceHero />
 
@@ -74,7 +72,7 @@ return (
                 {[Laptop, Wrench, Network, ShieldCheck].map((Icon, index) => (
                   <span
                     key={index}
-                    className="grid h-10 w-10 place-items-center rounded-lg border border-[#80c1ff]/25 bg-[#0075ed]/15 text-[#a4d3ff]"
+                    className="grid h-10 w-10 place-items-center rounded-lg border border-[#80c1ff]/25 bg-[#006cdb]/15 text-[#a4d3ff]"
                   >
                     <Icon className="h-5 w-5" />
                   </span>
@@ -84,7 +82,7 @@ return (
               <Button
                 asChild
                 size="lg"
-                className="min-h-14 bg-[#0075ed] px-7 text-base text-white shadow-lg shadow-black/10 hover:bg-[#0064cd]"
+                className="min-h-14 bg-[#006cdb] px-7 text-base text-white shadow-lg shadow-black/10 hover:bg-[#0064cd]"
               >
                 <Link href="/contact">
                   Request a Quote

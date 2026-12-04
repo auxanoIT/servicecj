@@ -220,7 +220,7 @@ export function PartnerLogoMarquee({ staticDisplay = false }: { staticDisplay?: 
                   aria-current={index === activePage ? "true" : undefined}
                   className="flex h-8 w-8 items-center justify-center rounded-full focus-visible:outline-2 focus-visible:outline-[#08234a]"
                 >
-                  <span aria-hidden="true" className={`h-2 rounded-full transition ${index === activePage ? "w-7 bg-[#0075ed]" : "w-2 bg-[#dce5ef]"}`} />
+                  <span aria-hidden="true" className={`h-2 rounded-full transition ${index === activePage ? "w-7 bg-[#006cdb]" : "w-2 bg-[#dce5ef]"}`} />
                 </button>
               ))}
             </div>

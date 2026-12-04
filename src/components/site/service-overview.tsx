@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, Phone, Wrench } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
+import { faqJsonLd, serviceJsonLd } from "@/lib/seo";
 import { HomeQuoteGuide } from "./home-quote-guide";
 import { SubserviceCards } from "./subservice-cards";
 import type { ServiceOverviewContent } from "@/data/service-overview-types";
@@ -13,10 +14,12 @@ export function ServiceOverview({ content: c }: { content: ServiceOverviewConten
   const CategoryIcon = c.categoryIcon ?? Wrench;
   return (
     <main className={styles.page}>
+      <JsonLd data={faqJsonLd(c.faq.items)} />
+      <JsonLd data={serviceJsonLd({ title: c.title, description: c.description, path: `/services/${c.slug}`, image: c.hero.image })} />
       <JsonLd data={{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://servicecentre.ng" },
-        { "@type": "ListItem", position: 2, name: "Services", item: "https://servicecentre.ng/services" },
-        { "@type": "ListItem", position: 3, name: c.title, item: `https://servicecentre.ng/services/${c.slug}` },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://servicecentre.com.ng" },
+        { "@type": "ListItem", position: 2, name: "Services", item: "https://servicecentre.com.ng/services" },
+        { "@type": "ListItem", position: 3, name: c.title, item: `https://servicecentre.com.ng/services/${c.slug}` },
       ] }} />
       <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><div className={styles.container}><ol><li><Link href="/">Home</Link></li><li><Link href="/services">Services</Link></li><li aria-current="page">{c.title}</li></ol></div></nav>
 
@@ -58,7 +61,7 @@ export function ServiceOverview({ content: c }: { content: ServiceOverviewConten
       <section id={sales ? "buying-process" : "service-process"} className={styles.section} aria-labelledby="process-title"><div className={styles.container}>
         <div className={`${styles.heading} ${styles.processHeading} ${styles.centeredHeading}`}><h2 id="process-title">{c.process.title}</h2><p>{c.process.intro}</p></div>
         <div className={styles.processCards}>
-          <svg className={styles.processConnector} viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 65 C200 65 200 25 400 25 S600 65 800 65 S1000 25 1200 25" fill="none" stroke="#0075ed" strokeWidth="2" /></svg>
+          <svg className={styles.processConnector} viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 65 C200 65 200 25 400 25 S600 65 800 65 S1000 25 1200 25" fill="none" stroke="#006cdb" strokeWidth="2" /></svg>
           {c.process.items.map(item => <article className={styles.processCard} key={item.title}><div className={styles.processArt}><Image src={item.image} alt="" fill sizes="(max-width: 767px) 80vw, 350px" /></div><div className={styles.processCopy}><div className={styles.processTitle}><item.icon size={32} aria-hidden /><h3>{item.title}</h3></div><p>{item.text}</p></div></article>)}
         </div>
       </div></section>

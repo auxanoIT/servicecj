@@ -4,7 +4,7 @@ import { ArrowRight, Phone, ChevronDown, ClipboardList, Laptop, Truck } from "lu
 import { ComputerQuoteForm } from "./computer-quote-form";
 import { RelatedSubservices } from "./related-subservices";
 import { JsonLd } from "@/components/json-ld";
-import { faqJsonLd } from "@/lib/seo";
+import { faqJsonLd, serviceJsonLd, breadcrumbJsonLd } from "@/lib/seo";
 import styles from "./computer-sales-landing.module.css";
 import overviewStyles from "./service-overview.module.css";
 
@@ -22,6 +22,8 @@ const uses = [
 
 export function ComputerSalesLanding() {
   return <main className={styles.page}>
+    <JsonLd data={serviceJsonLd({ title: "Laptop & Desktop Computers", description: "New and pre-owned computers selected around your tasks, specifications and budget.", path: "/services/equipment-supply/laptops-desktops", image: "/images/hero-services/sales-v1.webp" })} />
+    <JsonLd data={breadcrumbJsonLd([{ name: "Home", href: "/" }, { name: "Laptop & Desktop Sales", href: "/services/equipment-supply" }, { name: "Laptops & Desktop Computers", href: "/services/equipment-supply/laptops-desktops" }])} />
     <JsonLd data={faqJsonLd(faqs)} />
     <nav className={styles.breadcrumb} aria-label="Breadcrumb"><div className={styles.container}><Link href="/services/equipment-supply">Laptop & Desktop Sales</Link><span aria-hidden="true"> / </span><span aria-current="page">Laptops & Desktop Computers</span></div></nav>
     <section className={overviewStyles.hero} aria-labelledby="computer-title"><div className={overviewStyles.container}><article className={overviewStyles.heroCard}>

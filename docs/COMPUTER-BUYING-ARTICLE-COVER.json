@@ -1,0 +1,12 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Asset type: editorial cover photograph for an article titled \"How to choose a laptop or desktop for your needs\". Create a premium, believable technology editorial photograph in an EXACT 16:9 landscape composition, ideally 1792x1008. Two equally prominent computer choices on one spacious light oak desk: an open silver business laptop on the left, a slim desktop monitor with a small desktop tower, keyboard and mouse on the right. A simple open notebook and pen near the centre suggest someone comparing options. Both screens show understated abstract navy and electric-blue wallpaper, with no words or app logos. Bright comfortable contemporary home/office workspace with soft natural light from a window, subtle green plant in the background, warm realistic surfaces, quiet off-white and pale-blue interior. Wide eye-level three-quarter photography, balanced uncluttered framing, every computer fully visible with room around the edges. Service Centre NG palette accents navy #08234a and electric blue #0075ed. No people, no logos, no text, no watermark, no collage, no price tags, no arrows. Realistic desk objects and connections, accurate proportions; this should feel like a thoughtful real workspace, not a glossy futuristic advertisement.",
+  "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1fdc9-4d31-78f2-874d-8f5db455b642\\exec-571cdd58-3a44-49ad-abf5-73a24a35c9f9.png",
+  "output": "public/images/resources/choose-laptop-desktop-cover-v1.webp",
+  "dimensions": {
+    "width": 1600,
+    "height": 900,
+    "aspectRatio": "16:9"
+  },
+  "article": "How to choose a laptop or desktop for your needs"
+}

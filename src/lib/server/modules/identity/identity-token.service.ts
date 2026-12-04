@@ -2,8 +2,8 @@ import { jwtVerify, SignJWT } from "jose";
 
 import { unauthorized } from "@/lib/server/errors";
 
-const issuer = "itshop-checkout";
-const audience = "itshop-identity-session";
+const issuer = "service-centre-checkout";
+const audience = "service-centre-identity-session";
 
 export type IdentitySession = {
   verificationId: string;

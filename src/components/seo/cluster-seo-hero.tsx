@@ -71,7 +71,7 @@ const heroSlides: HeroSlide[] = [
     body: "See daily, weekly, monthly, and bulk laptop rental pricing before checkout. Delivery and deposit are confirmed clearly.",
     cta: "Check rental prices",
     image: "/images/how-it-works/hero-rental-flow.webp",
-    imageAlt: "Laptop showing an ITShop rental estimate and checkout flow",
+    imageAlt: "Laptop showing an Service Centre NG rental estimate and checkout flow",
     secondaryImage: "/images/categories/computers.webp",
     secondaryImageAlt: "Business laptop category for rental pricing",
     visual: "price",
@@ -88,7 +88,7 @@ const heroSlides: HeroSlide[] = [
     image: "/images/use-cases/training.webp",
     imageAlt: "Nigerian training team using rented laptops",
     secondaryImage: "/images/how-it-works/step-delivery-clean.webp",
-    secondaryImageAlt: "ITShop delivery support handing over rental laptops",
+    secondaryImageAlt: "Service Centre NG delivery support handing over rental laptops",
     visual: "bulk",
   },
 ];

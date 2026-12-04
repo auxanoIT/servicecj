@@ -537,7 +537,7 @@ export function CheckoutForm() {
           </div>
           {hasStockRequest ? (
             <div className="mt-4 rounded-md border border-destructive/30 bg-destructive/5 p-3 text-sm leading-6 text-destructive">
-              This order includes a quantity above current stock. Submit it as a stock request and ITShop will confirm
+              This order includes a quantity above current stock. Submit it as a stock request and Service Centre NG will confirm
               availability, delivery timing, or close alternatives before release.
             </div>
           ) : null}

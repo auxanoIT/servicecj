@@ -17,6 +17,6 @@ Required email configuration: RESEND_API_KEY, RESEND_FROM_EMAIL=Service Centre N
 
 Service overviews and industry pages use src/data. Published guides use Sanity. Live chat and AI support use tawk.to.
 
-## Reference source
+## Search readiness
 
-The original ITShop routes are archived in legacy-itshop, outside the running application. Existing database records and schema were preserved. Historical upstream documentation describes the reference project and does not define Service Centre's enabled features.
+Canonical website: https://servicecentre.ng. Set SITE_INDEXABLE=true in the production hosting environment when the website is ready to launch. Keep previews and local development non-indexable. Sitemap: /sitemap.xml (including page images). Internal admin, Studio and API endpoints stay out of search.

@@ -14,8 +14,8 @@ const planning = [
 export function IndustriesPage() {
   return <main className={styles.page}>
     <JsonLd data={{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://servicecentre.ng" },
-      { "@type": "ListItem", position: 2, name: "Industries", item: "https://servicecentre.ng/industries" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://servicecentre.com.ng" },
+      { "@type": "ListItem", position: 2, name: "Industries", item: "https://servicecentre.com.ng/industries" },
     ] }} />
     <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><div className={styles.container}><ol><li><Link href="/">Home</Link></li><li aria-current="page">Industries</li></ol></div></nav>
 

@@ -10,10 +10,10 @@ const quoteHref = "/contact?request=services-enquiry";
 export function ServicesDirectory() {
   return <main className={styles.page}>
     <JsonLd data={{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://servicecentre.ng" },
-      { "@type": "ListItem", position: 2, name: "Services", item: "https://servicecentre.ng/services" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://servicecentre.com.ng" },
+      { "@type": "ListItem", position: 2, name: "Services", item: "https://servicecentre.com.ng/services" },
     ] }} />
-    <JsonLd data={{ "@context": "https://schema.org", "@type": "ItemList", name: "Service Centre NG services", itemListElement: serviceDirectoryCards.map((card, index) => ({ "@type": "ListItem", position: index + 1, name: card.title, url: `https://servicecentre.ng${card.href}` })) }} />
+    <JsonLd data={{ "@context": "https://schema.org", "@type": "ItemList", name: "Service Centre NG services", itemListElement: serviceDirectoryCards.map((card, index) => ({ "@type": "ListItem", position: index + 1, name: card.title, url: `https://servicecentre.com.ng${card.href}` })) }} />
     <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: servicesDirectoryFaqs.map(faq => ({ "@type": "Question", name: faq.question, acceptedAnswer: { "@type": "Answer", text: faq.answer } })) }} />
 
     <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><div className={styles.container}><ol><li><Link href="/">Home</Link></li><li aria-current="page">Services</li></ol></div></nav>

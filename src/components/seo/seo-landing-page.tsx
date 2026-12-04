@@ -68,9 +68,9 @@ const gettingStartedSteps = [
   {
     title: "Use it, love it",
     description:
-      "ITShop confirms your order, prepares the devices, and coordinates delivery.",
+      "Service Centre NG confirms your order, prepares the devices, and coordinates delivery.",
     image: "/images/how-it-works/step-delivery-clean.webp",
-    imageAlt: "ITShop delivery support handing over a laptop rental",
+    imageAlt: "Service Centre NG delivery support handing over a laptop rental",
     badge: "Delivery support",
   },
   {
@@ -78,7 +78,7 @@ const gettingStartedSteps = [
     description:
       "Return the equipment on the agreed date for inspection and order closure.",
     image: "/images/how-it-works/step-return-clean.webp",
-    imageAlt: "ITShop technician inspecting a returned laptop",
+    imageAlt: "Service Centre NG technician inspecting a returned laptop",
     badge: "Checked returns",
   },
 ];
@@ -121,13 +121,13 @@ const designs: Record<string, PageDesign> = {
     checkItOutHref: "/equipment/laptops",
     postHeroTitle: "Rent Laptops in Lagos Without the Guesswork",
     postHeroBody:
-      "Buying laptops for a two-week project is like buying a generator for one blackout. When you rent laptops in Lagos through ITShop, you pay for exactly the days you use, nothing more.",
+      "Buying laptops for a two-week project is like buying a generator for one blackout. When you rent laptops in Lagos through Service Centre NG, you pay for exactly the days you use, nothing more.",
     discountText: "Rent laptop in bulk and get up to 15% discount.",
     discountHref: "/bulk-laptop-rental",
     deliveryText: "Rent now and receive your clean laptop within 1 - 3 days.",
     contentTitle: "A Great Laptop, Without the Great Expense",
     contentBody:
-      "You shouldn't need a budget meeting to get a laptop for a two-week job. ITShop makes it easy and affordable, so you can just get on with it.",
+      "You shouldn't need a budget meeting to get a laptop for a two-week job. Service Centre NG makes it easy and affordable, so you can just get on with it.",
     relatedLinks: [
       {
         href: "/laptop-rental-price",
@@ -206,7 +206,7 @@ const designs: Record<string, PageDesign> = {
       "Rent now and receive your clean laptops within 1-3 days, delivered as one batch.",
     contentTitle: "The Laptop Your Team Needs",
     contentBody:
-      "ITShop gets you the right laptop without the cost of owning it.",
+      "Service Centre NG gets you the right laptop without the cost of owning it.",
     relatedLinks: [
       {
         href: "/laptop-rental-price",
@@ -466,7 +466,7 @@ export async function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
         </section>
 
         <HowItWorksSteps
-          heading="Getting Started with ITShop"
+          heading="Getting Started with Service Centre NG"
           steps={gettingStartedSteps}
           ctaLabel="Request a Quote"
           ctaHref="/contact"
@@ -502,7 +502,7 @@ export async function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
           <div className="container-page flex flex-col justify-between gap-6 py-10 md:flex-row md:items-center">
             <div>
               <h2 className="text-2xl font-semibold">
-                Ready to rent with ITShop?
+                Ready to rent with Service Centre NG?
               </h2>
               <p className="mt-2 max-w-2xl text-sm leading-6 text-white/80">
                 Choose your device, select your rental period, and let&apos;s

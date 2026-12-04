@@ -56,17 +56,17 @@ const orderStatusCustomerMessages: Partial<Record<string, { title: string; messa
   },
   CLOSED: {
     title: "Rental closed",
-    message: "your rental has been closed after review. Thank you for renting with ITShop.",
+    message: "your rental has been closed after review. Thank you for renting with Service Centre NG.",
     eventTitle: "Rental closed"
   },
   CANCELLED: {
     title: "Rental cancelled",
-    message: "your rental request has been cancelled. Contact ITShop if you need another request reviewed.",
+    message: "your rental request has been cancelled. Contact Service Centre NG if you need another request reviewed.",
     eventTitle: "Rental cancelled"
   },
   REJECTED: {
     title: "Rental request not approved",
-    message: "your rental request could not be approved at this time. Contact ITShop if you need clarification.",
+    message: "your rental request could not be approved at this time. Contact Service Centre NG if you need clarification.",
     eventTitle: "Rental request rejected"
   }
 };

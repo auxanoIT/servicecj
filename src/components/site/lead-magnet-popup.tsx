@@ -36,7 +36,7 @@ const guideBenefits = [
 ];
 
 function storageKey(offerId: string) {
-  return `itshop-lead-magnet:${offerId}:last-shown`;
+  return `service-centre-lead-magnet:${offerId}:last-shown`;
 }
 
 export function LeadMagnetPopup({ offer }: LeadMagnetPopupProps) {
@@ -241,7 +241,7 @@ export function LeadMagnetPopup({ offer }: LeadMagnetPopupProps) {
           <div className="mt-6 hidden md:block">
             <div className="relative mx-auto w-[225px] rotate-[-2deg] rounded-md border border-white/25 bg-[#f7faf8] p-4 text-[#111812] shadow-[0_20px_45px_rgba(0,0,0,0.25)]">
               <div className="flex items-center justify-between border-b border-[#d9e2dc] pb-3">
-                <span className="text-xs font-bold uppercase tracking-[0.14em] text-primary">ITShop</span>
+                <span className="text-xs font-bold uppercase tracking-[0.14em] text-primary">Service Centre NG</span>
                 <Mail className="h-4 w-4 text-primary" aria-hidden />
               </div>
               <p className="mt-4 text-base font-semibold leading-tight">Laptop Rental Planning Guide</p>

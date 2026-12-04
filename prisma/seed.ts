@@ -7,7 +7,7 @@ const prisma = new PrismaClient();
 
 async function main() {
   const saltRounds = Number(process.env.BCRYPT_SALT_ROUNDS ?? 12);
-  const adminEmail = process.env.ADMIN_SEED_EMAIL ?? "admin@itshop.ng";
+  const adminEmail = process.env.ADMIN_SEED_EMAIL ?? "info@servicecentre.com.ng";
   const adminPassword = process.env.ADMIN_SEED_PASSWORD ?? "change-this-before-launch";
   const passwordHash = await bcrypt.hash(adminPassword, saltRounds);
 
@@ -15,7 +15,7 @@ async function main() {
     where: { email: adminEmail },
     update: { passwordHash, isActive: true },
     create: {
-      name: process.env.ADMIN_SEED_NAME ?? "ITShop Admin",
+      name: process.env.ADMIN_SEED_NAME ?? "Service Centre NG Admin",
       email: adminEmail,
       passwordHash,
       role: "SUPER_ADMIN"
@@ -181,8 +181,8 @@ async function main() {
     create: {
       key: "business_contact",
       value: {
-        email: "support@itshop.ng",
-        site: "https://rent.itshop.ng",
+        email: "info@servicecentre.com.ng",
+        site: "https://servicecentre.ng",
         market: "Nigeria"
       }
     }

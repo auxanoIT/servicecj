@@ -61,7 +61,7 @@ export async function updatePaymentStatus(id: string, payload: unknown) {
       orderId: payment.orderId,
       key: "payment-refund-pending",
       title: "Refund is being arranged",
-      message: "your payment has been marked for a manual refund. ITShop will update your tracking page when it is completed.",
+      message: "your payment has been marked for a manual refund. Service Centre NG will update your tracking page when it is completed.",
       eventTitle: "Refund pending",
       skipIfAlreadySent: true
     });

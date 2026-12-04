@@ -45,7 +45,7 @@ export function ComputerShowcase() {
                     alt={copy === 0 ? item.alt : ""}
                     width={960}
                     height={960}
-                    loading="eager"
+                    loading="lazy"
                     sizes={item.image === "mouse" ? "(max-width: 639px) 160px, 220px" : ["keyboard", "charger-hub"].includes(item.image) ? "(max-width: 639px) 220px, (max-width: 1023px) 300px, 340px" : "(max-width: 639px) 260px, (max-width: 1023px) 340px, 440px"}
                     className={styles.image}
                   />

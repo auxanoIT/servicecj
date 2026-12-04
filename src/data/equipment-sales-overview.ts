@@ -1,15 +1,10 @@
 import { BriefcaseBusiness, ClipboardList, GraduationCap, Laptop, Palette, Truck } from "lucide-react";
 import type { ServiceOverviewContent } from "./service-overview-types";
 import { serviceGroups } from "./business";
+import { subserviceArtwork } from "./subservice-artwork";
 
-const categoryArtwork = [
-  { slug: "laptops-desktops", title: "Laptops & desktops", image: "/images/hero-services/sales-v1.webp", alt: "Silver laptop and desktop computer with blue screens" },
-  { slug: "accessories-storage", title: "Accessories & storage", image: "/images/subservices/keyboard-transparent-v1.webp", alt: "External computer keyboard" },
-  { slug: "networking-equipment", title: "Networking & IT equipment", image: "/images/hero-services/networking-v1.webp", alt: "Network rack with switches and structured cabling" },
-  { slug: "bulk-equipment-supply", title: "Bulk equipment supply", image: "/images/subservices/laptop-transparent-v1.webp", alt: "Laptop computer for individual or bulk supply enquiries" },
-];
 const categories = serviceGroups.find(group => group.slug === "equipment-supply")!.items.map(item => {
-  const artwork = categoryArtwork.find(card => card.slug === item.slug);
+  const artwork = subserviceArtwork[`equipment-supply/${item.slug}`];
   return { slug: item.slug, title: item.title, text: item.text, image: artwork?.image, alt: artwork?.alt };
 });
 const uses = [

@@ -98,14 +98,14 @@ export async function reviewIdentityVerification(params: {
       title: paid ? "Identity review declined - refund required" : "Identity review declined",
       eventTitle: paid ? "Identity declined and refund queued" : "Identity review declined",
       message: paid
-        ? "your identity documents were not approved. Your payment is marked for refund and ITShop will complete it manually."
-        : "your identity documents were not approved. Contact ITShop if you need clarification."
+        ? "your identity documents were not approved. Your payment is marked for refund and Service Centre NG will complete it manually."
+        : "your identity documents were not approved. Contact Service Centre NG if you need clarification."
     },
     REQUEST_RESUBMISSION: {
       key: "identity-resubmission-required",
       title: "Identity document needs resubmission",
       eventTitle: "Identity document resubmission required",
-      message: "ITShop needs clearer or corrected identity documents before the rental can proceed."
+      message: "Service Centre NG needs clearer or corrected identity documents before the rental can proceed."
     }
   } as const;
   await sendCustomerTrackingUpdate({

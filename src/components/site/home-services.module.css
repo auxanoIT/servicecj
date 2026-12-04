@@ -80,7 +80,7 @@
 }
 
 .service[aria-expanded="true"] {
-  border-inline-start-color: #0075ed;
+  border-inline-start-color: #006cdb;
   background: #edf5ff;
 }
 
@@ -171,7 +171,7 @@
   min-height: 46px;
   padding: .7rem 1.15rem;
   border-radius: 4px;
-  background: #0075ed;
+  background: #006cdb;
   color: #fff;
   font-size: .9rem;
   font-weight: 600;
@@ -180,7 +180,7 @@
 }
 
 .cta:hover { background: #005fc4; }
-.cta:focus-visible { outline: 3px solid #0075ed; outline-offset: 4px; }
+.cta:focus-visible { outline: 3px solid #006cdb; outline-offset: 4px; }
 .cta svg { flex-shrink: 0; }
 
 @media (max-width: 767px) {

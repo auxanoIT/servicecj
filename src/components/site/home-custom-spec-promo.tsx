@@ -29,7 +29,7 @@ export function HomeCustomSpecPromo() {
           <p className="mt-5 max-w-xl text-base leading-7 text-[#d6e5f7]">
             Send your specifications, equipment list or project brief. Our team will confirm what’s available and put together a quote.
           </p>
-          <Button asChild size="lg" className="mt-7 min-h-12 rounded-lg bg-[#0075ed] px-6 text-white hover:bg-[#0064cd]">
+          <Button asChild size="lg" className="mt-7 min-h-12 rounded-lg bg-[#006cdb] px-6 text-white hover:bg-[#0064cd]">
             <a href={whatsappHref} target="_blank" rel="noreferrer">
               <MessageCircle aria-hidden />
               Chat on WhatsApp

@@ -9,7 +9,7 @@
 .navigation button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #dce5ef; border-radius: 50%; background: white; cursor: pointer; color: #08234a; }
 .navigation button:hover:not(:disabled) { background: #e6f4ff; }
 .navigation button:disabled { opacity: .3; cursor: default; }
-.navigation button:focus-visible { outline: 3px solid #0075ed; outline-offset: 3px; }
+.navigation button:focus-visible { outline: 3px solid #006cdb; outline-offset: 3px; }
 .card { --tone: 8 35 74; --glow: 0 117 237; --ink: #fff; background: rgb(var(--tone)); color: var(--ink); }
 .card:nth-child(2) { --tone: 0 80 174; --glow: 0 145 255; }
 .card:nth-child(3) { --tone: 208 241 242; --glow: 144 218 234; --ink: #08234a; }
@@ -29,9 +29,9 @@
 .dark .benefits li { background: #08234ad9; color: #fff; border: 1px solid #ffffff55; }
 .card:hover .photo { transform: scale(1.025); }
 .card:hover .arrow { transform: translateX(3px); }
-.card:focus-visible, .cta a:focus-visible { outline: 3px solid #0075ed; outline-offset: 5px; }
+.card:focus-visible, .cta a:focus-visible { outline: 3px solid #006cdb; outline-offset: 5px; }
 .cta { display: flex; justify-content: center; margin-top: 30px; }
-.cta a { display: inline-flex; gap: 12px; align-items: center; min-height: 50px; padding: 14px 25px; border-radius: 8px; background: #0075ed; color: #fff; font-size: 15px; font-weight: 650; }
+.cta a { display: inline-flex; gap: 12px; align-items: center; min-height: 50px; padding: 14px 25px; border-radius: 8px; background: #006cdb; color: #fff; font-size: 15px; font-weight: 650; }
 .cta a:hover { background: #005dc0; }
 @media (max-width: 1000px) and (min-width: 768px) {
   .card { min-height: 550px; }

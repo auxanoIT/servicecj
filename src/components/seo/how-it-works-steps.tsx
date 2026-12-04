@@ -30,7 +30,7 @@ const defaultImages = [
 ];
 
 export function HowItWorksSteps({
-  heading = "Getting Started with ITShop",
+  heading = "Getting Started with Service Centre NG",
   steps,
   ctaLabel = "Request a Quote",
   ctaHref = "/contact",
@@ -127,7 +127,7 @@ export function HowItWorksSteps({
                   src={step.image ?? defaultImages[index % defaultImages.length]}
                   alt={
                     step.imageAlt ??
-                    `${step.title} step in the ITShop rental process`
+                    `${step.title} step in the Service Centre NG rental process`
                   }
                   fill
                   sizes="(max-width: 768px) 280px, 320px"

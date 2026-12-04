@@ -7,7 +7,7 @@ export function RelatedSubservices({ groupSlug, currentSlug }: { groupSlug: stri
     href: `/services/${item.groupSlug}/${item.slug}`,
     title: item.title,
     description: item.headline,
-    image: item.groupSlug === "equipment-supply" && item.slug === "laptops-desktops" ? "/images/promos/service-centre-consultation-v1.webp" : item.photo.image,
+    image: item.image,
     alt: item.photo.alt,
   }));
   if (!items.length) return null;

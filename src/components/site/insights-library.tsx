@@ -9,8 +9,8 @@ import { filterResourceArticles, resourceHeroImage, resourceTopicCopy } from "@/
 import { ResourceCard, ResourceEmpty, ResourceFeature, ResourceHelp } from "./resource-ui";
 import styles from "./resources.module.css";
 
-export function InsightsLibrary({ articles, topics }: { articles: ResourceArticle[]; topics: BlogCluster[] }) {
-  const [query, setQuery] = useState("");
+export function InsightsLibrary({ articles, topics, initialQuery = "" }: { articles: ResourceArticle[]; topics: BlogCluster[]; initialQuery?: string }) {
+  const [query, setQuery] = useState(initialQuery);
   const [topic, setTopic] = useState("");
   const [visible, setVisible] = useState(6);
   const results = filterResourceArticles(articles, query, topic, topics);
@@ -19,7 +19,7 @@ export function InsightsLibrary({ articles, topics }: { articles: ResourceArticl
   function reset() { setQuery(""); setTopic(""); setVisible(6); }
   return <main className={styles.page}>
     <div className={styles.container}>
-      <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden>/</span><span>Resources</span><span aria-hidden>/</span><span aria-current="page">Insights</span></nav>
+      <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden>/</span><Link href="/resources">Resources</Link><span aria-hidden>/</span><span aria-current="page">Insights</span></nav>
       <header className={styles.libraryHero}><div><h1>Good advice.<br /><span>Better tech decisions.</span></h1><p>Practical guides for choosing, connecting and caring for your technology.</p></div><div className={styles.deskImage}><Image src={resourceHeroImage} alt="Laptop, notebook and pen on a quiet desk beside a window" fill priority sizes="(max-width: 767px) 92vw, 470px" /></div></header>
       <section aria-label="Search and filter guides" className={styles.searchSection}>
         <div className={styles.searchBox}><Search size={21} aria-hidden /><input type="search" aria-label="Search guides" placeholder="What would you like help with?" value={query} onChange={event => { setQuery(event.target.value); setVisible(6); }} />{query && <button type="button" aria-label="Clear search" onClick={() => { setQuery(""); setVisible(6); }}><X size={19} aria-hidden /></button>}</div>

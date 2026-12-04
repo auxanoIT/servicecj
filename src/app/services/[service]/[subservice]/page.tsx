@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: Params }) {
   const { service, subservice } = await params;
   const content = getSubserviceLanding(service, subservice);
   if (!content) notFound();
-  return buildMetadata({ title: `${content.title} in Lagos | Service Centre NG`, description: content.description, path: `/services/${service}/${subservice}`, image: content.photo.image });
+  return buildMetadata({ title: `${content.title} | Service Centre NG`, description: content.description, path: `/services/${service}/${subservice}`, image: content.photo.image });
 }
 export default async function Page({ params }: { params: Params }) {
   const { service, subservice } = await params;

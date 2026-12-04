@@ -1,36 +1,29 @@
-import { MapPin } from "lucide-react";
+import { Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
 
 import { SiteLogo } from "@/components/site/site-logo";
+import { serviceGroups } from "@/data/business";
 
 const footerSections = [
- { title: "Our services", links: [
- { href: "/services/equipment-supply", label: "Laptop & desktop sales" },
- { href: "/services/repairs-maintenance", label: "Computer repairs & upgrades" },
- { href: "/services/upgrades-maintenance", label: "IT equipment maintenance" },
- { href: "/services/printer-copier-support", label: "Printer & copier support" },
- { href: "/services/network-infrastructure", label: "Networking & IT infrastructure" },
- { href: "/services/cctv-security", label: "CCTV & security solutions" },
- { href: "/services/technical-support", label: "IT consultancy & support" },
- ] },
- { title: "Company", links: [{ href: "/industries", label: "Who we serve" }, { href: "/contact", label: "Contact our team" }] },
- { title: "Resources", links: [{ href: "/resources/insights", label: "Insights & guides" }, { href: "/faq", label: "FAQs" }, { href: "/privacy-policy", label: "Privacy policy" }] },
+ { title: "Our services", links: serviceGroups.map(service => ({ href: `/services/${service.slug}`, label: service.title })) },
+ { title: "Service Centre", links: [{ href: "/", label: "Home" }, { href: "/services", label: "All services" }, { href: "/industries", label: "Who we serve" }, { href: "/contact", label: "Request a quote" }] },
+ { title: "Resources", links: [{ href: "/resources", label: "Resource centre" }, { href: "/resources/insights", label: "Insights & guides" }, { href: "/faq", label: "Frequently asked questions" }] },
 ];
 
 export function SiteFooter() {
   return (
-    <footer id="site-footer" className="border-t bg-card">
+    <footer id="site-footer" className="border-t border-[#d6e2ef] bg-white text-[#08234a] [&_a:focus-visible]:outline-2 [&_a:focus-visible]:outline-offset-4 [&_a:focus-visible]:outline-[#006cdb]">
       <div className="container-page grid gap-8 py-10 md:grid-cols-[1.4fr_2fr]">
         <div>
           <Link href="/" className="inline-flex" aria-label="Service Centre home">
-            <SiteLogo variant="full" />
+            <SiteLogo />
           </Link>
           <p className="mt-3 max-w-md text-sm leading-6 text-muted-foreground">
-            Laptops, computer repairs and IT support for individuals, businesses and organisations. Reliable solutions. Professional support.
+            Computers for your next step. Repairs and practical IT support for your home, team or workspace.
           </p>
           <address className="mt-5 flex max-w-md items-start gap-3 text-sm not-italic leading-6 text-muted-foreground">
             <MapPin
-              className="mt-0.5 h-5 w-5 shrink-0 text-primary"
+              className="mt-0.5 h-5 w-5 shrink-0 text-[#006cdb]"
               aria-hidden
             />
             <span>
@@ -38,23 +31,26 @@ export function SiteFooter() {
               Ikeja, Lagos, Nigeria.
             </span>
           </address>
+          <div className="mt-4 grid gap-3 text-sm text-[#41536c]">
+            <div className="flex items-start gap-3"><Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#006cdb]" aria-hidden /><div className="flex flex-wrap gap-x-4 gap-y-2"><a href="tel:+2348064600743" className="hover:text-[#006cdb] hover:underline">0806 460 0743</a><a href="tel:+2348036269542" className="hover:text-[#006cdb] hover:underline">0803 626 9542</a></div></div>
+            <a href="mailto:info@servicecentre.com.ng" className="flex w-fit items-center gap-3 break-all hover:text-[#006cdb] hover:underline"><Mail className="h-5 w-5 shrink-0 text-[#006cdb]" aria-hidden />info@servicecentre.com.ng</a>
+          </div>
         </div>
         <div className="grid gap-6 sm:grid-cols-3">
           {footerSections.map((section) => (
-            <div key={section.title}>
-              <p className="text-sm font-semibold">{section.title}</p>
-              <div className="mt-3 grid gap-2 text-sm text-muted-foreground">
+            <nav key={section.title} aria-label={`Footer: ${section.title}`}>
+              <h2 className="text-sm font-semibold">{section.title}</h2>
+              <ul className="mt-3 grid gap-2 text-sm text-[#41536c]">
                 {section.links.map((link) => (
-                  <Link
-                    key={link.href}
+                  <li key={link.href}><Link
                     href={link.href}
-                    className="hover:text-foreground"
+                    className="inline-block py-1 hover:text-[#006cdb] hover:underline hover:underline-offset-4"
                   >
                     {link.label}
-                  </Link>
+                  </Link></li>
                 ))}
-              </div>
-            </div>
+              </ul>
+            </nav>
           ))}
         </div>
       </div>
@@ -63,7 +59,7 @@ export function SiteFooter() {
           <span>
             &copy; {new Date().getFullYear()} Service Centre NG Limited. All rights reserved.
           </span>
-          <span>servicecentre.ng</span>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2"><Link href="/privacy-policy" className="hover:text-[#006cdb] hover:underline">Privacy policy</Link><Link href="/" className="hover:text-[#006cdb] hover:underline">servicecentre.com.ng</Link></div>
         </div>
       </div>
     </footer>

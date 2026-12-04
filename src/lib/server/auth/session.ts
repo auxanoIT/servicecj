@@ -4,7 +4,7 @@ import type { NextRequest, NextResponse } from "next/server";
 
 import { unauthorized } from "@/lib/server/errors";
 
-const ADMIN_COOKIE = "itshop_admin_session";
+const ADMIN_COOKIE = "service-centre_admin_session";
 
 export type AdminSession = {
   adminId: string;

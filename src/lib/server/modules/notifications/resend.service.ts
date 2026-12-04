@@ -27,7 +27,7 @@ export async function sendOrderConfirmation(params: {
 
   return client.emails.send(
     {
-      from: process.env.RESEND_FROM_EMAIL ?? "ITShop Rentals <onboarding@resend.dev>",
+      from: process.env.RESEND_FROM_EMAIL ?? "Service Centre NG <onboarding@resend.dev>",
       to: params.to,
       subject: `Rental request received: ${params.reference}`,
       react: OrderConfirmationEmail(params)
@@ -54,7 +54,7 @@ export async function sendOrderStatusUpdate(params: {
 
   return client.emails.send(
     {
-      from: process.env.RESEND_FROM_EMAIL ?? "ITShop Rentals <onboarding@resend.dev>",
+      from: process.env.RESEND_FROM_EMAIL ?? "Service Centre NG <onboarding@resend.dev>",
       to: params.to,
       subject: `${params.title}: ${params.reference}`,
       react: OrderStatusUpdateEmail(params)
@@ -80,7 +80,7 @@ export async function sendAdminOrderAlert(params: {
 
   return client.emails.send(
     {
-      from: process.env.RESEND_FROM_EMAIL ?? "ITShop Rentals <onboarding@resend.dev>",
+      from: process.env.RESEND_FROM_EMAIL ?? "Service Centre NG <onboarding@resend.dev>",
       to: adminEmail,
       replyTo: params.email,
       subject: `New rental order ${params.reference}`,
@@ -169,7 +169,7 @@ export async function sendLeadMagnetEmail(params: {
 
   return client.emails.send(
     {
-      from: process.env.RESEND_FROM_EMAIL ?? "ITShop Rentals <onboarding@resend.dev>",
+      from: process.env.RESEND_FROM_EMAIL ?? "Service Centre NG <onboarding@resend.dev>",
       to: params.to,
       subject: params.subject,
       react: LeadMagnetEmail({

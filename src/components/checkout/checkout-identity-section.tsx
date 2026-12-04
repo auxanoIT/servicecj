@@ -178,7 +178,7 @@ export function CheckoutIdentitySection({
           required
         />
         <span>
-          I consent to ITShop processing these identity details for rental
+          I consent to Service Centre NG processing these identity details for rental
           verification{" "}
           <Link
             href="/privacy-policy"

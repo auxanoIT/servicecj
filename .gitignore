@@ -31,3 +31,7 @@ test-results
 Thumbs.db
 .vscode
 .idea
+
+# deployment and local audit artifacts
+.vercel
+.lighthouse

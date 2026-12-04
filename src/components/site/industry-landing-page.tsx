@@ -18,9 +18,9 @@ export function IndustryLandingPage({ page, articles }: { page: IndustryLanding;
   const steps = page.steps.items.map((item, index) => ({ ...item, icon: stepIcons[index] }));
   return <main className={styles.page}>
     <JsonLd data={{ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://servicecentre.ng" },
-      { "@type": "ListItem", position: 2, name: "Industries", item: "https://servicecentre.ng/industries" },
-      { "@type": "ListItem", position: 3, name: page.title, item: `https://servicecentre.ng/industries/${page.slug}` },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://servicecentre.com.ng" },
+      { "@type": "ListItem", position: 2, name: "Industries", item: "https://servicecentre.com.ng/industries" },
+      { "@type": "ListItem", position: 3, name: page.title, item: `https://servicecentre.com.ng/industries/${page.slug}` },
     ] }} />
     <JsonLd data={{ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: page.faqs.map(item => ({ "@type": "Question", name: item.question, acceptedAnswer: { "@type": "Answer", text: item.answer } })) }} />
     <nav className={styles.breadcrumbs} aria-label="Breadcrumb"><div className={styles.container}><ol><li><Link href="/">Home</Link></li><li><Link href="/industries">Industries</Link></li><li aria-current="page">{page.title}</li></ol></div></nav>

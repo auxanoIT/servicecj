@@ -10,7 +10,7 @@ Configured 26 November 2026.
 - Plan: Free
 - Optional Neon services: not enabled
 
-Local .env contains the pooled DATABASE_URL, direct DIRECT_URL and independent random session/identity signing secrets. It is excluded by Git. No rental ITShop connection or data was reused.
+Local .env contains the pooled DATABASE_URL, direct DIRECT_URL and independent random session/identity signing secrets. It is excluded by Git. No rental Service Centre NG connection or data was reused.
 
 All seven migrations applied successfully. node scripts-verify-neon.mjs verified the target database, migration count and enquiry write/read inside a rolled-back transaction. Final counts were zero admins, products and enquiries. No email or other external notification was sent.
 

@@ -5,12 +5,16 @@ import { serviceCentreFaqs } from "./service-centre-faqs";
 import { prepareArticleReading } from "../lib/resource-reading";
 import type { GuideBodyBlock } from "../lib/sanity/queries";
 
-test("resource topics retain all seven routes and merge custom published collections", () => {
+test("resource topics retain enabled routes and merge custom published collections", () => {
   const topics = resourceTopics([{ slug: "buying-computers", title: "Published buying guides", description: "From Sanity", services: ["equipment-supply"], articleCount: 4 }, { slug: "workplace", title: "Workplace", description: "Advice", services: [], articleCount: 1 }]);
-  assert.equal(topics.length, 8);
+  assert.equal(topics.length, 7);
   assert.equal(topics.find(topic => topic.slug === "buying-computers")?.articleCount, 4);
   assert.equal(topics.find(topic => topic.slug === "buying-computers")?.title, "Published buying guides");
   assert.ok(topics.some(topic => topic.slug === "workplace"));
+});
+test("removed maintenance collection stays hidden even when present in Sanity", () => {
+  const topics = resourceTopics([{ slug: "it-equipment-maintenance", title: "Maintenance", description: "Existing collection", services: ["upgrades-maintenance"], articleCount: 4 }]);
+  assert.ok(!topics.some(topic => topic.slug === "it-equipment-maintenance"));
 });
 test("search combines all words with the selected topic and handles punctuation", () => {
   const articles = [

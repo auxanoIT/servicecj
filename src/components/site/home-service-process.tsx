@@ -46,7 +46,7 @@ export function HomeServiceProcess() {
               key={item.title}
               className="flex flex-col items-center text-center"
             >
-              <div className="relative flex h-24 w-24 items-center justify-center rounded-full bg-[#edf5fe] text-[#0075ed]">
+              <div className="relative flex h-24 w-24 items-center justify-center rounded-full bg-[#edf5fe] text-[#006cdb]">
                 <item.icon className="h-12 w-12 stroke-[1.7]" aria-hidden />
               </div>
               <h3 className="mt-5 text-lg font-semibold leading-tight">

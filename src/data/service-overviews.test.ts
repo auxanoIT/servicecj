@@ -58,5 +58,7 @@ test("RAM and software services use their specific illustrations, never a networ
   assert.match(upgrades.alt!, /RAM modules/);
   assert.equal(software.image, "/images/subservices/system-optimisation-v1.webp");
   assert.notEqual(software.image, repairs.categories[0].image);
-  assert.equal(getServiceOverview("network-infrastructure")!.categories.find(item => item.slug === "data-storage")!.image, upgrades.image);
+  const businessStorage = getServiceOverview("network-infrastructure")!.categories.find(item => item.slug === "data-storage")!;
+  assert.notEqual(businessStorage.image, upgrades.image);
+  assert.match(businessStorage.alt!, /NAS/);
 });

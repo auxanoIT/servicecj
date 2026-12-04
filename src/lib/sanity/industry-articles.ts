@@ -1,5 +1,6 @@
 import { getSanityClient } from "./client";
 import { indexableGuideFilter } from "./publication";
+import { optimiseSanityImageUrl } from "../site-config";
 
 export type IndustryArticle = { title: string; slug: string; excerpt: string; image?: string; imageAlt?: string };
 export type IndustryArticleDocument = {
@@ -15,7 +16,7 @@ export function selectIndustryArticles(documents: IndustryArticleDocument[], ind
     return !industry || doc.industries?.includes(industry) || doc.relatedPages?.some(page => page.href === `/industries/${industry}`);
   }).sort((a, b) => Date.parse(b.publishedAt!) - Date.parse(a.publishedAt!)).slice(0, limit).map(doc => ({
     title: doc.title!, slug: doc.slug!, excerpt: doc.excerpt!,
-    image: doc.image?.startsWith("https://cdn.sanity.io/images/") ? doc.image : undefined,
+    image: doc.image?.startsWith("https://cdn.sanity.io/images/") ? optimiseSanityImageUrl(doc.image, 1200) : undefined,
     imageAlt: doc.imageAlt,
   }));
 }

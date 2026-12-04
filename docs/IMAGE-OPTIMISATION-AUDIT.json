@@ -1,0 +1,472 @@
+{
+  "changes": [
+    {
+      "before": "/brand/service-centre-horizontal-compact-v2.png",
+      "after": "/brand/service-centre-horizontal-compact-v2.png",
+      "originalBytes": 1034609,
+      "bytes": 89438,
+      "width": 2172,
+      "alpha": false
+    },
+    {
+      "before": "/brand/service-centre-horizontal-v1.png",
+      "after": "/brand/service-centre-horizontal-v1.png",
+      "originalBytes": 1040817,
+      "bytes": 109414,
+      "width": 2172,
+      "alpha": false
+    },
+    {
+      "before": "/brand/service-centre-refined-v1.png",
+      "after": "/brand/service-centre-refined-v1.png",
+      "originalBytes": 1135333,
+      "bytes": 74581,
+      "width": 1536,
+      "alpha": false
+    },
+    {
+      "before": "/brand/service-centre-symbol-transparent-v2.png",
+      "after": "/brand/service-centre-symbol-transparent-v2.png",
+      "originalBytes": 338298,
+      "bytes": 3026,
+      "width": 1254,
+      "alpha": true
+    },
+    {
+      "before": "/brand/service-centre-symbol-v1.png",
+      "after": "/brand/service-centre-symbol-v1.png",
+      "originalBytes": 1067787,
+      "bytes": 6801,
+      "width": 1254,
+      "alpha": false
+    },
+    {
+      "before": "/images/computer-sales/creative-v1.webp",
+      "after": "/images/computer-sales/creative-v1.webp",
+      "originalBytes": 121068,
+      "bytes": 53810,
+      "width": 1100,
+      "alpha": false
+    },
+    {
+      "before": "/images/contact/service-adviser-v1.png",
+      "after": "/images/contact/service-adviser-v1.webp",
+      "originalBytes": 1834638,
+      "bytes": 29820,
+      "width": 1122,
+      "alpha": false
+    },
+    {
+      "before": "/images/hero/power-heavy-work-v2.png",
+      "after": "/images/hero/power-heavy-work-v2.webp",
+      "originalBytes": 1850434,
+      "bytes": 57928,
+      "width": 1672,
+      "alpha": false
+    },
+    {
+      "before": "/images/hero/power-heavy-work-v3.png",
+      "after": "/images/hero/power-heavy-work-v3.webp",
+      "originalBytes": 1936250,
+      "bytes": 62946,
+      "width": 1672,
+      "alpha": false
+    },
+    {
+      "before": "/images/hero/rent-laptops-training.webp",
+      "after": "/images/hero/rent-laptops-training.webp",
+      "originalBytes": 107466,
+      "bytes": 52840,
+      "width": 1672,
+      "alpha": false
+    },
+    {
+      "before": "/images/hero-services/maintenance-v1.webp",
+      "after": "/images/hero-services/maintenance-v1.webp",
+      "originalBytes": 132074,
+      "bytes": 49766,
+      "width": 660,
+      "alpha": true
+    },
+    {
+      "before": "/images/hero-services/networking-v1.webp",
+      "after": "/images/hero-services/networking-v1.webp",
+      "originalBytes": 107270,
+      "bytes": 54134,
+      "width": 660,
+      "alpha": true
+    },
+    {
+      "before": "/images/how-it-works/hero-rental-flow.webp",
+      "after": "/images/how-it-works/hero-rental-flow.webp",
+      "originalBytes": 102622,
+      "bytes": 55638,
+      "width": 1600,
+      "alpha": false
+    },
+    {
+      "before": "/images/industries/business-hardware-care-v1.webp",
+      "after": "/images/industries/business-hardware-care-v1.webp",
+      "originalBytes": 191882,
+      "bytes": 80690,
+      "width": 1500,
+      "alpha": false
+    },
+    {
+      "before": "/images/industries/business-office-hero-v1.webp",
+      "after": "/images/industries/business-office-hero-v1.webp",
+      "originalBytes": 127160,
+      "bytes": 52772,
+      "width": 1500,
+      "alpha": false
+    },
+    {
+      "before": "/images/industries/business-team-laptops-v1.webp",
+      "after": "/images/industries/business-team-laptops-v1.webp",
+      "originalBytes": 202632,
+      "bytes": 91050,
+      "width": 1500,
+      "alpha": false
+    },
+    {
+      "before": "/images/industries/education-equipment-v1.webp",
+      "after": "/images/industries/education-equipment-v1.webp",
+      "originalBytes": 111676,
+      "bytes": 49794,
+      "width": 1440,
+      "alpha": false
+    },
+    {
+      "before": "/images/industries/events-projects-equipment-v1.webp",
+      "after": "/images/industries/events-projects-equipment-v1.webp",
+      "originalBytes": 121196,
+      "bytes": 53336,
+      "width": 1440,
+      "alpha": false
+    },
+    {
+      "before": "/images/industries/retail-hospitality-equipment-v1.webp",
+      "after": "/images/industries/retail-hospitality-equipment-v1.webp",
+      "originalBytes": 100224,
+      "bytes": 43998,
+      "width": 1440,
+      "alpha": false
+    },
+    {
+      "before": "/images/menu-cctv.png",
+      "after": "/images/menu-cctv.webp",
+      "originalBytes": 2030868,
+      "bytes": 24550,
+      "width": 1536,
+      "alpha": false
+    },
+    {
+      "before": "/images/menu-corporate.png",
+      "after": "/images/menu-corporate.webp",
+      "originalBytes": 2234453,
+      "bytes": 40858,
+      "width": 1536,
+      "alpha": false
+    },
+    {
+      "before": "/images/menu-equipment.png",
+      "after": "/images/menu-equipment.webp",
+      "originalBytes": 2024828,
+      "bytes": 33154,
+      "width": 1536,
+      "alpha": false
+    },
+    {
+      "before": "/images/menu-repairs.png",
+      "after": "/images/menu-repairs.webp",
+      "originalBytes": 2279822,
+      "bytes": 37172,
+      "width": 1536,
+      "alpha": false
+    },
+    {
+      "before": "/images/promos/service-centre-consultation-v1.webp",
+      "after": "/images/promos/service-centre-consultation-v1.webp",
+      "originalBytes": 110240,
+      "bytes": 47384,
+      "width": 1200,
+      "alpha": false
+    },
+    {
+      "before": "/images/resources/choose-laptop-desktop-cover-v1.webp",
+      "after": "/images/resources/choose-laptop-desktop-cover-v1.webp",
+      "originalBytes": 197026,
+      "bytes": 79246,
+      "width": 1600,
+      "alpha": false
+    },
+    {
+      "before": "/images/seo-banners/bulk-laptop-rental.png",
+      "after": "/images/seo-banners/bulk-laptop-rental.webp",
+      "originalBytes": 5492236,
+      "bytes": 30252,
+      "width": 4130,
+      "alpha": true
+    },
+    {
+      "before": "/images/seo-banners/laptop-rental-lagos.png",
+      "after": "/images/seo-banners/laptop-rental-lagos.webp",
+      "originalBytes": 6142055,
+      "bytes": 45066,
+      "width": 4050,
+      "alpha": true
+    },
+    {
+      "before": "/images/seo-banners/laptop-rental-price.png",
+      "after": "/images/seo-banners/laptop-rental-price.webp",
+      "originalBytes": 4956335,
+      "bytes": 24216,
+      "width": 4108,
+      "alpha": true
+    },
+    {
+      "before": "/images/services/technical-support.webp",
+      "after": "/images/services/technical-support.webp",
+      "originalBytes": 101150,
+      "bytes": 53794,
+      "width": 1200,
+      "alpha": false
+    },
+    {
+      "before": "/images/subservices/ram-ssd-v1.webp",
+      "after": "/images/subservices/ram-ssd-v1.webp",
+      "originalBytes": 118610,
+      "bytes": 53260,
+      "width": 850,
+      "alpha": true
+    },
+    {
+      "before": "/images/use-cases/businesses.webp",
+      "after": "/images/use-cases/businesses.webp",
+      "originalBytes": 797858,
+      "bytes": 72470,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/events.webp",
+      "after": "/images/use-cases/events.webp",
+      "originalBytes": 1008796,
+      "bytes": 79998,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/hero-businesses.webp",
+      "after": "/images/use-cases/hero-businesses.webp",
+      "originalBytes": 822816,
+      "bytes": 77224,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/hero-events.webp",
+      "after": "/images/use-cases/hero-events.webp",
+      "originalBytes": 1013730,
+      "bytes": 78588,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/hero-individuals.webp",
+      "after": "/images/use-cases/hero-individuals.webp",
+      "originalBytes": 833449,
+      "bytes": 87302,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/hero-ngos.webp",
+      "after": "/images/use-cases/hero-ngos.webp",
+      "originalBytes": 996531,
+      "bytes": 89162,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/hero-remote.webp",
+      "after": "/images/use-cases/hero-remote.webp",
+      "originalBytes": 188212,
+      "bytes": 89850,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/hero-schools.webp",
+      "after": "/images/use-cases/hero-schools.webp",
+      "originalBytes": 239272,
+      "bytes": 97470,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/hero-training.webp",
+      "after": "/images/use-cases/hero-training.webp",
+      "originalBytes": 921946,
+      "bytes": 99048,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/individuals.webp",
+      "after": "/images/use-cases/individuals.webp",
+      "originalBytes": 835311,
+      "bytes": 72810,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/ngos.webp",
+      "after": "/images/use-cases/ngos.webp",
+      "originalBytes": 1071807,
+      "bytes": 93628,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/remote.webp",
+      "after": "/images/use-cases/remote.webp",
+      "originalBytes": 832365,
+      "bytes": 85356,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/schools.webp",
+      "after": "/images/use-cases/schools.webp",
+      "originalBytes": 294832,
+      "bytes": 71946,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/use-cases/training.webp",
+      "after": "/images/use-cases/training.webp",
+      "originalBytes": 947760,
+      "bytes": 95006,
+      "width": 1024,
+      "alpha": false
+    },
+    {
+      "before": "/images/who-we-serve/businesses-v1.webp",
+      "after": "/images/who-we-serve/businesses-v1.webp",
+      "originalBytes": 113148,
+      "bytes": 50484,
+      "width": 960,
+      "alpha": false
+    },
+    {
+      "before": "/images/who-we-serve/estates-property-v2.webp",
+      "after": "/images/who-we-serve/estates-property-v2.webp",
+      "originalBytes": 100666,
+      "bytes": 41834,
+      "width": 900,
+      "alpha": false
+    },
+    {
+      "before": "/images/who-we-serve/events-projects-v2.webp",
+      "after": "/images/who-we-serve/events-projects-v2.webp",
+      "originalBytes": 102298,
+      "bytes": 44986,
+      "width": 900,
+      "alpha": false
+    },
+    {
+      "before": "/images/who-we-serve/ngos-public-v2.webp",
+      "after": "/images/who-we-serve/ngos-public-v2.webp",
+      "originalBytes": 129970,
+      "bytes": 56156,
+      "width": 900,
+      "alpha": false
+    },
+    {
+      "before": "/images/who-we-serve/ngos-v1.webp",
+      "after": "/images/who-we-serve/ngos-v1.webp",
+      "originalBytes": 125254,
+      "bytes": 57522,
+      "width": 960,
+      "alpha": false
+    },
+    {
+      "before": "/images/who-we-serve/schools-v1.webp",
+      "after": "/images/who-we-serve/schools-v1.webp",
+      "originalBytes": 113132,
+      "bytes": 47910,
+      "width": 960,
+      "alpha": false
+    },
+    {
+      "before": "/images/why-choose-us/choosing-v1.webp",
+      "after": "/images/why-choose-us/choosing-v1.webp",
+      "originalBytes": 134180,
+      "bytes": 63800,
+      "width": 1400,
+      "alpha": false
+    },
+    {
+      "before": "/images/why-choose-us/consultancy-v1.webp",
+      "after": "/images/why-choose-us/consultancy-v1.webp",
+      "originalBytes": 147594,
+      "bytes": 68888,
+      "width": 1400,
+      "alpha": false
+    },
+    {
+      "before": "/images/why-choose-us/maintenance-v1.webp",
+      "after": "/images/why-choose-us/maintenance-v1.webp",
+      "originalBytes": 131960,
+      "bytes": 60796,
+      "width": 1400,
+      "alpha": false
+    },
+    {
+      "before": "/images/why-choose-us/networking-v1.webp",
+      "after": "/images/why-choose-us/networking-v1.webp",
+      "originalBytes": 113352,
+      "bytes": 52148,
+      "width": 1400,
+      "alpha": false
+    },
+    {
+      "before": "/images/why-choose-us/printers-v1.webp",
+      "after": "/images/why-choose-us/printers-v1.webp",
+      "originalBytes": 111752,
+      "bytes": 49472,
+      "width": 1400,
+      "alpha": false
+    },
+    {
+      "before": "/images/why-choose-us/security-v1.webp",
+      "after": "/images/why-choose-us/security-v1.webp",
+      "originalBytes": 124398,
+      "bytes": 54960,
+      "width": 1400,
+      "alpha": false
+    },
+    {
+      "before": "/images/why-choose-us/support-v1.webp",
+      "after": "/images/why-choose-us/support-v1.webp",
+      "originalBytes": 113056,
+      "bytes": 51150,
+      "width": 1400,
+      "alpha": false
+    }
+  ],
+  "replacements": {
+    "/images/contact/service-adviser-v1.png": "/images/contact/service-adviser-v1.webp",
+    "/images/hero/power-heavy-work-v2.png": "/images/hero/power-heavy-work-v2.webp",
+    "/images/hero/power-heavy-work-v3.png": "/images/hero/power-heavy-work-v3.webp",
+    "/images/menu-cctv.png": "/images/menu-cctv.webp",
+    "/images/menu-corporate.png": "/images/menu-corporate.webp",
+    "/images/menu-equipment.png": "/images/menu-equipment.webp",
+    "/images/menu-repairs.png": "/images/menu-repairs.webp",
+    "/images/seo-banners/bulk-laptop-rental.png": "/images/seo-banners/bulk-laptop-rental.webp",
+    "/images/seo-banners/laptop-rental-lagos.png": "/images/seo-banners/laptop-rental-lagos.webp",
+    "/images/seo-banners/laptop-rental-price.png": "/images/seo-banners/laptop-rental-price.webp"
+  }
+}

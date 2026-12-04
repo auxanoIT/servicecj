@@ -185,7 +185,7 @@ export function AdminShell({
         </div>
       ) : null}
 
-      {tourOpen && <div role="dialog" aria-label="Enquiry dashboard help" className="fixed inset-0 z-50 grid place-items-center bg-black/50 p-6"><div className="max-w-lg rounded-xl bg-white p-8 text-[#08234a]"><h2 className="text-2xl font-semibold">Manage customer enquiries</h2><p className="mt-4">Open Enquiries to review customer contact details, complete requirements and the enquiry reference. Use Reply by email or call the customer to follow up.</p><button onClick={closeTour} className="mt-6 rounded bg-[#0075ed] px-5 py-3 text-white">Got it</button></div></div>}
+      {tourOpen && <div role="dialog" aria-label="Enquiry dashboard help" className="fixed inset-0 z-50 grid place-items-center bg-black/50 p-6"><div className="max-w-lg rounded-xl bg-white p-8 text-[#08234a]"><h2 className="text-2xl font-semibold">Manage customer enquiries</h2><p className="mt-4">Open Enquiries to review customer contact details, complete requirements and the enquiry reference. Use Reply by email or call the customer to follow up.</p><button onClick={closeTour} className="mt-6 rounded bg-[#006cdb] px-5 py-3 text-white">Got it</button></div></div>}
     </div>
   );
 }

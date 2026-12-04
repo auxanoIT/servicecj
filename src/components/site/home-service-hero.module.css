@@ -6,11 +6,11 @@
 
 .intro { text-align: center; padding: 12px 20px 8px; }
 .intro h1 { max-width: 1040px; margin-inline: auto; font-size: clamp(52px, 6.2vw, 84px); font-weight: 750; line-height: 1.12; letter-spacing: -0.025em; }
-.intro h1 span { color: #0075ed; }
+.intro h1 span { color: #006cdb; }
 .intro p { margin: 26px auto 26px; color: #506177; font-size: 17px; line-height: 1.6; }
-.quote { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 26px; border-radius: 8px; background: #0075ed; color: white; font-size: 15px; font-weight: 650; transition: background 180ms; }
+.quote { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 26px; border-radius: 8px; background: #006cdb; color: white; font-size: 15px; font-weight: 650; transition: background 180ms; }
 .quote:hover { background: #005dc0; }
-.quote:focus-visible, .card:focus-visible, .arrows button:focus-visible { outline: 3px solid #0075ed; outline-offset: 4px; }
+.quote:focus-visible, .card:focus-visible, .arrows button:focus-visible { outline: 3px solid #006cdb; outline-offset: 4px; }
 .carousel { position: relative; max-width: 1120px; margin: 0 auto; padding: 0 56px; }
 .rail { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 36px 4px 12px; scroll-padding-inline: 4px; }
 .rail::-webkit-scrollbar { display: none; }
@@ -29,11 +29,11 @@
 .card h2 { display: flex; align-items: center; justify-content: center; flex: 1; padding: 18px 15px 20px; font-size: 16px; font-weight: 650; line-height: 1.35; }
 .controls { display: flex; align-items: center; margin: 16px 4px 0; }
 .track { position: relative; flex: 1; height: 3px; background: #e5ecf3; border-radius: 6px; overflow: hidden; }
-.track span { position: absolute; height: 100%; border-radius: inherit; background: #0075ed; }
+.track span { position: absolute; height: 100%; border-radius: inherit; background: #006cdb; }
 .arrows button { position: absolute; top: 156px; display: grid; place-items: center; height: 42px; width: 42px; border: 1px solid #dce5ef; border-radius: 50%; background: white; color: #08234a; box-shadow: 0 3px 12px #08234a12; cursor: pointer; }
 .arrows button:first-child { left: 0; }
 .arrows button:last-child { right: 0; }
-.arrows button:hover:not(:disabled) { background: #edf5fe; border-color: #0075ed; }
+.arrows button:hover:not(:disabled) { background: #edf5fe; border-color: #006cdb; }
 .arrows button:disabled { visibility: hidden; pointer-events: none; }
 @media (max-width: 900px) and (min-width: 641px) {
   .carousel { padding-inline: 52px; }

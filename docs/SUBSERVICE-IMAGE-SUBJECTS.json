@@ -1,0 +1,122 @@
+[
+  {
+    "key": "equipment-supply/accessories-storage",
+    "subject": "Computer accessories: a compact keyboard, wireless mouse, USB-C hub, external portable SSD, flash drive and neatly coiled HDMI cable, all separate and recognisable."
+  },
+  {
+    "key": "equipment-supply/bulk-equipment-supply",
+    "subject": "Bulk computer supply: five matching closed silver business laptops neatly stacked next to two open laptops with navy blue screens; small unbranded protective shipping boxes behind."
+  },
+  {
+    "key": "upgrades-maintenance/preventive-maintenance",
+    "subject": "Preventive IT maintenance: a Black Nigerian technician wearing navy blue work clothes, carefully clearing dust from an open desktop computer with an anti-static brush; fan blades and heatsink visible. No liquid."
+  },
+  {
+    "key": "upgrades-maintenance/corrective-maintenance",
+    "subject": "Corrective IT maintenance: open desktop computer chassis beside a detached faulty power supply and a replacement power supply, technician's hands using a multimeter to diagnose the removed unit. Safe powered-off setup."
+  },
+  {
+    "key": "upgrades-maintenance/maintenance-arrangements",
+    "subject": "Corporate IT maintenance: two Black Nigerian IT professionals in navy workwear reviewing a plain maintenance checklist on a tablet beside a compact desktop PC and office printer. No text on checklist."
+  },
+  {
+    "key": "upgrades-maintenance/hardware-maintenance",
+    "subject": "Computer hardware servicing: close-up open desktop case with accessible motherboard, CPU heatsink and cooling fan, technician's hand holding an anti-static brush by the fan, tidy hand tools."
+  },
+  {
+    "key": "upgrades-maintenance/server-network-maintenance",
+    "subject": "Server and network maintenance: open rack-mounted server on a workbench, visible hot-swap drive bays and a technician's hands carefully replacing a server cooling fan, small switch beside it."
+  },
+  {
+    "key": "upgrades-maintenance/installation-relocation",
+    "subject": "IT equipment relocation: desktop monitor and compact PC being carefully packed into fitted protective foam in an open unbranded transport box, keyboard, labelled-without-text cable bundles beside it."
+  },
+  {
+    "key": "printer-copier-support/printer-repairs",
+    "subject": "Printer and copier repair: large multifunction laser printer with front access panel opened, a Black Nigerian technician in navy workwear inspecting a removable toner and paper path assembly."
+  },
+  {
+    "key": "printer-copier-support/printer-setup",
+    "subject": "Printer connectivity: an office laser printer linked by a visible blue Ethernet cable to a small Wi-Fi router next to an open laptop, generic printer icon on laptop screen."
+  },
+  {
+    "key": "network-infrastructure/network-setup",
+    "subject": "Network design and installation: small open communications rack with a switch, patch panel and router, Black Nigerian technician consulting a tablet showing a simple unlabeled network connection diagram."
+  },
+  {
+    "key": "network-infrastructure/structured-cabling",
+    "subject": "Structured network cabling: detailed patch panel with orderly individual blue Cat6 Ethernet cables terminated into RJ45 ports, a cable tester and crimping tool beside it. Neat cable management clearly the main subject."
+  },
+  {
+    "key": "network-infrastructure/wireless-networks",
+    "subject": "Wireless networking: three white circular ceiling-mounted wireless access points presented front and rear, with a PoE network switch and short Ethernet cables, no generic laptop or server rack."
+  },
+  {
+    "key": "network-infrastructure/router-switch-configuration",
+    "subject": "Router and switch configuration: a business network router beside a 24-port managed Ethernet switch, an open laptop connected by a console cable, blue ports and realistic device connectors."
+  },
+  {
+    "key": "network-infrastructure/firewall-configuration",
+    "subject": "Firewall configuration: a dedicated small enterprise firewall appliance with multiple network interfaces and blue Ethernet leads, beside an open laptop with a subtle abstract shield and access-policy toggles, no readable words."
+  },
+  {
+    "key": "network-infrastructure/servers-storage",
+    "subject": "Server installation: two compact rack-mounted enterprise servers, one with front drive bays and one with top cover removed showing CPU heatsinks and memory modules, a slim console monitor with generic setup controls."
+  },
+  {
+    "key": "network-infrastructure/data-storage",
+    "subject": "Business data storage: a four-bay NAS enclosure with one hard-drive tray pulled out, three physical enterprise hard drives and one portable SSD beside it. Storage devices are the main subject, no RAM, no server rack."
+  },
+  {
+    "key": "network-infrastructure/network-maintenance",
+    "subject": "Network troubleshooting: Black Nigerian technician testing a blue Ethernet cable with a handheld network cable tester and tone probe beside a small managed network switch, realistic hand positions."
+  },
+  {
+    "key": "cctv-security/ip-surveillance",
+    "subject": "IP camera surveillance: two distinct white PoE IP cameras, a dome camera and bullet camera connected by blue Ethernet cables to a compact PoE switch and network video recorder."
+  },
+  {
+    "key": "cctv-security/residential-cctv",
+    "subject": "Residential CCTV: a tidy unbranded miniature modern residential entrance wall and front door with a correctly mounted white outdoor camera above, a small recorder and phone showing the same empty home entrance."
+  },
+  {
+    "key": "cctv-security/commercial-cctv",
+    "subject": "Commercial CCTV: small isometric commercial warehouse frontage and office corridor model with visible dome and bullet cameras mounted at entrance and corridor, monitor showing four views of empty business spaces."
+  },
+  {
+    "key": "cctv-security/remote-monitoring",
+    "subject": "Remote video viewing: smartphone and tablet showing matching four-panel CCTV views of an empty entrance, car park, hallway and gate; one camera and compact NVR beside them. No security guards or staffed monitoring claim."
+  },
+  {
+    "key": "cctv-security/cctv-maintenance",
+    "subject": "CCTV maintenance and upgrades: Black Nigerian technician inspecting a detached outdoor bullet camera at a workbench beside an older recorder and replacement surveillance hard drive, small screwdriver."
+  },
+  {
+    "key": "technical-support/corporate-support",
+    "subject": "Corporate IT support: Black Nigerian IT specialist in navy shirt helping an office colleague troubleshoot a desktop workstation, both focused on monitor, keyboard and a small office printer beside the desk vignette."
+  },
+  {
+    "key": "technical-support/remote-onsite-support",
+    "subject": "On-site technical support: Black Nigerian technician with a compact open tool bag beside an office desktop workstation, physically inspecting cable connections behind the monitor, no telephone headset."
+  },
+  {
+    "key": "technical-support/remote-support",
+    "subject": "Remote IT support: Black Nigerian support specialist in navy shirt wearing a headset at an open laptop, laptop screen showing a generic remote desktop support window and simple consent symbol, no passwords or legible text."
+  },
+  {
+    "key": "technical-support/software-support",
+    "subject": "Software installation and configuration: close view of an open business laptop showing a generic application installation progress window, cog settings symbols and three configuration toggles, a USB flash drive beside it."
+  },
+  {
+    "key": "technical-support/infrastructure-assessment",
+    "subject": "IT infrastructure assessment: Black Nigerian IT consultant holding a tablet with an unlabeled inventory grid, looking over a small network cabinet and desktop computer, measuring and evaluating equipment rather than repairing it."
+  },
+  {
+    "key": "technical-support/managed-support",
+    "subject": "Managed IT support: Black Nigerian IT professional overseeing a widescreen display with abstract device-health panels and status indicators, a desktop computer, small network device and support checklist arranged beside them."
+  },
+  {
+    "key": "technical-support/troubleshooting",
+    "subject": "Computer troubleshooting and malware assessment: open business laptop with a generic diagnostic scan and warning triangle on screen, a technician's hands using keyboard beside a small external diagnostic USB device. No sensational hacker imagery."
+  }
+]

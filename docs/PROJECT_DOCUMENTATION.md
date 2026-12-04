@@ -2,13 +2,13 @@
 
 Online payment, external identity verification, scheduled return reminders and remote stock-photo sourcing have been removed from this working project. Checkout submits for manual review and payment arrangements. Identity review remains manual. Product images use a local placeholder pending approved assets. The integration sections below describe the original upstream project, not the current enabled services.
 
-# ITShop Equipment Leasing: Project Documentation and How-To Guide
+# Service Centre NG Limited: Project Documentation and How-To Guide
 
 Last verified against the repository: 15 July 2026.
 
 ## 1. Project overview
 
-ITShop Equipment Leasing is a rental-commerce application for `rent.itshop.ng`. Customers can browse rentable IT equipment, calculate a rental price, add products to a cart, verify their identity, upload supporting documents, pay through Paystack, and follow the order through a private tracking link. Staff use the protected admin area to manage the catalogue and fulfilment lifecycle.
+Service Centre NG Limited is a rental-commerce application for `rent.Service Centre NG.ng`. Customers can browse rentable IT equipment, calculate a rental price, add products to a cart, verify their identity, upload supporting documents, pay through Paystack, and follow the order through a private tracking link. Staff use the protected admin area to manage the catalogue and fulfilment lifecycle.
 
 The application is designed for guest checkout. It does not create customer login accounts. A cryptographically random token in each tracking URL protects access to the customer's order view.
 
@@ -188,7 +188,7 @@ Do not set `NODE_ENV` manually; Next.js and Vercel control it.
 | Variable | Required | Purpose |
 | --- | --- | --- |
 | `RESEND_API_KEY` | For email | Server-side Resend API key. |
-| `RESEND_FROM_EMAIL` | For email | Verified sender, for example `ITShop Rentals <rentals@example.com>`. |
+| `RESEND_FROM_EMAIL` | For email | Verified sender, for example `Service Centre NG <rentals@example.com>`. |
 | `ADMIN_ALERT_EMAIL` | Recommended | Receives new-order and return-reminder alerts. |
 
 ### Paystack
@@ -216,8 +216,8 @@ Do not set `NODE_ENV` manually; Next.js and Vercel control it.
 | `R2_ACCOUNT_ID` | Production uploads | Cloudflare account ID. |
 | `R2_ACCESS_KEY_ID` | Production uploads | S3 API access key. |
 | `R2_SECRET_ACCESS_KEY` | Production uploads | S3 API secret. |
-| `R2_PUBLIC_BUCKET` | Product uploads | Public product image bucket; defaults to `itshop-public`. |
-| `R2_PRIVATE_BUCKET` | Identity documents | Private bucket; defaults to `itshop-private`. |
+| `R2_PUBLIC_BUCKET` | Product uploads | Public product image bucket; defaults to `service-centre-public`. |
+| `R2_PRIVATE_BUCKET` | Identity documents | Private bucket; defaults to `service-centre-private`. |
 | `R2_PUBLIC_BASE_URL` | Product uploads | Public/custom-domain base URL for generated product image URLs. |
 
 ### Sanity
@@ -494,7 +494,7 @@ NIN lookup runs server-side. Do not expose App ID/secret values through `NEXT_PU
 3. Configure the webhook URL:
 
    ```text
-   https://rent.itshop.ng/api/payments/paystack/webhook
+   https://servicecentre.com.ng/api/payments/paystack/webhook
    ```
 
 4. Configure the webhook signing secret expected by the application.
@@ -520,7 +520,7 @@ If Resend is absent, email delivery is skipped/fails safely according to the ser
 5. Configure a webhook to:
 
    ```text
-   https://rent.itshop.ng/api/revalidate/sanity
+   https://servicecentre.com.ng/api/revalidate/sanity
    ```
 
 6. Include the configured revalidation secret in the `x-sanity-secret` request header (or a `secret` query parameter).
@@ -671,7 +671,7 @@ Operationally, identity documents are sensitive personal data. Define and implem
 8. Configure and verify Paystack and Sanity webhooks.
 9. Confirm the Vercel cron has been registered from `vercel.json`.
 10. Run the production smoke/QA checklist below.
-11. Submit `https://rent.itshop.ng/sitemap.xml` to search engines after launch review.
+11. Submit `https://servicecentre.com.ng/sitemap.xml` to search engines after launch review.
 
 Do not run `prisma migrate dev` as the production release command; use `prisma migrate deploy` for already committed migrations.
 
@@ -756,7 +756,7 @@ Restart the Next.js process afterward.
 - Confirm the database is reachable.
 - Confirm `ADMIN_SESSION_SECRET` has at least 32 characters.
 - Rerun `npm.cmd run db:seed` with the intended email/password.
-- Clear the `itshop_admin_session` cookie if its signing secret changed.
+- Clear the `service-centre_admin_session` cookie if its signing secret changed.
 
 ### Identity verification always enters manual review
 

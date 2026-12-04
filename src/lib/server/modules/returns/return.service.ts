@@ -72,7 +72,7 @@ export async function updateReturnRecord(id: string, payload: unknown) {
     },
     PICKUP_SCHEDULED: {
       title: "Return pickup scheduled",
-      message: "ITShop has scheduled return handling for your rental device.",
+      message: "Service Centre NG has scheduled return handling for your rental device.",
       eventTitle: "Return pickup scheduled"
     },
     RECEIVED: {
@@ -92,12 +92,12 @@ export async function updateReturnRecord(id: string, payload: unknown) {
     },
     DAMAGED: {
       title: "Return inspection update",
-      message: "damage was recorded during return inspection. ITShop will follow up with final notes.",
+      message: "damage was recorded during return inspection. Service Centre NG will follow up with final notes.",
       eventTitle: "Damage recorded"
     },
     LOST: {
       title: "Return inspection update",
-      message: "the rented device has been marked as lost. ITShop will follow up with final notes.",
+      message: "the rented device has been marked as lost. Service Centre NG will follow up with final notes.",
       eventTitle: "Device marked lost"
     }
   } as const;

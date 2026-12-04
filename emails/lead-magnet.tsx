@@ -32,11 +32,11 @@ export default function LeadMagnetEmail({
         <Container style={{ margin: "0 auto", maxWidth: 600, padding: "32px 20px" }}>
           <Section style={{ backgroundColor: "#ffffff", border: "1px solid #d9e2dc", borderRadius: 10, padding: 28 }}>
             <Heading style={{ color: "#087443", fontSize: 24, lineHeight: "32px", margin: "0 0 18px" }}>
-              Your ITShop guide is ready
+              Your Service Centre NG guide is ready
             </Heading>
             <Text style={{ fontSize: 16, lineHeight: "26px" }}>{greeting}</Text>
             <Text style={{ fontSize: 16, lineHeight: "26px" }}>
-              Thanks for your interest in ITShop Equipment Leasing. Here is the download link for{" "}
+              Thanks for your interest in Service Centre NG Limited. Here is the download link for{" "}
               <strong>{title}</strong>.
             </Text>
             <Button
@@ -67,7 +67,7 @@ export default function LeadMagnetEmail({
             <Text style={{ color: "#5f6f66", fontSize: 14, lineHeight: "22px" }}>
               Best regards,
               <br />
-              The ITShop Team
+              The Service Centre NG Team
             </Text>
           </Section>
         </Container>

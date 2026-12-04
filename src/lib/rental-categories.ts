@@ -26,41 +26,41 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
     title: "Computer rentals in Nigeria",
     description:
       "Rent laptops and business computers for trainings, offices, exams, events, and short-term teams across Nigeria.",
-    seoTitle: "Computer Rental in Nigeria | ITShop Equipment Leasing",
+    seoTitle: "Computer Rental in Nigeria | Service Centre NG Limited",
     seoDescription:
       "Rent laptops and business computers in Nigeria for trainings, offices, CBT exams, events, and project teams with flexible terms.",
     seoSections: [
       {
-        title: "Renting a Computer Instead of Buying: Why Choose ITShop?",
+        title: "Renting a Computer Instead of Buying: Why Choose Service Centre NG?",
         body: [
           "Buying a new computer can be expensive, especially when you only need it for a short period. Whether you need a laptop for office work, training, exams, a business project, or a temporary team setup, purchasing may not always be the smartest option.",
-          "With ITShop, you can rent the computer or IT equipment you need, use it for the period that suits you, and return it when the job is done.",
+          "With Service Centre NG, you can rent the computer or IT equipment you need, use it for the period that suits you, and return it when the job is done.",
           "This gives you more flexibility, better cost control, and easier access to reliable devices without tying down money in equipment you may not need permanently.",
           "If your work changes, your project ends, your training closes, or your team size reduces, you are not stuck with unused devices. You simply rent based on your current need.",
-          "ITShop makes technology access easier for businesses, schools, training centres, event organisers, NGOs, remote teams, and individuals across Nigeria."
+          "Service Centre NG makes technology access easier for businesses, schools, training centres, event organisers, NGOs, remote teams, and individuals across Nigeria."
         ]
       },
       {
         title: "For Work, Training, Exams, Events, and Everyday Use",
         body: [
           "Technology now supports almost every part of work, learning, and business. But not everyone needs to buy a laptop or computer permanently. Sometimes, you only need devices for a project, exam, training, conference, seminar, onboarding, or temporary office setup.",
-          "That is where ITShop helps.",
+          "That is where Service Centre NG helps.",
           "Businesses can rent laptops for temporary staff, remote teams, consultants, corporate projects, meetings, and office expansion. Training centres can rent bulk laptops for bootcamps, digital skills classes, coding programmes, software training, and workshops.",
-          "Schools and exam centres can use ITShop for CBT exams, academic programmes, e-learning, student projects, and digital assessments. Event organisers can rent laptops, projectors, monitors, printers, scanners, and other IT equipment for registration desks, speaker support, presentations, exhibitions, and event operations.",
-          "Individuals are also covered. Whether you need a laptop for an online interview, freelance work, exams, travel, coding, design, or urgent office tasks, ITShop gives you access to the right device without the pressure of buying immediately.",
-          "From one laptop to bulk rental, ITShop is designed to support different needs with flexible rental periods and clear pricing."
+          "Schools and exam centres can use Service Centre NG for CBT exams, academic programmes, e-learning, student projects, and digital assessments. Event organisers can rent laptops, projectors, monitors, printers, scanners, and other IT equipment for registration desks, speaker support, presentations, exhibitions, and event operations.",
+          "Individuals are also covered. Whether you need a laptop for an online interview, freelance work, exams, travel, coding, design, or urgent office tasks, Service Centre NG gives you access to the right device without the pressure of buying immediately.",
+          "From one laptop to bulk rental, Service Centre NG is designed to support different needs with flexible rental periods and clear pricing."
         ]
       },
       {
         title: "Laptops, Monitors, Projectors, Printers, and More",
         body: [
-          "ITShop is starting with laptop rental as the main service, but the platform is built to support more IT equipment as the business expands.",
+          "Service Centre NG is starting with laptop rental as the main service, but the platform is built to support more IT equipment as the business expands.",
           "Customers can rent laptops based on their work needs. For everyday tasks, office work, documents, browsing, and exams, a Core i5 laptop with 8GB RAM and SSD storage may be enough. For multitasking, training, business work, coding, and heavier productivity, a Core i5 laptop with 16GB RAM gives better performance. For more demanding work like design, data analysis, software tools, presentations, and performance-heavy tasks, a Core i7 laptop with higher storage and memory is a stronger option.",
-          "Beyond laptops, ITShop will also support rental requests for monitors, projectors, printers, scanners, desktops, networking devices, UPS systems, tablets, and other business technology equipment.",
+          "Beyond laptops, Service Centre NG will also support rental requests for monitors, projectors, printers, scanners, desktops, networking devices, UPS systems, tablets, and other business technology equipment.",
           "This means customers do not have to search in different places for every device they need. A business can rent laptops and monitors for a temporary office. A training centre can rent laptops and projectors for a class. An event organiser can request laptops, printers, scanners, and screens for registration and presentations.",
-          "If the device or specification is not listed, customers can make a special specification request, and the ITShop team will confirm availability and pricing.",
-          "Whether you are running a business project, planning an event, organising training, preparing for exams, or handling urgent work, ITShop helps you access the technology you need when you need it.",
-          "Ready to get started? Choose your device, select your rental period, and rent with ITShop today."
+          "If the device or specification is not listed, customers can make a special specification request, and the Service Centre NG Team will confirm availability and pricing.",
+          "Whether you are running a business project, planning an event, organising training, preparing for exams, or handling urgent work, Service Centre NG helps you access the technology you need when you need it.",
+          "Ready to get started? Choose your device, select your rental period, and rent with Service Centre NG today."
         ]
       }
     ]
@@ -75,7 +75,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
     title: "TV and projector rental in Nigeria",
     description:
       "Rent display equipment for presentations, trainings, exhibitions, meetings, classrooms, and events.",
-    seoTitle: "TV and Projector Rental in Nigeria | ITShop Equipment Leasing",
+    seoTitle: "TV and Projector Rental in Nigeria | Service Centre NG Limited",
     seoDescription:
       "Request TV and projector rental in Nigeria for business meetings, classrooms, training programmes, events, and presentations.",
     seoSections: [
@@ -85,7 +85,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "A clear, properly sized display can make a major difference to a presentation, training session, exhibition, or event. However, buying a television or projector may not make financial sense when you only need it for a few days, several weeks, or a temporary programme.",
           "TV and projector rental gives businesses, schools, trainers, event organisers, and project teams access to display equipment for the period they actually need it. Once the meeting, class, activation, or event is complete, the equipment can be returned instead of becoming another item to store and maintain.",
           "Renting also makes it easier to plan around the venue and audience. A boardroom presentation may need a different display from a large training room, exhibition stand, conference stage, or customer-facing product demonstration.",
-          "With ITShop, you can describe the type of event, preferred display, venue, dates, and quantity required. The request can then be reviewed against available equipment, delivery details, and any supporting accessories your setup may need.",
+          "With Service Centre NG, you can describe the type of event, preferred display, venue, dates, and quantity required. The request can then be reviewed against available equipment, delivery details, and any supporting accessories your setup may need.",
           "This provides a practical alternative to making an urgent purchase for equipment that may not be used regularly after the programme ends."
         ]
       },
@@ -95,7 +95,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "Businesses can rent televisions or projectors for board meetings, staff training, strategy sessions, product demonstrations, temporary offices, and client presentations. A shared display helps everyone in the room follow documents, dashboards, videos, and presentation slides more clearly.",
           "Training centres and schools can request projectors for workshops, software classes, academic programmes, seminars, and instructor-led learning. Event organisers can use display equipment for conference presentations, speaker sessions, registration information, exhibition content, brand videos, and audience engagement.",
           "Televisions can be useful in smaller rooms, exhibition booths, reception areas, or locations where a bright direct-view screen is preferred. Projectors may be more suitable when a larger image is required and the venue has an appropriate projection surface, viewing distance, and lighting conditions.",
-          "The right option depends on the room, audience size, available space, ambient light, source device, and type of content. Sharing these details early helps the ITShop team review a more suitable equipment request instead of treating every venue as the same.",
+          "The right option depends on the room, audience size, available space, ambient light, source device, and type of content. Sharing these details early helps the Service Centre NG Team review a more suitable equipment request instead of treating every venue as the same.",
           "Whether you need one display for a focused meeting or multiple screens for a wider programme, the rental period and equipment request can be planned around the actual dates of use."
         ]
       },
@@ -106,7 +106,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "It is also useful to state whether your source will be a laptop, media device, presentation system, or another input. Cable type, adapter needs, resolution, mounting or table placement, and access to a suitable projection surface can all affect the final setup.",
           "If your team also needs computers, you can plan laptops and display equipment within the same rental workflow. This is useful for training rooms, conferences, workshops, temporary offices, and presentations where the content device and the main screen must work together.",
           "Include the event date, delivery location, setup window, programme duration, quantity, and any special instructions in your request. Clear information allows availability, pricing, accessories, and fulfilment requirements to be reviewed before confirmation.",
-          "ITShop helps you request display equipment around the work you need to complete, so your team can focus on the presentation, class, meeting, or event rather than purchasing equipment for short-term use."
+          "Service Centre NG helps you request display equipment around the work you need to complete, so your team can focus on the presentation, class, meeting, or event rather than purchasing equipment for short-term use."
         ]
       }
     ]
@@ -121,7 +121,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
     title: "Gaming and VR rental in Nigeria",
     description:
       "Rent gaming and VR equipment for activations, brand experiences, events, exhibitions, and team sessions.",
-    seoTitle: "Gaming and VR Rental in Nigeria | ITShop Equipment Leasing",
+    seoTitle: "Gaming and VR Rental in Nigeria | Service Centre NG Limited",
     seoDescription:
       "Request gaming and VR rental in Nigeria for events, exhibitions, brand activations, team sessions, and immersive experiences.",
     seoSections: [
@@ -132,7 +132,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "Gaming and VR rental allows event planners, brands, schools, entertainment teams, and organisations to request specialist devices for a defined period. The equipment can support the experience while it is active and be returned when the project is complete.",
           "This approach is useful when you want to test an experience, run a limited campaign, support a temporary gaming area, or serve additional participants without permanently expanding your equipment inventory.",
           "The best device mix depends on the intended activity, number of users, session length, available space, power, displays, and software requirements. Providing a clear brief helps the request move beyond simply asking for a headset or console.",
-          "ITShop reviews rental requests around the actual programme so availability, equipment type, quantities, timing, and operational requirements can be considered before confirmation."
+          "Service Centre NG reviews rental requests around the actual programme so availability, equipment type, quantities, timing, and operational requirements can be considered before confirmation."
         ]
       },
       {
@@ -142,7 +142,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "Event organisers can request equipment for gaming zones, competitions, entertainment lounges, private celebrations, conferences, and technology showcases. Schools and training organisations may also use VR for demonstrations, digital learning programmes, innovation events, and supervised educational experiences.",
           "Companies can include gaming activities in team engagement days, staff events, retreats, or temporary recreation spaces. The rental model keeps the equipment period aligned with the programme instead of requiring a permanent purchase for occasional use.",
           "Different experiences may require VR headsets, gaming systems, controllers, suitable computers, televisions or monitors, networking equipment, and an organised participant flow. The exact combination should be based on the content and expected users.",
-          "From a small supervised demonstration to a larger multi-device activity, sharing the purpose and scale of the event helps the ITShop team review the request in the right context."
+          "From a small supervised demonstration to a larger multi-device activity, sharing the purpose and scale of the event helps the Service Centre NG Team review the request in the right context."
         ]
       },
       {
@@ -152,7 +152,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "Include the venue, dates, operating hours, expected number of participants, preferred games or applications, age group, and estimated session time. For VR activities, available floor space, supervision, movement area, and participant management should also be considered.",
           "Power supply, internet access, screens, audio, controllers, computers, charging, and connections may be part of the wider setup. If you need laptops, displays, or Wi-Fi alongside the gaming equipment, note them in the same request so the full requirement can be reviewed together.",
           "It is also important to allow time for delivery, setup checks, content preparation, and testing before participants arrive. Equipment availability and compatibility should be confirmed rather than assumed from the device name alone.",
-          "A detailed brief helps ITShop assess the rental period, quantity, equipment options, and fulfilment needs for a smoother interactive programme."
+          "A detailed brief helps Service Centre NG assess the rental period, quantity, equipment options, and fulfilment needs for a smoother interactive programme."
         ]
       }
     ]
@@ -167,7 +167,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
     title: "WiFi rental in Nigeria",
     description:
       "Rent WiFi, MiFi, routers, and networking devices for temporary offices, trainings, events, and field work.",
-    seoTitle: "WiFi Rental in Nigeria | ITShop Equipment Leasing",
+    seoTitle: "WiFi Rental in Nigeria | Service Centre NG Limited",
     seoDescription:
       "Request WiFi rental in Nigeria for temporary offices, trainings, events, project teams, and field operations.",
     seoSections: [
@@ -178,7 +178,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "Wi-Fi rental provides a flexible way to request MiFi devices, routers, and temporary networking equipment around the dates of a project. Instead of purchasing devices for occasional use, organisations can plan connectivity for the active period and return the equipment afterward.",
           "This can be useful when a venue has no suitable guest network, a temporary office needs connectivity while longer-term arrangements are being made, or a project team needs portable internet access for field coordination and cloud-based work.",
           "Internet performance depends on factors such as network coverage, location, connected users, device capability, data requirements, and local conditions. A good rental request should therefore describe the work being done rather than focus only on the number of routers required.",
-          "ITShop uses the information provided to review device availability, rental duration, delivery needs, and the connectivity requirement before the request is confirmed."
+          "Service Centre NG uses the information provided to review device availability, rental duration, delivery needs, and the connectivity requirement before the request is confirmed."
         ]
       },
       {
@@ -198,7 +198,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "Consider whether users will browse websites, access email, join video calls, stream content, use cloud software, upload files, or complete online assessments. Also state whether the connection is the main service for the project or an additional option supporting another available network.",
           "Many temporary operations need laptops and internet access together. A training programme may require computers for every participant and connectivity for course platforms. An event may combine Wi-Fi with registration laptops, printers, barcode scanners, or display equipment.",
           "Keeping related equipment in one request makes it easier to review quantities, dates, delivery details, and device responsibilities across the project. It also helps the admin team identify where compatibility or additional information may be needed.",
-          "Network coverage and speed cannot be judged from a device name alone, so final availability and suitability should be reviewed for the location. Give ITShop a detailed brief to help plan a more appropriate temporary connectivity request."
+          "Network coverage and speed cannot be judged from a device name alone, so final availability and suitability should be reviewed for the location. Give Service Centre NG a detailed brief to help plan a more appropriate temporary connectivity request."
         ]
       }
     ]
@@ -213,7 +213,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
     title: "Printer rental in Nigeria",
     description:
       "Rent office printers for registrations, training centres, short-term offices, event desks, and project teams.",
-    seoTitle: "Printer Rental in Nigeria | ITShop Equipment Leasing",
+    seoTitle: "Printer Rental in Nigeria | Service Centre NG Limited",
     seoDescription:
       "Request printer rental in Nigeria for short-term offices, events, registration desks, trainings, and project teams.",
     seoSections: [
@@ -224,7 +224,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "Printer rental allows organisations to request equipment for the actual project period. When the event, programme, or temporary operation ends, the printer can be returned instead of remaining unused at the venue or office.",
           "This option is useful when an existing printer cannot handle an increase in workload, a team is opening a temporary location, or a programme needs additional printing capacity for a defined number of days, weeks, or months.",
           "The right printer depends on what you need to produce. Black-and-white office documents, colour materials, receipts, labels, certificates, training handouts, and high-volume forms may require different printer capabilities and consumables.",
-          "With ITShop, you can describe the workload, location, dates, paper needs, and quantity required so the request can be reviewed against available printer options and fulfilment requirements."
+          "With Service Centre NG, you can describe the workload, location, dates, paper needs, and quantity required so the request can be reviewed against available printer options and fulfilment requirements."
         ]
       },
       {
@@ -244,7 +244,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "State whether printing is the only requirement or if the team also needs scanning and copying. If the workflow uses special applications, network printing, USB connections, or multiple computers, include those details so compatibility can be considered.",
           "Consumables are an important part of printer planning. Clarify expected print volume and ask what is included with the rental, how additional toner or ink is handled, and whether your team will provide paper or request it as part of the arrangement.",
           "Printers often form part of a wider temporary setup. Registration teams may also need laptops, barcode scanners, internet access, and display equipment. Offices and training centres may combine printers with rented computers for a complete working environment.",
-          "Provide the rental dates, delivery address, access instructions, required quantity, and setup deadline. ITShop can then review the equipment request, availability, pricing, and operational details before the rental is confirmed."
+          "Provide the rental dates, delivery address, access instructions, required quantity, and setup deadline. Service Centre NG can then review the equipment request, availability, pricing, and operational details before the rental is confirmed."
         ]
       }
     ]
@@ -259,7 +259,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
     title: "Barcode scanner rental in Nigeria",
     description:
       "Rent barcode scanners for inventory counts, retail activations, event check-in, warehousing, and temporary projects.",
-    seoTitle: "Barcode Scanner Rental in Nigeria | ITShop Equipment Leasing",
+    seoTitle: "Barcode Scanner Rental in Nigeria | Service Centre NG Limited",
     seoDescription:
       "Request barcode scanner rental in Nigeria for inventory counts, retail projects, event check-in, warehouses, and short-term operations.",
     seoSections: [
@@ -270,7 +270,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "Barcode scanner rental gives retailers, warehouses, event organisers, schools, and project teams access to scanning devices for a defined period. The quantity can be planned around the active workforce and returned when the temporary workflow is complete.",
           "This approach can help organisations add short-term scanning capacity without permanently expanding their device inventory. It is also useful when a project involves multiple locations, additional temporary staff, or a deadline that requires more people to scan at the same time.",
           "Not every scanner works with every barcode, device, or software platform. The request should identify what will be scanned, where the data needs to go, and the computers or applications the scanners must work with.",
-          "ITShop reviews the project details, rental dates, quantities, and equipment availability before confirmation, helping the request focus on the operational workflow rather than the scanner name alone."
+          "Service Centre NG reviews the project details, rental dates, quantities, and equipment availability before confirmation, helping the request focus on the operational workflow rather than the scanner name alone."
         ]
       },
       {
@@ -290,7 +290,7 @@ export const rentalCategoryCards: RentalCategoryConfig[] = [
           "Explain whether the scanners need to connect through USB, Bluetooth, or another supported method. Include the operating system, application, inventory platform, event software, or spreadsheet workflow that will receive the scanned information.",
           "If the project also needs laptops, printers, labels, or Wi-Fi, include them in the same equipment request. A registration setup may combine scanners with computers and printers, while a stocktaking team may need several laptops and portable connectivity across the location.",
           "Share the delivery location, rental dates, daily operating hours, number of users, expected scan volume, and any setup or testing deadline. Testing the intended workflow before full operations begin can help identify compatibility issues early.",
-          "A clear technical and operational brief allows ITShop to review available options, quantities, pricing, and fulfilment needs for your barcode scanner rental request in Nigeria."
+          "A clear technical and operational brief allows Service Centre NG to review available options, quantities, pricing, and fulfilment needs for your barcode scanner rental request in Nigeria."
         ]
       }
     ]

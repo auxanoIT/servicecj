@@ -6,7 +6,7 @@ export const serviceGroups = [
     "slug": "equipment-supply",
     "title": "Laptop & Desktop Sales",
     "text": "New and pre-owned laptops and desktop computers for personal, educational and business use. Ask about specifications, availability and pricing.",
-    "image": "/images/menu-equipment.png",
+    "image": "/images/menu-equipment.webp",
     "items": [
       {
         "slug": "laptops-desktops",
@@ -34,7 +34,7 @@ export const serviceGroups = [
     "slug": "repairs-maintenance",
     "title": "Computer Repairs & Upgrades",
     "text": "Diagnostics, repairs and suitable upgrades for laptops and desktop computers.",
-    "image": "/images/menu-repairs.png",
+    "image": "/images/menu-repairs.webp",
     "items": [
       {
         "slug": "laptop-desktop-repairs",
@@ -57,7 +57,7 @@ export const serviceGroups = [
     "slug": "upgrades-maintenance",
     "title": "IT Equipment Maintenance",
     "text": "Scheduled inspections, servicing and maintenance to keep IT equipment in good working condition.",
-    "image": "/images/menu-repairs.png",
+    "image": "/images/menu-repairs.webp",
     "items": [
       {
         "slug": "preventive-maintenance",
@@ -95,7 +95,7 @@ export const serviceGroups = [
     "slug": "printer-copier-support",
     "title": "Printer & Copier Support",
     "text": "Printer and copier diagnostics, troubleshooting, servicing and maintenance, with specialised repairs referred where necessary.",
-    "image": "/images/menu-repairs.png",
+    "image": "/images/menu-repairs.webp",
     "items": [
       {
         "slug": "printers",
@@ -118,7 +118,7 @@ export const serviceGroups = [
     "slug": "network-infrastructure",
     "title": "Networking & IT Infrastructure",
     "text": "Setup, configuration and support for the systems that connect your workplace.",
-    "image": "/images/menu-corporate.png",
+    "image": "/images/menu-corporate.webp",
     "items": [
       {
         "slug": "network-setup",
@@ -166,7 +166,7 @@ export const serviceGroups = [
     "slug": "cctv-security",
     "title": "CCTV & Security Solutions",
     "text": "The following CCTV and security subservices are proposed and subject to confirmation. Contact our team to discuss availability and scope.",
-    "image": "/images/menu-cctv.png",
+    "image": "/images/menu-cctv.webp",
     "items": [
       {
         "slug": "camera-installation",
@@ -204,7 +204,7 @@ export const serviceGroups = [
     "slug": "technical-support",
     "title": "IT Consultancy & Technical Support",
     "text": "Practical IT advice and technical assistance for individuals, businesses and organisations.",
-    "image": "/images/menu-corporate.png",
+    "image": "/images/menu-corporate.webp",
     "items": [
       {
         "slug": "it-consultancy",

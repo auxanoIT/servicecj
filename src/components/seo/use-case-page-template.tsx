@@ -217,7 +217,7 @@ export async function UseCasePageTemplate(props: UseCasePageProps) {
             <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
               {props.relatedPages.map((link) => {
                 const card = relatedPageCards[link.href] ?? {
-                  body: "Explore another ITShop rental page for Nigerian customers.",
+                  body: "Explore another Service Centre NG rental page for Nigerian customers.",
                   image: "/images/categories/computers.webp",
                   imageAlt: link.label,
                 };

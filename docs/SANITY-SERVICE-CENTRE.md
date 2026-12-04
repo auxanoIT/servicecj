@@ -1,6 +1,6 @@
 # Service Centre NG — Sanity setup
 
-Project: `wuqkv16r` (Service Centre NG). Dataset: `production` (public published content). This is a new project, not the ITShop/rental project. No documents in the rental or other existing projects were deleted or migrated.
+Project: `wuqkv16r` (Service Centre NG). Dataset: `production` (public published content). This is an isolated project. No documents in other existing projects were deleted or migrated.
 
 The local website reads published content using the public project ID and dataset in `.env.local`. No read token is needed for this public dataset. Editorial authentication remains with Sanity. A separate, ignored CLI session lives at `.sanity/service-centre-cli.json`, keeping the machine's previous Sanity CLI login unchanged. Never commit that file or copy its contents into website code.
 

@@ -1,6 +1,6 @@
 import { jwtVerify } from "jose";
 
-export const ADMIN_COOKIE_NAME = "itshop_admin_session";
+export const ADMIN_COOKIE_NAME = "service-centre_admin_session";
 
 export function isAdminPath(pathname: string) {
   return pathname === "/admin" || pathname.startsWith("/admin/");

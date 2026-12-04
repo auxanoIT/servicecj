@@ -37,12 +37,12 @@ export async function uploadPrivateObject(params: {
   if (!hasR2Config()) {
     return {
       key: params.key,
-      bucket: process.env.R2_PRIVATE_BUCKET ?? "itshop-private",
+      bucket: process.env.R2_PRIVATE_BUCKET ?? "service-centre-private",
       mock: true
     };
   }
 
-  const bucket = process.env.R2_PRIVATE_BUCKET ?? "itshop-private";
+  const bucket = process.env.R2_PRIVATE_BUCKET ?? "service-centre-private";
   await getR2Client().send(
     new PutObjectCommand({
       Bucket: bucket,
@@ -65,7 +65,7 @@ export async function uploadPublicObject(params: {
     throw new Error("Cloudflare R2 is not configured for public product uploads.");
   }
 
-  const bucket = process.env.R2_PUBLIC_BUCKET ?? "itshop-public";
+  const bucket = process.env.R2_PUBLIC_BUCKET ?? "service-centre-public";
   await getR2Client().send(
     new PutObjectCommand({
       Bucket: bucket,
@@ -96,7 +96,7 @@ export async function getPrivateSignedUrl(key: string, expiresIn = 300) {
   return getSignedUrl(
     getR2Client(),
     new GetObjectCommand({
-      Bucket: process.env.R2_PRIVATE_BUCKET ?? "itshop-private",
+      Bucket: process.env.R2_PRIVATE_BUCKET ?? "service-centre-private",
       Key: key
     }),
     { expiresIn }
@@ -118,7 +118,7 @@ export async function createPrivateUploadUrl(params: {
   const uploadUrl = await getSignedUrl(
     getR2Client(),
     new PutObjectCommand({
-      Bucket: process.env.R2_PRIVATE_BUCKET ?? "itshop-private",
+      Bucket: process.env.R2_PRIVATE_BUCKET ?? "service-centre-private",
       Key: params.key,
       ContentType: params.contentType
     }),
@@ -152,7 +152,7 @@ export async function finalizePrivateIdentityUpload(params: {
     return { key: destinationKey, sizeBytes: 0, mimeType: params.mimeType, mock: true };
   }
 
-  const bucket = process.env.R2_PRIVATE_BUCKET ?? "itshop-private";
+  const bucket = process.env.R2_PRIVATE_BUCKET ?? "service-centre-private";
   const head = await getR2Client().send(new HeadObjectCommand({ Bucket: bucket, Key: params.sourceKey }));
   const sizeBytes = Number(head.ContentLength ?? 0);
   const actualType = head.ContentType ?? params.mimeType;
