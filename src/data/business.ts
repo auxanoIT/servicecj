@@ -251,4 +251,4 @@ export const serviceGroups = [
 ];
 export const businessServices=serviceGroups.map(group=>({title:group.title,text:group.text,href:'/services/'+group.slug}));
 export const businessIndustries = industries.map(({ slug, title, text }) => ({ slug, title, text }));
-export const resourceLinks=[{title:'Insights & articles',text:'Technology guidance and updates.',href:'/resources/insights'},{title:'Equipment guides',text:'Advice for choosing and maintaining your equipment.',href:'/resources/insights'},{title:'Frequently asked questions',text:'Answers about products, requests and support.',href:'/faq'}];
+export const resourceLinks=[{title:'Insights & articles',text:'Technology guidance and updates.',href:'/resources/insights'},{title:'Equipment guides',text:'Advice for choosing your next laptop or desktop.',href:'/resources/insights/buying-computers'},{title:'Frequently asked questions',text:'Answers about products, requests and support.',href:'/faq'}];

@@ -103,6 +103,9 @@ const components: PortableTextComponents<GuideBodyBlock> = {
   }
 };
 
-export function GuideArticleBody({ value }: { value: GuideBodyBlock[] }) {
-  return <PortableText value={value} components={components} />;
+export function GuideArticleBody({ value, headingAnchors }: { value: GuideBodyBlock[]; headingAnchors?: Record<string, string> }) {
+  const articleComponents = headingAnchors ? { ...components, block: { ...components.block as object,
+    h2: ({ children, value: block }: { children?: React.ReactNode; value: { _key?: string } }) => <h2 id={headingAnchors[block._key ?? ""]} className="mb-4 mt-12 scroll-mt-24 text-2xl font-semibold leading-tight tracking-tight md:text-3xl">{children}</h2>,
+  } } : components;
+  return <PortableText value={value} components={articleComponents} />;
 }
