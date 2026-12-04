@@ -94,11 +94,6 @@ const relatedPageCards: Record<
     image: "/images/categories/computers.webp",
     imageAlt: "Available laptop rental products",
   },
-  "/how-it-works": {
-    body: "See how checkout, admin review, payment, delivery, tracking, and return work.",
-    image: "/images/how-it-works/step-delivery-clean.webp",
-    imageAlt: "How ITShop laptop rental works",
-  },
   "/laptop-rental-for-schools-exams-nigeria": {
     body: "Rent laptops for school programmes, assessments, CBT-style setups, and exams.",
     image: "/images/use-cases/schools.webp",

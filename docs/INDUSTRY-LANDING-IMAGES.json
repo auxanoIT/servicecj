@@ -1,0 +1,42 @@
+{
+  "mode": "built-in image_gen",
+  "useCase": "product-mockup",
+  "assets": [
+    {
+      "slug": "education",
+      "prompt": "Use case: product-mockup. Asset type: premium website industry landing hero. Primary request: Photorealistic wide product still-life of school computer lab equipment: two desktop monitors with generic blue educational desktop interfaces, compact towers, a student laptop, keyboard and mouse, small Wi-Fi router and neatly stacked notebooks. A continuous light oak desktop, seamless very pale blue #e1f0ff studio wall, navy and electric blue accents. Landscape 3:2 composition, all equipment fully visible and grouped centrally in the middle 65% width and lower two thirds, comfortable empty pale blue space at top and sides. Front three-quarter view, soft daylight, realistic proportions, crisp professional equipment photography. This is a staged conceptual illustration, no people, no logos, no watermarks, no legible text, no invented certification marks. Screens blue and subtle. Create one single photograph, no panels or collage.",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1fdc9-4d31-78f2-874d-8f5db455b642\\exec-fc42239a-4cb2-43be-adeb-edb081841448.png",
+      "output": "public/images/industries/education-equipment-v1.webp"
+    },
+    {
+      "slug": "retail-hospitality",
+      "prompt": "Use case: product-mockup. Asset type: premium website industry landing hero. Primary request: Photorealistic wide product still-life of retail and hospitality reception equipment: desktop monitor, compact PC, keyboard, mouse, office laser printer, a small receipt printer and Wi-Fi router; a blank hotel key card on the desk. A continuous light oak desktop, seamless very pale blue #e1f0ff studio wall, navy and electric blue accents. Landscape 3:2 composition, all equipment fully visible and grouped centrally in the middle 65% width and lower two thirds, comfortable empty pale blue space at top and sides. Front three-quarter view, soft daylight, realistic proportions, crisp professional equipment photography. This is a staged conceptual illustration, no people, no logos, no watermarks, no legible text, no invented certification marks. Screens blue and subtle. Create one single photograph, no panels or collage.",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1fdc9-4d31-78f2-874d-8f5db455b642\\exec-30358f85-7170-428b-ba81-d4836eff2db9.png",
+      "output": "public/images/industries/retail-hospitality-equipment-v1.webp"
+    },
+    {
+      "slug": "estates-property",
+      "prompt": "Use case: product-mockup. Asset type: premium website industry landing hero. Primary request: Photorealistic wide product still-life of property management IT and CCTV equipment: office laptop, desktop monitor displaying a generic four-panel empty building camera view, two bullet CCTV cameras, network video recorder and small router. A continuous light oak desktop, seamless very pale blue #e1f0ff studio wall, navy and electric blue accents. Landscape 3:2 composition, all equipment fully visible and grouped centrally in the middle 65% width and lower two thirds, comfortable empty pale blue space at top and sides. Front three-quarter view, soft daylight, realistic proportions, crisp professional equipment photography. This is a staged conceptual illustration, no people, no logos, no watermarks, no legible text, no invented certification marks. Screens blue and subtle. Create one single photograph, no panels or collage.",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1fdc9-4d31-78f2-874d-8f5db455b642\\exec-32e49af3-aad4-404c-814f-2adabe22c4ca.png",
+      "output": "public/images/industries/estates-property-equipment-v1.webp"
+    },
+    {
+      "slug": "events-projects",
+      "prompt": "Use case: product-mockup. Asset type: premium website industry landing hero. Primary request: Photorealistic wide product still-life of event registration and project equipment: two open laptops, compact office printer, small network switch, Wi-Fi router, neat Ethernet cables and blank registration lanyards. A continuous light oak desktop, seamless very pale blue #e1f0ff studio wall, navy and electric blue accents. Landscape 3:2 composition, all equipment fully visible and grouped centrally in the middle 65% width and lower two thirds, comfortable empty pale blue space at top and sides. Front three-quarter view, soft daylight, realistic proportions, crisp professional equipment photography. This is a staged conceptual illustration, no people, no logos, no watermarks, no legible text, no invented certification marks. Screens blue and subtle. Create one single photograph, no panels or collage.",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1fdc9-4d31-78f2-874d-8f5db455b642\\exec-8cc3af8d-7e46-4821-b7d8-ae656194fe4f.png",
+      "output": "public/images/industries/events-projects-equipment-v1.webp"
+    },
+    {
+      "slug": "public-institutions-ngos",
+      "prompt": "Use case: product-mockup. Asset type: premium website industry landing hero. Primary request: Photorealistic wide product still-life of programme office IT equipment: three matching business laptops, office laser printer, desktop monitor and small router, with plain unbranded project folders. A continuous light oak desktop, seamless very pale blue #e1f0ff studio wall, navy and electric blue accents. Landscape 3:2 composition, all equipment fully visible and grouped centrally in the middle 65% width and lower two thirds, comfortable empty pale blue space at top and sides. Front three-quarter view, soft daylight, realistic proportions, crisp professional equipment photography. This is a staged conceptual illustration, no people, no logos, no watermarks, no legible text, no invented certification marks. Screens blue and subtle. Create one single photograph, no panels or collage.",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1fdc9-4d31-78f2-874d-8f5db455b642\\exec-c1323124-4d30-4cd1-a474-a8e1ee07a75e.png",
+      "output": "public/images/industries/public-institutions-ngos-equipment-v1.webp"
+    },
+    {
+      "slug": "individuals",
+      "prompt": "Use case: product-mockup. Asset type: premium website industry landing hero. Primary request: Photorealistic wide product still-life of home workspace technology: one open laptop, desktop monitor, compact keyboard, mouse, Wi-Fi router and external SSD on a tidy warm oak desk. A continuous light oak desktop, seamless very pale blue #e1f0ff studio wall, navy and electric blue accents. Landscape 3:2 composition, all equipment fully visible and grouped centrally in the middle 65% width and lower two thirds, comfortable empty pale blue space at top and sides. Front three-quarter view, soft daylight, realistic proportions, crisp professional equipment photography. This is a staged conceptual illustration, no people, no logos, no watermarks, no legible text, no invented certification marks. Screens blue and subtle. Create one single photograph, no panels or collage.",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1fdc9-4d31-78f2-874d-8f5db455b642\\exec-81f31db5-2da2-4af4-a1b6-e37cbaa0cb2b.png",
+      "output": "public/images/industries/individuals-equipment-v1.webp"
+    }
+  ]
+}

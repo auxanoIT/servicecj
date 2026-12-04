@@ -1,83 +1,43 @@
-import { Menu, Phone, ShoppingCart } from "lucide-react";
+import { Phone } from "lucide-react";
 import Link from "next/link";
 
-import { HeaderSearch } from "@/components/site/header-search";
+import { BusinessNavigation } from "@/components/site/business-navigation";
+import { ServiceSearch } from "@/components/site/service-search";
 import { SiteLogo } from "@/components/site/site-logo";
 import { Button } from "@/components/ui/button";
-import { launchProducts } from "@/lib/catalog";
-import { rentalCategoryCards } from "@/lib/rental-categories";
-
-const navItems = [
-  { href: "/equipment/laptops", label: "Laptops" },
-  { href: "/laptop-rental-lagos", label: "Lagos" },
-  { href: "/bulk-laptop-rental", label: "Bulk rental" },
-  { href: "/laptop-rental-price", label: "Prices" },
-  { href: "/faq", label: "FAQ" }
-];
 
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b bg-background/95 backdrop-blur">
       <div className="container-page flex min-h-[92px] flex-wrap items-center justify-between gap-4 py-3 lg:flex-nowrap">
-        <Link href="/" className="flex shrink-0 items-center">
-          <SiteLogo imageClassName="h-12" />
+        <Link href="/" className="flex shrink-0 items-center" aria-label="Service Centre home">
+          <SiteLogo priority />
         </Link>
 
         <a
-          href="tel:+2348062218546"
+          href="tel:+2348064600743"
           className="hidden shrink-0 items-center gap-3 text-sm font-medium xl:flex"
         >
           <Phone className="h-8 w-8" aria-hidden />
           <span className="leading-tight">
-            <span className="block text-xs text-muted-foreground">Contact us 24/7</span>
-            <span className="block text-base font-semibold">+234 806 221 8546</span>
+            <span className="block text-xs text-muted-foreground">Speak to our team</span>
+            <span className="block text-base font-semibold">0806 460 0743</span>
           </span>
         </a>
 
         <div className="order-3 w-full lg:order-none lg:flex lg:flex-1 lg:justify-center">
-          <HeaderSearch products={launchProducts} categories={rentalCategoryCards} />
+          <ServiceSearch />
         </div>
 
         <div className="hidden shrink-0 items-center gap-2 md:flex">
-          <Button asChild variant="outline">
-            <Link href="/how-it-works">How it works</Link>
-          </Button>
-          <Button asChild variant="outline">
-            <Link href="/cart">
-              <ShoppingCart aria-hidden />
-              Cart
-            </Link>
-          </Button>
           <Button asChild>
-            <Link href="/checkout">Checkout</Link>
+            <Link href="/contact">Request a Quote</Link>
           </Button>
         </div>
 
-        <details className="group relative md:hidden">
-          <summary className="flex h-10 w-10 cursor-pointer list-none items-center justify-center rounded-md border bg-card">
-            <Menu className="h-5 w-5" aria-hidden />
-            <span className="sr-only">Open menu</span>
-          </summary>
-          <div className="absolute right-0 mt-3 w-72 rounded-lg border bg-card p-3 shadow-lg">
-            <div className="grid gap-1">
-              {navItems.map((item) => (
-                <Link key={item.href} href={item.href} className="rounded-md px-3 py-2 text-sm hover:bg-muted">
-                  {item.label}
-                </Link>
-              ))}
-              <Link href="/how-it-works" className="rounded-md px-3 py-2 text-sm hover:bg-muted">
-                How it works
-              </Link>
-              <Link href="/cart" className="rounded-md px-3 py-2 text-sm hover:bg-muted">
-                Cart
-              </Link>
-              <Link href="/checkout" className="rounded-md px-3 py-2 text-sm hover:bg-muted">
-                Checkout
-              </Link>
-            </div>
-          </div>
-        </details>
+        <BusinessNavigation mobile />
       </div>
+      <BusinessNavigation />
     </header>
   );
 }

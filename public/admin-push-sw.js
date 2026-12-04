@@ -8,9 +8,9 @@ self.addEventListener("push", (event) => {
     payload = {};
   }
 
-  const title = typeof payload.title === "string" ? payload.title : "ITShop admin";
+  const title = typeof payload.title === "string" ? payload.title : "Service Centre admin";
   const body = typeof payload.body === "string" ? payload.body : "A new admin update is available.";
-  const tag = typeof payload.tag === "string" ? payload.tag : "itshop-admin-update";
+  const tag = typeof payload.tag === "string" ? payload.tag : "service-centre-admin-update";
   const requestedUrl = typeof payload.url === "string" ? payload.url : "/admin/dashboard";
   const target = new URL(requestedUrl, self.location.origin);
   const safeUrl = target.origin === self.location.origin ? target.href : `${self.location.origin}/admin/dashboard`;
@@ -18,8 +18,8 @@ self.addEventListener("push", (event) => {
   event.waitUntil(
     self.registration.showNotification(title, {
       body,
-      icon: "/favicon_of_itshop.svg",
-      badge: "/favicon_of_itshop.svg",
+      icon: "/brand/service-centre-symbol-transparent-v2.png",
+      badge: "/brand/service-centre-symbol-transparent-v2.png",
       tag,
       renotify: false,
       data: { url: safeUrl }

@@ -1,0 +1,22 @@
+{
+  "mode": "Built-in image_gen edit",
+  "transparent_background": true,
+  "assets": [
+    {
+      "key": "keyboard",
+      "prompt": "Edit this keyboard product image: remove the entire white background and ground plane to genuine transparent alpha. Preserve the exact keyboard, its shape, angle, materials, colour, blue screen if present, details and proportions. No new objects, no labels, no background or card. Keep the whole product inside the image with a modest safe margin. Clean professional cutout edges, no white rectangle, no opaque white halo.",
+      "source": "public/images/showcase/keyboard-v1.webp",
+      "original": "../client-materials/generated-subservices/keyboard-transparent-v1.png",
+      "web": "public/images/subservices/keyboard-transparent-v1.webp"
+    },
+    {
+      "key": "laptop",
+      "prompt": "Edit this laptop product image: remove the entire white background and ground plane to genuine transparent alpha. Preserve the exact laptop, its shape, angle, materials, colour, blue screen if present, details and proportions. No new objects, no labels, no background or card. Keep the whole product inside the image with a modest safe margin. Clean professional cutout edges, no white rectangle, no opaque white halo.",
+      "source": "public/images/showcase/laptop-v1.webp",
+      "original": "../client-materials/generated-subservices/laptop-transparent-v1.png",
+      "web": "public/images/subservices/laptop-transparent-v1.webp"
+    }
+  ],
+  "optimization": "Trim margins, contain in 850 x 700 transparent canvas, WebP quality 90. Existing images remain available.",
+  "otherCards": "Other service overview cards reuse existing transparent hero-service illustrations."
+}

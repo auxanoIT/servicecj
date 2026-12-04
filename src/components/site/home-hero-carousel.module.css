@@ -1,0 +1,59 @@
+.section { background: #fff; padding-bottom: 24px; }
+.stage { position: relative; overflow: hidden; border-radius: 14px; background: #f7faff; color: #08234a; }
+.track { display: grid; }
+.slide { position: relative; grid-area: 1 / 1; min-width: 0; min-height: 520px; isolation: isolate; opacity: 0; pointer-events: none; transition: opacity 800ms cubic-bezier(.4, 0, .2, 1); }
+.slide.active { opacity: 1; pointer-events: auto; }
+.photo {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  /* Fade the photograph itself into the canvas, keeping the clear side crisp. */
+  --photo-blend: linear-gradient(90deg, transparent 25%, rgba(0,0,0,.01) 32%, rgba(0,0,0,.04) 38%, rgba(0,0,0,.16) 44%, rgba(0,0,0,.4) 50%, rgba(0,0,0,.68) 56%, rgba(0,0,0,.87) 62%, rgba(0,0,0,.97) 68%, #000 76%);
+  -webkit-mask-image: var(--photo-blend);
+  mask-image: var(--photo-blend);
+}
+.image { object-fit: cover; object-position: 75% center; }
+.content { display: flex; flex-direction: column; justify-content: center; min-height: 520px; max-width: 590px; padding: 65px 48px 95px; }
+.heading { margin: 0; color: #08234a; font-size: clamp(40px, 4.5vw, 58px); font-weight: 700; line-height: 1.07; letter-spacing: -.04em; }
+.description { max-width: 345px; margin: 22px 0 30px; color: #41536c; font-size: 16px; line-height: 1.65; }
+.actions { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+.primary, .explore { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; gap: 9px; font-size: 14px; font-weight: 600; text-decoration: none; transition: background-color 150ms, color 150ms; }
+.primary { padding: 0 20px; border-radius: 6px; background: #0075ed; color: #fff; box-shadow: 0 6px 18px #001a391a; }
+.primary:hover { background: #005fc4; }
+.explore { color: #08234a; }
+.explore:hover { color: #0066ce; }
+.controls { position: absolute; bottom: 25px; left: 43px; right: 25px; display: flex; align-items: center; justify-content: space-between; }
+.dots { display: flex; align-items: center; gap: 3px; }
+.dot { display: grid; place-items: center; min-height: 44px; min-width: 28px; padding: 10px 5px; border: 0; background: transparent; cursor: pointer; }
+.dot span { display: block; width: 7px; height: 7px; border-radius: 12px; background: #08234a33; transition: width 180ms; }
+.dot[aria-pressed="true"] span { width: 24px; background: #0075ed; }
+.arrows { display: flex; gap: 8px; }
+.arrow { display: grid; place-items: center; height: 44px; width: 44px; border-radius: 50%; border: 1px solid #08234a1c; background: #ffffffed; color: #08234a; cursor: pointer; }
+.arrow:hover { background: #edf5ff; }
+.stage a:focus-visible, .stage button:focus-visible { outline: 3px solid #0075ed; outline-offset: 4px; }
+@media (min-width: 768px) and (max-width: 1023px) {
+  .content { max-width: 490px; padding-left: 36px; }
+  .heading { font-size: 44px; }
+  .controls { left: 31px; }
+}
+@media (max-width: 767px) {
+  .stage { border-radius: 12px; }
+  .slide { min-height: 590px; }
+  .content { min-height: 0; max-width: none; padding: 36px 25px 285px; }
+  .heading { font-size: clamp(32px, 7.9vw, 44px); }
+  .description { max-width: 300px; font-size: 14px; margin: 18px 0 22px; }
+  .photo {
+    top: auto;
+    height: 62%;
+    /* Start the fade at the image's own edge to avoid a visible horizontal seam. */
+    --photo-blend: linear-gradient(180deg, transparent 0%, rgba(0,0,0,.02) 8%, rgba(0,0,0,.12) 17%, rgba(0,0,0,.4) 28%, rgba(0,0,0,.75) 40%, rgba(0,0,0,.94) 51%, #000 62%);
+  }
+  .image { object-position: center 48%; }
+  .actions { gap: 16px; }
+  .primary, .explore { font-size: 13px; }
+  .primary { padding: 0 16px; }
+  .controls { left: 16px; right: 16px; bottom: 16px; padding: 2px 8px; border-radius: 30px; background: #ffffffed; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .slide, .dot span, .primary, .explore { transition: none; }
+}

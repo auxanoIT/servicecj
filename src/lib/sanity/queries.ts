@@ -1,3 +1,4 @@
+import { publishedGuideFilter, indexableGuideFilter } from "./publication";
 import { getSanityClient } from "@/lib/sanity/client";
 import type { SeoLandingPage } from "@/lib/catalog";
 import type { PolicyPageContent } from "@/lib/policies";
@@ -23,6 +24,10 @@ type SanitySeoLandingPage = {
 };
 
 export type SanityGuideArticle = {
+  quickAnswer?: string; metaTitle?: string; metaDescription?: string; indexStatus?: string;
+  services?: string[]; industries?: string[];
+  topicCluster?: { title: string; slug: string };
+  coverImage?: { url: string; alt?: string };
   title: string;
   slug: string;
   excerpt: string;
@@ -119,22 +124,7 @@ const activeLeadMagnetQuery = `*[
   "pdfFileName": pdfFile.asset->originalFilename
 }`;
 
-function getDevelopmentLeadMagnetMock() {
-  if (process.env.NODE_ENV === "production") return null;
-
-  return {
-    id: "development-lead-magnet-preview",
-    title: "Get the Free Laptop Rental Planning Guide",
-    subtitle:
-      "Plan laptop rentals for trainings, exams, events, business projects, and temporary teams in Nigeria. Enter your email and we will send the PDF link.",
-    buttonText: "Preview only - add Sanity offer",
-    successTitle: "Preview complete",
-    successMessage:
-      "This mock disappears when you publish an active Lead Magnet in Sanity.",
-    delayHours: 2,
-    isPreview: true
-  } satisfies PublicLeadMagnet;
-}
+function getDevelopmentLeadMagnetMock(): PublicLeadMagnet | null { return null; }
 
 function normalizePublicLeadMagnet(offer: Partial<LeadMagnetDelivery> | null) {
   if (!offer?.id || !offer.title || !offer.subtitle) return null;
@@ -156,8 +146,8 @@ function normalizeLeadMagnetDelivery(offer: Partial<LeadMagnetDelivery> | null) 
 
   return {
     ...publicOffer,
-    emailSubject: offer.emailSubject ?? `Your ITShop guide: ${publicOffer.title}`,
-    emailPreview: offer.emailPreview ?? "Your ITShop guide is ready to download.",
+    emailSubject: offer.emailSubject ?? `Your Service Centre NG guide: ${publicOffer.title}`,
+    emailPreview: offer.emailPreview ?? "Your Service Centre NG guide is ready to download.",
     pdfUrl: offer.pdfUrl,
     pdfFileName: offer.pdfFileName
   } satisfies LeadMagnetDelivery;
@@ -352,12 +342,8 @@ export async function getPolicyPageFromSanity(slug: string, fallback: PolicyPage
   }
 }
 
-export async function getGuideArticleFromSanity(slug: string) {
-  const client = getSanityClient();
-  if (!client) return null;
-
-  const query = `*[
-    _type == "guideArticle"
+export const guideArticleQuery = `*[
+    ${publishedGuideFilter}
     && slug.current == $slug
   ][0]{
     title,
@@ -371,14 +357,24 @@ export async function getGuideArticleFromSanity(slug: string) {
         "dimensions": asset->metadata.dimensions
       }
     },
-    primaryKeyword,
-    author,
+    primaryKeyword, quickAnswer, metaTitle, metaDescription, indexStatus, services, industries,
+    "topicCluster": topicCluster->{title, "slug": slug.current},
+    "coverImage": coverImage{"url": asset->url, alt},
+    "author": coalesce(authorProfile->name, author),
     publishedAt,
     relatedPages[]{ href, label },
     faqs[]{ question, answer }
   }`;
 
+export async function getGuideArticleFromSanity(slug: string) {
+  const client = getSanityClient();
+  if (!client) return null;
+
+
+
   let guide: {
+    quickAnswer?: string; metaTitle?: string; metaDescription?: string; indexStatus?: string;
+    services?: string[]; industries?: string[]; topicCluster?: { title: string; slug: string }; coverImage?: { url: string; alt?: string };
     title?: string;
     slug?: string;
     excerpt?: string;
@@ -392,7 +388,7 @@ export async function getGuideArticleFromSanity(slug: string) {
 
   try {
     guide = await client.fetch<typeof guide>(
-      query,
+      guideArticleQuery,
       { slug },
       { next: { tags: ["sanity-pages", `sanity-guide-${slug}`] } }
     );
@@ -409,6 +405,8 @@ export async function getGuideArticleFromSanity(slug: string) {
     excerpt: guide.excerpt,
     body: guide.body ?? [],
     primaryKeyword: guide.primaryKeyword,
+    quickAnswer: guide.quickAnswer, metaTitle: guide.metaTitle, metaDescription: guide.metaDescription, indexStatus: guide.indexStatus,
+    services: guide.services, industries: guide.industries, topicCluster: guide.topicCluster, coverImage: guide.coverImage,
     author: guide.author,
     publishedAt: guide.publishedAt,
     relatedPages:
@@ -427,11 +425,7 @@ export async function getPublishedGuideSummariesFromSanity() {
   if (!client) return [];
 
   const query = `*[
-    _type == "guideArticle"
-    && defined(slug.current)
-    && defined(title)
-    && defined(excerpt)
-    && (indexStatus == "index" || !defined(indexStatus))
+    ${indexableGuideFilter}
   ] | order(coalesce(publishedAt, _createdAt) desc){
     title,
     "slug": slug.current,

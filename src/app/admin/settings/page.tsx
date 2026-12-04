@@ -57,7 +57,7 @@ export default async function AdminSettingsPage({
       <form action={updateSettingsAction} className="mt-5 grid max-w-2xl gap-4 rounded-lg border bg-card p-5">
         <div className="grid gap-2">
           <Label htmlFor="email">Business email</Label>
-          <Input id="email" name="email" type="email" defaultValue={contact?.email ?? "support@itshop.ng"} required />
+          <Input id="email" name="email" type="email" defaultValue={contact?.email ?? "info@servicecentre.com.ng"} required />
         </div>
         <div className="grid gap-2 md:grid-cols-2">
           <div className="grid gap-2">
@@ -84,7 +84,7 @@ export default async function AdminSettingsPage({
             id="emailTemplates"
             name="emailTemplates"
             defaultValue={settings.emailTemplates?.notes ?? ""}
-            placeholder="Order, payment, document, delivery, and return email notes"
+            placeholder="Customer enquiry and quotation email notes"
           />
         </div>
         <Button type="submit" disabled={!databaseReady}>

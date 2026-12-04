@@ -3,12 +3,7 @@ import Link from "next/link";
 
 import type { PolicyBlock, PolicyPageContent } from "@/lib/policies";
 
-const policyLinks = [
-  { href: "/terms-and-conditions", label: "Terms and conditions" },
-  { href: "/rental-agreement", label: "Rental agreement" },
-  { href: "/delivery-return-policy", label: "Delivery and returns" },
-  { href: "/privacy-policy", label: "Privacy policy" }
-];
+const policyLinks = [{ href: "/privacy-policy", label: "Privacy policy" }, { href: "/contact", label: "Contact our team" }];
 
 function formatPolicyDate(date?: string) {
   if (!date) return null;
@@ -51,7 +46,7 @@ export function PolicyPageTemplate({ page }: { page: PolicyPageContent }) {
             {page.title}
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-white/68">
-            Clear information about how ITShop manages rentals, customer responsibilities, service delivery, and data.
+            Information about how Service Centre handles website enquiries and customer details.
           </p>
           {lastUpdated || page.version ? (
             <div className="mt-7 flex flex-wrap items-center justify-center gap-3 text-sm text-white/65">
@@ -90,7 +85,7 @@ export function PolicyPageTemplate({ page }: { page: PolicyPageContent }) {
             <ShieldCheck className="h-6 w-6 text-primary" aria-hidden />
             <h2 className="mt-4 font-semibold">Need clarification?</h2>
             <p className="mt-2 text-sm leading-6 text-muted-foreground">
-              Contact ITShop before placing an order if any part of this document is unclear.
+              Contact Service Centre if you have questions about this information.
             </p>
             <Link href="/contact" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-primary hover:underline">
               Contact support
@@ -104,7 +99,7 @@ export function PolicyPageTemplate({ page }: { page: PolicyPageContent }) {
             <div className="flex items-start gap-3 text-sm leading-6 text-muted-foreground">
               <ShieldCheck className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden />
               <p>
-                Please read this document carefully. It forms part of the information used to explain ITShop&apos;s rental service and customer obligations.
+                Please review how information submitted through our website is used.
               </p>
             </div>
           </div>
@@ -165,7 +160,7 @@ export function PolicyPageTemplate({ page }: { page: PolicyPageContent }) {
                 </div>
               </div>
               <Link href="/contact" className="text-sm font-semibold text-primary hover:underline">
-                Speak with ITShop
+                Speak with Service Centre
               </Link>
             </div>
           </footer>
@@ -180,7 +175,7 @@ export function PolicyPageTemplate({ page }: { page: PolicyPageContent }) {
               <h2 className="mt-2 text-2xl font-semibold">Related documents</h2>
             </div>
             <p className="max-w-lg text-sm leading-6 text-muted-foreground">
-              Review the complete set of terms that support a clear and accountable rental process.
+              Find privacy information or speak with our team.
             </p>
           </div>
           <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

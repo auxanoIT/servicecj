@@ -1,0 +1,6 @@
+{
+  "mode": "Built-in image_gen",
+  "prompt": "Use case: photorealistic-natural. Create a premium editorial photograph for Service Centre NG, a technology sales and support company in Lagos, Nigeria. Landscape 3:2 composition. A friendly Black Nigerian female customer and Black Nigerian male IT specialist in a neat navy blue polo with subtle electric-blue collar detail, seated side by side at a clean white consultation desk, discussing a silver laptop and an external monitor. Specialist naturally pointing to laptop while customer considers options. Authentic professional interaction, realistic hands, tasteful modern technology showroom with a few softly blurred laptops behind them. Brand palette navy #08234a, electric blue #0075ed and white, natural warm skin tones, soft daylight, polished but approachable, realistic photographic detail. Frame people and laptop centrally with safe crop margins for responsive website image. No logos, text, watermarks, UI overlays, badges or lettering on clothing. This is a consultation about equipment specifications, not a repair scene.",
+  "original": "../client-materials/generated-promos/service-centre-consultation-v1.png",
+  "web": "public/images/promos/service-centre-consultation-v1.webp"
+}

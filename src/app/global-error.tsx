@@ -23,7 +23,7 @@ export default function GlobalError({
           }}
         >
           <section style={{ maxWidth: 520 }}>
-            <p style={{ margin: 0, color: "#087443", fontWeight: 700 }}>ITShop Equipment Leasing</p>
+            <p style={{ margin: 0, color: "#087443", fontWeight: 700 }}>Service Centre NG Limited</p>
             <h1 style={{ margin: "12px 0", fontSize: 32, lineHeight: 1.15 }}>Something went wrong</h1>
             <p style={{ margin: "0 0 20px", color: "#647067", lineHeight: 1.6 }}>
               The page could not be loaded. Try again, or return to the homepage.

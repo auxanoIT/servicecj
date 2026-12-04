@@ -1,0 +1,19 @@
+{
+  "mode": "Built-in image_gen",
+  "transparent_background": false,
+  "assets": [
+    {
+      "key": "desktop",
+      "prompt": "Generate a very wide panoramic 3:1 aspect ratio premium product photography asset ONLY, no website UI or text. Service Centre NG office equipment still life on a long light oak desk against a seamless pale ice-blue #edf5ff studio background. Whole scene from left to right: one closed silver laptop, one open silver laptop with rich blue abstract wallpaper, a desktop monitor with matching abstract blue wallpaper behind a slim black keyboard and ergonomic mouse, a compact white laser printer and a small black Wi-Fi router with three antennas. One small laptop SODIMM RAM stick, a small silver SSD and a precision screwdriver laid neatly at front left of desk, technically plausible scale. Clear separation between devices, physically realistic geometry, no product brands or lettering. Arrange all essential objects in a compact horizontal band in the middle 60 percent of image height, with generous safe margin above monitor and below tabletop. Desk extends edge to edge at bottom. Bright soft studio lighting, realistic shadows, navy and silver materials, polished commercial photograph. No people, logos, annotation labels, lines, card backgrounds or watermarks. Premium clean contemporary photographic composition for a website hero, not an infographic.",
+      "original": "../client-materials/generated-industries/business-workstation-desktop-v1.png",
+      "web": "public/images/industries/business-workstation-desktop-v1.webp"
+    },
+    {
+      "key": "mobile",
+      "prompt": "Generate a 4:3 aspect ratio premium product photography asset ONLY, no website UI or text. Compact mobile-friendly office equipment still life for Service Centre NG on a light oak tabletop against a seamless pale ice-blue #edf5ff studio background. An open silver business laptop with rich blue abstract wallpaper front left, a desktop monitor with matching blue abstract wallpaper centrally behind it, a small black keyboard directly below monitor, a compact white laser printer right rear and a modest black Wi-Fi router with three antennas front right. All equipment fully visible, recognisable and carefully grouped, enough safe margins around ALL devices for responsive cropping. Accurate realistic proportions and keyboard details, no gigantic RAM or floating objects, no screens full of writing. The devices together fill 80 percent of the frame width and central 70 percent of height. Table spans edge to edge at bottom. Bright soft studio light, clean shadows, beautiful metal/plastic materials. No people, brands, logos, text, arrows, annotations, website cards or watermarks. Crisp premium commercial photograph.",
+      "original": "../client-materials/generated-industries/business-workstation-mobile-v1.png",
+      "web": "public/images/industries/business-workstation-mobile-v1.webp"
+    }
+  ],
+  "notes": "Separate desktop panorama and compact mobile composition. Text, service annotations and links are rendered in HTML/CSS. Enquiry navigation rows from the mockup are omitted at the user's request."
+}

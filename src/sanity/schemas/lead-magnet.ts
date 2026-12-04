@@ -1,8 +1,8 @@
-import { defineField, defineType } from "@/sanity/schema-helpers";
+import { defineField, defineType } from "sanity";
 
 export const leadMagnet = defineType({
   name: "leadMagnet",
-  title: "Lead Magnet",
+  title: "Downloadable Resource",
   type: "document",
   fields: [
     defineField({
@@ -41,13 +41,13 @@ export const leadMagnet = defineType({
       name: "emailSubject",
       title: "Email subject",
       type: "string",
-      initialValue: "Your ITShop laptop rental guide"
+      initialValue: "Your Service Centre NG guide"
     }),
     defineField({
       name: "emailPreview",
       title: "Email preview text",
       type: "string",
-      initialValue: "Your ITShop guide is ready to download."
+      initialValue: "Your Service Centre NG guide is ready to download."
     }),
     defineField({
       name: "pdfFile",
@@ -69,7 +69,7 @@ export const leadMagnet = defineType({
       name: "isActive",
       title: "Active",
       type: "boolean",
-      initialValue: true
+      initialValue: false
     })
   ]
 });

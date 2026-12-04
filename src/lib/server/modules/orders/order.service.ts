@@ -158,7 +158,7 @@ export async function createGuestOrder(payload: unknown) {
         trackingToken,
         customerId: customer.id,
         status: "UNDER_REVIEW",
-        paymentStatus: input.paymentMethod === "PAYSTACK" ? "PENDING" : "MANUAL_REVIEW",
+        paymentStatus: "MANUAL_REVIEW",
         rentalStartDate: input.rentalStartDate,
         returnDate: input.returnDate,
         rentalDays,
@@ -194,7 +194,7 @@ export async function createGuestOrder(payload: unknown) {
             {
               key: "order-submitted",
               title: "Rental request received",
-              body: "Your rental request has been received. Payment starts immediately while identity documents, stock, and delivery details remain under review."
+              body: "Your rental request has been received. Our team will review identity documents, stock and delivery details, then discuss payment arrangements with you."
             }
           ]
         }
@@ -268,7 +268,17 @@ export async function createGuestOrder(payload: unknown) {
   // failed to the customer. Resend idempotency handles later retries.
   await Promise.allSettled([
     sendOrderConfirmation({ to: input.email, name: customerName, reference, total, trackingUrl }),
-    sendAdminOrderAlert({ reference, customerName, total }),
+    sendAdminOrderAlert({ reference, customerName, total, email: input.email, details: [
+      `Name: ${customerName}`, `Email: ${input.email}`, `Phone: ${input.phone}`,
+      `Customer type: ${input.customerType}`, `Company: ${input.companyName || "Not provided"}`,
+      `Delivery address: ${input.deliveryAddress}`, `City: ${input.city}`, `State: ${input.state}`,
+      `Rental start: ${input.rentalStartDate.toISOString()}`, `Return date: ${input.returnDate.toISOString()}`,
+      `Purpose: ${input.purpose}`, `Notes: ${input.notes || "None"}`, `Payment method: ${input.paymentMethod}`,
+      `Agreement accepted: ${input.agreementAccepted ? "Yes" : "No"}`,
+      "Equipment:", ...pricedItems.map(item => `${item.productSlug} — quantity ${item.quantity}`),
+      "", "Review the complete order and identity documents securely in the admin dashboard.",
+      `Admin path: /admin/orders/${order.id}`,
+    ].join("\n") }),
     sendAdminPushNotification({
       title: "New rental order",
       body: `${reference} has been submitted and is ready for admin review.`,

@@ -32,7 +32,7 @@ export async function POST(request: NextRequest) {
         where: { email: input.email }
       });
     } else {
-      const seedEmail = process.env.ADMIN_SEED_EMAIL ?? "admin@itshop.ng";
+      const seedEmail = process.env.ADMIN_SEED_EMAIL ?? "info@servicecentre.com.ng";
       const seedPassword = process.env.ADMIN_SEED_PASSWORD;
       if (!seedPassword) {
         throw badRequest("Set ADMIN_SEED_PASSWORD or configure DATABASE_URL before admin login");
@@ -41,7 +41,7 @@ export async function POST(request: NextRequest) {
         input.email === seedEmail && input.password === seedPassword
           ? {
               id: "local-admin",
-              name: process.env.ADMIN_SEED_NAME ?? "ITShop Admin",
+              name: process.env.ADMIN_SEED_NAME ?? "Service Centre Admin",
               email: seedEmail,
               role: "SUPER_ADMIN",
               isActive: true

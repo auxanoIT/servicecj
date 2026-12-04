@@ -1,0 +1,35 @@
+{
+  "mode": "Built-in image_gen",
+  "assets": [
+    {
+      "key": "maintenance",
+      "prompt": "Premium photorealistic website promotional card background, landscape 4:3, for Nigerian IT company. Black Nigerian IT technician in navy workwear carefully servicing an open desktop tower, equipment and technician in lower half and right. Top 45 percent is uncluttered pale ice blue wall suitable for NAVY text added in HTML. Seamless professional scene, realistic people and equipment, soft daylight, navy white and electric blue accents. Full subject inside edges. No text, no logos, no branding, no watermarks, no UI, no buttons.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c as C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-a8508865-7da8-435f-9542-de3aa4c04fd5.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "asset": "public/images/why-choose-us/maintenance-v1.webp"
+    },
+    {
+      "key": "printers",
+      "prompt": "Premium photorealistic website promotional card background, landscape 4:3, for Nigerian IT company. Black Nigerian IT technician in navy workwear servicing a white multifunction office printer and copier, open paper tray and maintenance tools, equipment and technician in lower half and right. Top 45 percent is uncluttered pale ice blue wall suitable for NAVY text added in HTML. Seamless professional scene, realistic people and equipment, soft daylight, navy white and electric blue accents. Full subject inside edges. No text, no logos, no branding, no watermarks, no UI, no buttons.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c as C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-6f7fc1ce-179b-4984-9b4d-e172f0d46dd9.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "asset": "public/images/why-choose-us/printers-v1.webp"
+    },
+    {
+      "key": "networking",
+      "prompt": "Premium photorealistic website promotional card background, landscape 4:3, for Nigerian IT company. Black Nigerian network engineer in navy workwear configuring a neat network rack with blue cables and switches, equipment and engineer in lower half and right. Top 45 percent is uncluttered pale ice blue wall suitable for NAVY text added in HTML. Seamless professional scene, realistic people and equipment, soft daylight, navy white and electric blue accents. Full subject inside edges. No text, no logos, no branding, no watermarks, no UI, no buttons.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c as C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-65c9c106-dd50-409e-a5ec-f3d1d80c1a40.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "asset": "public/images/why-choose-us/networking-v1.webp"
+    },
+    {
+      "key": "security",
+      "prompt": "Premium photorealistic website promotional card background, landscape 4:3, for Nigerian IT company. Black Nigerian security technician in navy workwear demonstrating a white CCTV dome and bullet camera with a surveillance monitor showing generic empty office views, equipment and technician in lower half and right. Top 45 percent is uncluttered pale ice blue wall suitable for NAVY text added in HTML. Seamless professional scene, realistic people and equipment, soft daylight, navy white and electric blue accents. Full subject inside edges. No text, no logos, no branding, no watermarks, no UI, no buttons.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c as C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-7b179b70-76ff-4b4a-9fbd-33c7087d89f7.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "asset": "public/images/why-choose-us/security-v1.webp"
+    },
+    {
+      "key": "consultancy",
+      "prompt": "Premium photorealistic website promotional card background, landscape 4:3, for Nigerian IT company. Black Nigerian IT consultant in navy polo discussing technology plans with a Black Nigerian female business owner over a laptop, people and equipment in lower half and right. Top 45 percent is uncluttered pale ice blue wall suitable for NAVY text added in HTML. Seamless professional scene, realistic people and equipment, soft daylight, navy white and electric blue accents. Full subject inside edges. No text, no logos, no branding, no watermarks, no UI, no buttons.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c as C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-b33b5c87-224f-4e0d-9d6b-3f62a2833e37.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "asset": "public/images/why-choose-us/consultancy-v1.webp"
+    }
+  ]
+}

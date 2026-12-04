@@ -3,36 +3,18 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
-      {
-        source: "/solutions/businesses",
-        destination: "/business-laptop-rental-nigeria",
-        permanent: true
-      },
-      {
-        source: "/solutions/training-centres",
-        destination: "/laptop-rental-for-training-centres-nigeria",
-        permanent: true
-      },
-      {
-        source: "/solutions/schools",
-        destination: "/laptop-rental-for-schools-exams-nigeria",
-        permanent: true
-      },
-      {
-        source: "/solutions/events",
-        destination: "/event-it-equipment-rental-nigeria",
-        permanent: true
-      },
-      {
-        source: "/solutions/ngos",
-        destination: "/it-equipment-rental-for-ngos-institutions-nigeria",
-        permanent: true
-      },
-      {
-        source: "/locations/lagos",
-        destination: "/laptop-rental-lagos",
-        permanent: true
-      }
+      {source:"/services/technical-support/installation-relocation",destination:"/services/upgrades-maintenance/installation-relocation",permanent:true},
+      {source:"/services/cctv-security/cctv-security-solutions",destination:"/services/cctv-security",permanent:true},
+      {"source":"/services/enterprise-it","destination":"/services/technical-support","permanent":true},
+      {"source":"/services/equipment-supply/printers","destination":"/services/printer-copier-support/printers","permanent":true},
+      {"source":"/services/repairs-maintenance/printer-repairs","destination":"/services/printer-copier-support/printer-repairs","permanent":true},
+      {"source":"/services/repairs-maintenance/printer-setup","destination":"/services/printer-copier-support/printer-setup","permanent":true},
+      {"source":"/services/upgrades-maintenance/computer-upgrades","destination":"/services/repairs-maintenance/computer-upgrades","permanent":true},
+      {"source":"/services/upgrades-maintenance/system-optimisation","destination":"/services/repairs-maintenance/system-optimisation","permanent":true},
+      {"source":"/services/enterprise-it/corporate-support","destination":"/services/technical-support/corporate-support","permanent":true},
+      {"source":"/services/enterprise-it/maintenance-arrangements","destination":"/services/upgrades-maintenance/maintenance-arrangements","permanent":true},
+      {"source":"/services/enterprise-it/installation-relocation","destination":"/services/upgrades-maintenance/installation-relocation","permanent":true},
+
     ];
   },
   async headers() {
@@ -73,10 +55,6 @@ const nextConfig: NextConfig = {
   images: {
     qualities: [75, 90],
     remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "images.unsplash.com"
-      },
       {
         protocol: "https",
         hostname: "cdn.sanity.io"

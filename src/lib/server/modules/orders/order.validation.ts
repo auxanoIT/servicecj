@@ -42,7 +42,7 @@ export const createOrderSchema = z.object({
   returnDate: z.coerce.date(),
   items: z.array(orderItemSchema).min(1),
   documentsMode: z.enum(["UPLOAD", "EMAIL_LATER"]).default("EMAIL_LATER"),
-  paymentMethod: z.enum(["PAYSTACK", "BANK_TRANSFER"]).default("PAYSTACK"),
+  paymentMethod: z.enum(["BANK_TRANSFER"]).default("BANK_TRANSFER"),
   agreementAccepted: z.literal(true)
 }).superRefine((input, context) => {
   const documentTypes = new Set(input.identityDocuments.map((document) => document.documentType));

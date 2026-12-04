@@ -1,8 +1,6 @@
 import { NextResponse } from "next/server";
 
-import { staticSeoRoutes } from "@/lib/catalog";
-import { guideArticles } from "@/lib/catalog";
-import { rentalCategoryCards } from "@/lib/rental-categories";
+import sitemap from "@/app/sitemap";
 import { submitUrlsToIndexNow } from "@/lib/server/indexnow";
 
 /**
@@ -12,7 +10,7 @@ import { submitUrlsToIndexNow } from "@/lib/server/indexnow";
  * Protected by a simple bearer token from ADMIN_SESSION_SECRET.
  *
  * Usage:
- *   curl -X POST https://rent.itshop.ng/api/reindex \
+ *   curl -X POST https://servicecentre.ng/api/reindex \
  *     -H "Authorization: Bearer <ADMIN_SESSION_SECRET>"
  *
  * You can also call this from a Vercel deploy hook to auto-ping on every deploy.
@@ -25,11 +23,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
-  const paths: string[] = [
-    ...staticSeoRoutes,
-    ...rentalCategoryCards.map((c) => `/equipment/${c.slug}`),
-    ...guideArticles.map((g) => `/guides/${g.slug}`)
-  ];
+  const paths = (await sitemap()).map(entry => new URL(entry.url).pathname);
 
   const result = await submitUrlsToIndexNow(paths);
 

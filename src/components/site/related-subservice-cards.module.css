@@ -1,0 +1,24 @@
+.carousel { margin-top: 34px; }
+.rail { display: flex; align-items: stretch; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 5px; margin: -5px; padding: 5px; scrollbar-width: none; }
+.rail::-webkit-scrollbar { display: none; }
+.card { display: flex; flex-direction: column; flex: 0 0 calc((100% - 48px) / 3.2); min-width: 0; border: 1px solid #dce5ef; border-radius: 16px; overflow: hidden; background: white; color: #08234a; scroll-snap-align: start; transition: border-color 200ms ease, box-shadow 200ms ease; }
+.photo { position: relative; aspect-ratio: 1.35; overflow: hidden; background: #edf3fa; }
+.photo img { object-fit: cover; object-position: center; transition: transform 350ms ease; }
+.copy { flex: 1; position: relative; padding: 24px 24px 68px; }
+.copy h3 { font-size: 21px; font-weight: 700; line-height: 1.25; letter-spacing: -.025em; }
+.copy p { margin-top: 12px; color: #506177; font-size: 14px; line-height: 1.65; }
+.arrow { position: absolute; bottom: 20px; right: 22px; width: 34px; height: 34px; display: grid; place-items: center; border: 1px solid #bcd7fa; border-radius: 50%; color: #0075ed; transition: background 200ms ease, color 200ms ease; }
+.card:hover { border-color: #8ebdf6; box-shadow: 0 6px 18px #08234a0a; }
+.card:hover img { transform: scale(1.035); }
+.card:hover .arrow { background: #0075ed; color: white; border-color: #0075ed; }
+.card:focus-visible, .buttons button:focus-visible { outline: 3px solid #0075ed; outline-offset: 3px; }
+.controls { display: flex; gap: 24px; align-items: center; margin-top: 25px; }
+.buttons { display: flex; gap: 9px; }
+.buttons button { width: 39px; height: 39px; border: 1px solid #c9ddf5; border-radius: 50%; display: grid; place-items: center; color: #08234a; background: white; cursor: pointer; }
+.buttons button:hover:not(:disabled) { background: #edf5fe; }
+.buttons button:disabled { opacity: .3; cursor: default; }
+.track { position: relative; height: 3px; flex: 1; border-radius: 5px; background: #e5ecf4; overflow: hidden; }
+.track span { position: absolute; height: 100%; background: #0075ed; border-radius: inherit; }
+@media (max-width: 900px) { .card { flex-basis: calc((100% - 24px) / 2.15); } }
+@media (max-width: 600px) { .card { flex-basis: 87%; } .copy { padding: 22px 20px 65px; } .controls { gap: 18px; } }
+@media (prefers-reduced-motion: reduce) { .card, .photo img, .arrow { transition: none; } .card:hover img { transform: none; } }

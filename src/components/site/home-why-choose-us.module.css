@@ -1,0 +1,58 @@
+.section { padding: 72px 0 80px; background: #fff; color: #08234a; }
+.heading { max-width: 780px; margin: 0 auto 36px; text-align: center; }
+.heading h2 { font-size: clamp(30px, 3.6vw, 46px); font-weight: 750; line-height: 1.12; letter-spacing: -.035em; text-wrap: balance; }
+.heading p { margin-top: 16px; color: #506177; font-size: 17px; line-height: 1.65; }
+.cards { display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 5px; margin: -5px; }
+.cards::-webkit-scrollbar { display: none; }
+.card { flex: 0 0 calc((100% - 24px) / 2); scroll-snap-align: start; position: relative; isolation: isolate; display: flex; flex-direction: column; min-height: 570px; border-radius: 24px; overflow: hidden; }
+.navigation { display: flex; justify-content: flex-end; gap: 10px; margin-top: 20px; }
+.navigation button { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid #dce5ef; border-radius: 50%; background: white; cursor: pointer; color: #08234a; }
+.navigation button:hover:not(:disabled) { background: #e6f4ff; }
+.navigation button:disabled { opacity: .3; cursor: default; }
+.navigation button:focus-visible { outline: 3px solid #0075ed; outline-offset: 3px; }
+.card { --tone: 8 35 74; --glow: 0 117 237; --ink: #fff; background: rgb(var(--tone)); color: var(--ink); }
+.card:nth-child(2) { --tone: 0 80 174; --glow: 0 145 255; }
+.card:nth-child(3) { --tone: 208 241 242; --glow: 144 218 234; --ink: #08234a; }
+.card:nth-child(4) { --tone: 229 229 251; --glow: 184 204 251; --ink: #08234a; }
+.card:nth-child(5) { --tone: 10 37 63; --glow: 0 115 149; }
+.card:nth-child(6) { --tone: 216 239 255; --glow: 146 209 255; --ink: #08234a; }
+.card:nth-child(7) { --tone: 34 57 119; --glow: 71 110 203; }
+.photo { object-fit: cover; object-position: center; z-index: -2; transition: transform 400ms ease; }
+.card::before { content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; }
+.card::before { background: radial-gradient(ellipse at 100% 0%, rgb(var(--glow) / .55), transparent 40%), linear-gradient(180deg, rgb(var(--tone)) 0%, rgb(var(--tone) / .98) 25%, rgb(var(--tone) / .82) 32%, rgb(var(--tone) / .3) 40%, transparent 49%); }
+.copy { padding: 34px 32px 0; }
+.copy h3 { max-width: calc(100% - 35px); font-size: clamp(26px, 2.6vw, 36px); font-weight: 750; line-height: 1.13; letter-spacing: -.025em; }
+.copy p { max-width: 400px; margin-top: 18px; font-size: 17px; line-height: 1.5; text-wrap: pretty; }
+.arrow { position: absolute; top: 28px; right: 24px; display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: #fff; color: #08234a; transition: transform 200ms; }
+.benefits { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding: 28px; list-style: none; }
+.benefits li { padding: 8px 13px; border-radius: 30px; font-size: 13px; font-weight: 600; line-height: 1.3; background: #ffffffed; color: #08234a; box-shadow: 0 2px 8px #08234a15; }
+.dark .benefits li { background: #08234ad9; color: #fff; border: 1px solid #ffffff55; }
+.card:hover .photo { transform: scale(1.025); }
+.card:hover .arrow { transform: translateX(3px); }
+.card:focus-visible, .cta a:focus-visible { outline: 3px solid #0075ed; outline-offset: 5px; }
+.cta { display: flex; justify-content: center; margin-top: 30px; }
+.cta a { display: inline-flex; gap: 12px; align-items: center; min-height: 50px; padding: 14px 25px; border-radius: 8px; background: #0075ed; color: #fff; font-size: 15px; font-weight: 650; }
+.cta a:hover { background: #005dc0; }
+@media (max-width: 1000px) and (min-width: 768px) {
+  .card { min-height: 550px; }
+  .copy { padding: 28px 24px 0; }
+  .copy p { font-size: 16px; }
+  .arrow { top: 24px; right: 16px; width: 34px; height: 34px; }
+  .benefits { padding: 22px; }
+}
+@media (max-width: 767px) {
+  .section { padding: 48px 0 56px; }
+  .heading { margin-bottom: 28px; }
+  .heading p { font-size: 15px; }
+  .card { flex-basis: 94%; min-height: 550px; }
+  .copy { padding: 28px 24px 0; }
+  .copy h3 { font-size: 29px; }
+  .copy p { font-size: 16px; max-width: 340px; }
+  .arrow { top: 25px; right: 18px; width: 34px; height: 34px; }
+  .benefits { padding: 22px; gap: 7px; }
+  .benefits li { font-size: 12px; padding-inline: 11px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .photo, .arrow { transition: none; }
+  .card:hover .photo, .card:hover .arrow { transform: none; }
+}

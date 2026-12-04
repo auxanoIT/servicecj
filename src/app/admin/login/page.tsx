@@ -2,8 +2,8 @@ import { AdminLoginForm } from "@/components/admin/admin-login-form";
 import { buildMetadata } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: "Admin Login | ITShop Equipment Leasing",
-  description: "Admin login for ITShop Equipment Leasing.",
+  title: "Admin Login | Service Centre NG Limited",
+  description: "Admin login for Service Centre NG Limited.",
   path: "/admin/login",
   noIndex: true
 });

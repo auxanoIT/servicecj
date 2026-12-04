@@ -1,0 +1,241 @@
+.section {
+  padding-block: clamp(3.75rem, 7vw, 7rem);
+  background: #ffffff;
+  color: #08234a;
+}
+
+.heading {
+  margin-bottom: clamp(1.75rem, 4vw, 3rem);
+  text-align: center;
+}
+
+.heading h2 {
+  max-width: 29ch;
+  margin: 0 auto;
+  font-size: clamp(2rem, 4.2vw, 4rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -.055em;
+}
+
+.intro {
+  max-width: 55rem;
+  margin: 1rem auto 0;
+  color: #41536c;
+  font-size: clamp(.95rem, 1.35vw, 1.125rem);
+  line-height: 1.65;
+}
+
+.explorer {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  column-gap: clamp(1rem, 2.5vw, 2.25rem);
+  isolation: isolate;
+  overflow-anchor: none;
+}
+
+.navigation {
+  position: sticky;
+  top: 11rem;
+  align-self: start;
+  display: grid;
+  max-height: calc(100svh - 12rem);
+  overflow-y: auto;
+}
+
+.panels {
+  display: grid;
+  min-width: 0;
+}
+
+.service {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(.55rem, 1.25vw, 1.1rem);
+  width: 100%;
+  min-height: 3.75rem;
+  padding: .9rem clamp(.7rem, 1.45vw, 1.3rem);
+  border-block-end: 1px solid #dce5ef;
+  border-inline-start: 3px solid transparent;
+  background: #ffffff;
+  color: #08234a;
+  font-size: clamp(.86rem, 1.3vw, 1.125rem);
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: start;
+  cursor: pointer;
+  transition: background-color 220ms ease, border-color 220ms ease;
+}
+
+.service:first-child {
+  border-block-start: 1px solid #dce5ef;
+}
+
+@media (hover: hover) {
+  .service:hover {
+    background: #f7faff;
+  }
+}
+
+.service[aria-expanded="true"] {
+  border-inline-start-color: #0075ed;
+  background: #edf5ff;
+}
+
+.service:focus-visible {
+  z-index: 1;
+  outline: 2px solid #08234a;
+  outline-offset: -4px;
+}
+
+.chevron {
+  transition: transform 220ms ease;
+}
+
+.service[aria-expanded="true"] .chevron {
+  transform: translateX(.18rem);
+}
+
+.panel {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-width: 0;
+  pointer-events: none;
+}
+
+.panel[data-active="true"] {
+  z-index: 1;
+  pointer-events: auto;
+}
+
+.visual {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  background: #08234a;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity 480ms ease-in-out;
+}
+
+.panel[data-active="true"] .visual {
+  opacity: 1;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .7rem;
+  padding: clamp(1rem, 2vw, 1.55rem);
+  border: 1px solid #dce5ef;
+  border-block-start: 0;
+  background: #ffffff;
+  visibility: hidden;
+}
+
+.panel[data-active="true"] .content {
+  visibility: visible;
+}
+
+.content h3 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.2vw, 1.85rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.035em;
+}
+
+.content p {
+  margin: 0;
+  color: #41536c;
+  font-size: clamp(.88rem, 1.15vw, .97rem);
+  line-height: 1.65;
+}
+
+.content a {
+  margin-top: auto;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .65rem;
+  min-height: 46px;
+  padding: .7rem 1.15rem;
+  border-radius: 4px;
+  background: #0075ed;
+  color: #fff;
+  font-size: .9rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.cta:hover { background: #005fc4; }
+.cta:focus-visible { outline: 3px solid #0075ed; outline-offset: 4px; }
+.cta svg { flex-shrink: 0; }
+
+@media (max-width: 767px) {
+  .explorer {
+    grid-template-columns: minmax(0, 1fr);
+    overflow-anchor: auto;
+  }
+
+  .navigation,
+  .panels {
+    display: contents;
+  }
+
+  .service {
+    grid-column: 1;
+    grid-row: calc(var(--service-index) * 2 + 1);
+    font-size: .95rem;
+  }
+
+  .service[aria-expanded="true"] .chevron {
+    transform: rotate(90deg);
+  }
+
+  .panel[data-active="false"] {
+    display: none;
+  }
+
+  .panel {
+    grid-column: 1;
+    grid-row: calc(var(--service-index) * 2 + 2);
+    margin-block-end: .75rem;
+  }
+
+  .visual {
+    background: #08234a;
+  }
+
+  .panel[data-active="true"] .visual {
+    animation: reveal 360ms ease-out;
+  }
+}
+
+@keyframes reveal {
+  from { opacity: .35; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .service,
+  .chevron,
+  .visual {
+    transition: none;
+  }
+
+  .panel[data-active="true"] .visual {
+    animation: none;
+  }
+}

@@ -82,10 +82,10 @@ export default async function AdminEnquiriesPage({
                     </span>
                     <span className="min-w-0">
                       <span className="block truncate font-semibold">
-                        {enquiry.subject?.trim() || "Website rental enquiry"}
+                        {enquiry.subject?.trim() || "Website enquiry"}
                       </span>
                       <span className="mt-1 block truncate text-sm text-muted-foreground">
-                        {enquiry.name} · {enquiry.email}
+                        {enquiry.id} · {enquiry.name} · {enquiry.email}
                       </span>
                     </span>
                   </div>
@@ -119,7 +119,7 @@ export default async function AdminEnquiriesPage({
                     <p className="font-semibold">{enquiry.name}</p>
                     <div className="mt-3 grid gap-2 text-sm">
                       <a
-                        href={`mailto:${enquiry.email}?subject=${encodeURIComponent(`Re: ${enquiry.subject?.trim() || "Your ITShop enquiry"}`)}`}
+                        href={`mailto:${enquiry.email}?subject=${encodeURIComponent(`Re: ${enquiry.subject?.trim() || "Your Service Centre enquiry"} [${enquiry.id}]`)}`}
                         className="flex items-center gap-2 text-primary hover:underline"
                       >
                         <Mail className="h-4 w-4" aria-hidden />

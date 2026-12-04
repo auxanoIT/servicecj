@@ -1,0 +1,18 @@
+{
+  "mode": "Built-in image_gen",
+  "transparent_background": true,
+  "assets": [
+    {
+      "key": "ram-ssd",
+      "prompt": "Use case: product-mockup. Premium photorealistic cutout for a Service Centre NG technology service card. Genuine transparent background with alpha, no white rectangle or coloured background, no floor, no scene. Navy, silver, electric-blue accents with accurate realistic materials. Compact composition with the complete subject and 8 percent safe margin inside the frame. Soft professional studio lighting, sharp clean edges, no added text, badges or watermarks. A precise photorealistic product arrangement of two green laptop SODIMM RAM memory sticks with visible black memory chips and gold contacts, one black 2.5-inch SATA solid state drive and one slim M.2 NVMe SSD with gold connector. Real computer memory and storage upgrade components, separate recognisable objects neatly grouped. No server, network rack, person, tools or laptop.",
+      "original": "../client-materials/generated-subservices/ram-ssd-v1.png",
+      "web": "public/images/subservices/ram-ssd-v1.webp"
+    },
+    {
+      "key": "system-optimisation",
+      "prompt": "Use case: product-mockup. Premium photorealistic cutout for a Service Centre NG technology service card. Genuine transparent background with alpha, no white rectangle or coloured background, no floor, no scene. Navy, silver, electric-blue accents with accurate realistic materials. Compact composition with the complete subject and 8 percent safe margin inside the frame. Soft professional studio lighting, sharp clean edges, no added text, badges or watermarks. An open silver laptop in three-quarter view with a clean blue abstract system settings interface on its screen: a large clear gear symbol, a few tidy horizontal settings sliders and a subtle performance graph. No writing, numbers, fake claims, logos or brand marks. Represents operating system configuration and software performance optimisation, not physical hardware repair. No technician, tools or exposed laptop internals.",
+      "original": "../client-materials/generated-subservices/system-optimisation-v1.png",
+      "web": "public/images/subservices/system-optimisation-v1.webp"
+    }
+  ]
+}

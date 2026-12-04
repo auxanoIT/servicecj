@@ -1,0 +1,11 @@
+import Link from "next/link";
+import { getIndustryArticles } from "@/lib/sanity/industry-articles";
+import { buildMetadata } from "@/lib/seo";
+import { getBlogClusters } from "@/lib/sanity/blog";
+
+export const metadata = buildMetadata({ title: "Technology Insights & Guides | Service Centre NG", description: "Practical advice on choosing computers, planning networks and caring for your technology from Service Centre NG.", path: "/resources/insights" });
+export default async function Insights() {
+  const articles = await getIndustryArticles(undefined, 12);
+  const clusters = await getBlogClusters();
+  return <main className="container-page py-14 text-[#08234a] md:py-20"><h1 className="text-center text-4xl font-semibold tracking-tight md:text-5xl">Practical reads. Clearer decisions.</h1><p className="mx-auto mt-5 max-w-2xl text-center leading-7 text-[#41536c]">Advice for choosing, connecting and maintaining your technology.</p>{clusters.length > 0 && <nav aria-label="Browse insights by topic" className="mt-9 flex flex-wrap justify-center gap-3">{clusters.map(cluster => <Link key={cluster.slug} href={`/resources/insights/${cluster.slug}`} className="rounded-full border border-[#d6e2ef] px-4 py-2 text-sm font-medium hover:border-[#0075ed] hover:bg-[#edf5ff]">{cluster.title}</Link>)}</nav>}{articles.length ? <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">{articles.map(article => <Link key={article.slug} href={`/guides/${article.slug}`} className="rounded-xl border border-[#d6e2ef] p-6 transition hover:border-[#0075ed] focus-visible:outline-2 focus-visible:outline-[#0075ed]"><h2 className="text-xl font-semibold">{article.title}</h2><p className="mt-3 text-sm leading-7 text-[#41536c]">{article.excerpt}</p><span className="mt-5 inline-block text-sm font-semibold text-[#0063cb]">Read guide →</span></Link>)}</div> : <div className="mx-auto mt-12 max-w-2xl rounded-xl bg-[#edf5ff] p-8 text-center"><h2 className="text-2xl font-semibold">Our practical guides are on the way.</h2><p className="mt-4 leading-7 text-[#41536c]">Have a question about your computer, network or IT setup? Talk to our team while we prepare the first articles.</p><Link href="/contact" className="mt-6 inline-flex rounded-lg bg-[#0075ed] px-6 py-3 font-semibold text-white hover:bg-[#005fc5]">Ask Our Team</Link></div>}</main>;
+}

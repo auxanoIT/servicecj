@@ -1,0 +1,55 @@
+{
+  "mode": "Built-in image_gen",
+  "note": "Illustrative generated audience scenes, not photographs of actual customers or staff.",
+  "assets": [
+    {
+      "key": "businesses",
+      "prompt": "Use case: photorealistic-natural. Premium editorial website category photograph for Service Centre NG, Nigerian technology sales and support company. Landscape 4:3. Three Black Nigerian business professionals, mixed genders, collaborating over two laptops at a bright modern Lagos small-business office. A desktop monitor in background. Natural teamwork, medium-wide candid composition. Cohesive navy, white and restrained electric blue clothing and furnishings. Soft daylight, accurate dark skin tones, realistic anatomy and hands, sharp photography with moderate depth of field. People and devices legible in a small 320x240 card, faces within central 80 percent. Unbranded computers. No text, logos, watermarks, badges, UI overlays or captions. Not a website mockup.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-71138e78-bd0e-45e3-ac96-a7102eeaa629.png",
+      "asset": "public/images/who-we-serve/businesses-v1.webp",
+      "original": "../client-materials/generated-who-we-serve/businesses-v1.png"
+    },
+    {
+      "key": "schools",
+      "prompt": "Use case: photorealistic-natural. Premium editorial website category photograph for Service Centre NG, Nigerian technology sales and support company. Landscape 4:3. Black Nigerian teacher guiding older teenage students using desktop computers in a clean well-lit school computer lab. Three students visible, varied natural poses, educational and welcoming. Cohesive navy, white and restrained electric blue clothing and furnishings. Soft daylight, accurate dark skin tones, realistic anatomy and hands, sharp photography with moderate depth of field. People and devices legible in a small 320x240 card, faces within central 80 percent. Unbranded computers. No text, logos, watermarks, badges, UI overlays or captions. Not a website mockup.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-ebaa0fd5-7979-4da0-b787-2c33cf89b274.png",
+      "asset": "public/images/who-we-serve/schools-v1.webp",
+      "original": "../client-materials/generated-who-we-serve/schools-v1.png"
+    },
+    {
+      "key": "events",
+      "prompt": "Use case: photorealistic-natural. Premium editorial website category photograph for Service Centre NG, Nigerian technology sales and support company. Landscape 4:3. Black Nigerian event coordinator and colleague at a professional conference registration desk with two laptops and a compact printer, softly blurred conference attendees in background. Calm organised technical preparation. Cohesive navy, white and restrained electric blue clothing and furnishings. Soft daylight, accurate dark skin tones, realistic anatomy and hands, sharp photography with moderate depth of field. People and devices legible in a small 320x240 card, faces within central 80 percent. Unbranded computers. No text, logos, watermarks, badges, UI overlays or captions. Not a website mockup.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-e4a42ed5-5930-4cdc-9f33-2af837e14123.png",
+      "asset": "public/images/who-we-serve/events-v1.webp",
+      "original": "../client-materials/generated-who-we-serve/events-v1.png"
+    },
+    {
+      "key": "remote",
+      "prompt": "Use case: photorealistic-natural. Premium editorial website category photograph for Service Centre NG, Nigerian technology sales and support company. Landscape 4:3. Black Nigerian woman collaborating with a colleague over a video call from a bright contemporary home office with laptop and external monitor. Comfortable productive remote work, no readable interface. Cohesive navy, white and restrained electric blue clothing and furnishings. Soft daylight, accurate dark skin tones, realistic anatomy and hands, sharp photography with moderate depth of field. People and devices legible in a small 320x240 card, faces within central 80 percent. Unbranded computers. No text, logos, watermarks, badges, UI overlays or captions. Not a website mockup.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-672a152f-5802-46ac-a8c2-2093bd9ca865.png",
+      "asset": "public/images/who-we-serve/remote-v1.webp",
+      "original": "../client-materials/generated-who-we-serve/remote-v1.png"
+    },
+    {
+      "key": "individuals",
+      "prompt": "Use case: photorealistic-natural. Premium editorial website category photograph for Service Centre NG, Nigerian technology sales and support company. Landscape 4:3. Young adult Black Nigerian male customer receiving friendly technology advice from a Black Nigerian female advisor across a clean computer showroom counter, looking at a silver laptop together, a few accessories on counter. Cohesive navy, white and restrained electric blue clothing and furnishings. Soft daylight, accurate dark skin tones, realistic anatomy and hands, sharp photography with moderate depth of field. People and devices legible in a small 320x240 card, faces within central 80 percent. Unbranded computers. No text, logos, watermarks, badges, UI overlays or captions. Not a website mockup.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-6d2af192-87dc-445a-b6ee-be174066c604.png",
+      "asset": "public/images/who-we-serve/individuals-v1.webp",
+      "original": "../client-materials/generated-who-we-serve/individuals-v1.png"
+    },
+    {
+      "key": "ngos",
+      "prompt": "Use case: photorealistic-natural. Premium editorial website category photograph for Service Centre NG, Nigerian technology sales and support company. Landscape 4:3. Black Nigerian NGO project coordinator discussing a community digital-learning initiative with two adult participants around laptops in a bright modest community resource centre. Dignified professional collaboration. Cohesive navy, white and restrained electric blue clothing and furnishings. Soft daylight, accurate dark skin tones, realistic anatomy and hands, sharp photography with moderate depth of field. People and devices legible in a small 320x240 card, faces within central 80 percent. Unbranded computers. No text, logos, watermarks, badges, UI overlays or captions. Not a website mockup.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-a3647170-f420-4bf3-bb2e-2434d830557f.png",
+      "asset": "public/images/who-we-serve/ngos-v1.webp",
+      "original": "../client-materials/generated-who-we-serve/ngos-v1.png"
+    },
+    {
+      "key": "training",
+      "path": "C:/Users/ADMIN/.codex/generated_images/01a23b40-dd7a-7b32-bf3c-4e0c7af7420c/exec-15768550-ca58-4618-8d38-ce56cc9c7b21.png",
+      "prompt": "Premium photorealistic editorial 4:3 scene of a Black Nigerian female digital-skills instructor helping adult learners with laptops in a professional training centre. Navy, white and electric blue palette. Soft daylight, realistic people and equipment. No text, logos or watermarks.",
+      "asset": "public/images/who-we-serve/training-v1.webp",
+      "original": "../client-materials/generated-who-we-serve/training-v1.png"
+    }
+  ]
+}

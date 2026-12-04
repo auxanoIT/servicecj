@@ -299,7 +299,7 @@ export function CheckoutForm() {
 
     if (!identityToken || identityState !== "ready") {
       setState("error");
-      setError("Complete the identity step before payment.");
+      setError("Complete the identity step before submitting your request.");
       return;
     }
 
@@ -336,7 +336,7 @@ export function CheckoutForm() {
           quantity: item.quantity
         })),
         documentsMode: "UPLOAD",
-        paymentMethod: "PAYSTACK",
+        paymentMethod: "BANK_TRANSFER",
         agreementAccepted: formData.get("agreementAccepted") === "on"
       };
       const orderResponse = await fetch("/api/orders", {
@@ -347,24 +347,8 @@ export function CheckoutForm() {
       const orderData = await orderResponse.json();
       if (!orderResponse.ok) throw new Error(orderData?.error?.message ?? "Unable to create order");
 
-      const paymentResponse = await fetch("/api/payments/paystack/initiate", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          orderId: orderData.order.id,
-          checkoutToken: orderData.order.checkoutToken
-        })
-      });
-      const paymentData = await paymentResponse.json();
-      if (!paymentResponse.ok) {
-        if (typeof orderData.order.trackingUrl === "string") {
-          window.location.href = `${orderData.order.trackingUrl}&paymentError=1`;
-          return;
-        }
-        throw new Error(paymentData?.error?.message ?? "Unable to start payment");
-      }
       clear();
-      window.location.href = paymentData.payment.authorizationUrl;
+      window.location.href = orderData.order.trackingUrl;
     } catch (submissionError) {
       setState("error");
       setError(submissionError instanceof Error ? submissionError.message : "Checkout failed");
@@ -593,7 +577,7 @@ export function CheckoutForm() {
           <div className="mt-5 grid gap-3">
             <div className="grid gap-1">
               <p className="text-sm font-medium">Payment method</p>
-              <p className="text-sm text-muted-foreground">Secure online payment with Paystack</p>
+              <p className="text-sm text-muted-foreground">Submit your request for review. Our team will discuss payment arrangements.</p>
             </div>
             <label className="flex items-start gap-3 text-sm">
               <input name="agreementAccepted" type="checkbox" className="mt-1" required />
@@ -621,7 +605,7 @@ export function CheckoutForm() {
               }
             >
               {state === "submitting" ? <Loader2 className="animate-spin" aria-hidden /> : null}
-              {hasStockRequest ? "Pay now and submit stock request" : "Pay now"}
+              {hasStockRequest ? "Submit rental and stock request" : "Submit request"}
             </Button>
           </div>
         </aside>

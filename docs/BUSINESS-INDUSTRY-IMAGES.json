@@ -1,0 +1,24 @@
+{
+  "mode": "Built-in image_gen",
+  "transparent_background": false,
+  "assets": [
+    {
+      "key": "business-office-hero",
+      "prompt": "Use case: photorealistic-natural. Premium website editorial photography for Service Centre NG. Realistic Nigerian workplace, navy #08234a, white and restrained electric-blue #0075ed accents. Authentic materials, human proportions and hands, soft daylight, sharp polished commercial photographic quality, approachable and credible. No text, letters, logos, signs, badges, watermarks or website UI. Landscape 3:2 photograph. Bright contemporary Nigerian corporate office, Black Nigerian woman office manager in a navy blazer seated at a desktop computer on the RIGHT HALF, Black Nigerian male IT technician in plain navy polo beside her pointing naturally at the monitor. Printer and orderly workstation subtly visible behind. LEFT HALF mostly light clean office walls and empty desk area for website text overlay, no faces on left. Warm confident candid professional interaction.",
+      "original": "../client-materials/generated-industries/business-office-hero-v1.png",
+      "web": "public/images/industries/business-office-hero-v1.webp"
+    },
+    {
+      "key": "business-hardware-care",
+      "prompt": "Use case: photorealistic-natural. Premium website editorial photography for Service Centre NG. Realistic Nigerian workplace, navy #08234a, white and restrained electric-blue #0075ed accents. Authentic materials, human proportions and hands, soft daylight, sharp polished commercial photographic quality, approachable and credible. No text, letters, logos, signs, badges, watermarks or website UI. Landscape 3:2 photograph. Black Nigerian IT technician wearing plain navy polo, seated at an office desk inspecting an open desktop tower, visible authentic circuit boards and cables, screwdriver held naturally, entire face and hands visible. Tidy office workstations behind, natural soft daylight, practical equipment maintenance. Frame important subject centrally with crop-safe margins.",
+      "original": "../client-materials/generated-industries/business-hardware-care-v1.png",
+      "web": "public/images/industries/business-hardware-care-v1.webp"
+    },
+    {
+      "key": "business-team-laptops",
+      "prompt": "Use case: photorealistic-natural. Premium website editorial photography for Service Centre NG. Realistic Nigerian workplace, navy #08234a, white and restrained electric-blue #0075ed accents. Authentic materials, human proportions and hands, soft daylight, sharp polished commercial photographic quality, approachable and credible. No text, letters, logos, signs, badges, watermarks or website UI. Landscape 3:2 photograph. Four realistic silver and black business laptops open in an orderly row on a long clean office desk, screens displaying tasteful abstract blue wallpaper, prepared for employee onboarding. Modern bright Nigerian corporate office with glass partitions, subtle plants, no visible people necessary. The four laptops are clearly recognisable individual devices, accurate geometry, realistic keyboards. Eye-level three-quarter product photograph.",
+      "original": "../client-materials/generated-industries/business-team-laptops-v1.png",
+      "web": "public/images/industries/business-team-laptops-v1.webp"
+    }
+  ]
+}

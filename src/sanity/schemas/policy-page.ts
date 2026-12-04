@@ -1,4 +1,4 @@
-import { defineField, defineType } from "@/sanity/schema-helpers";
+import { defineField, defineType } from "sanity";
 
 export const policyPage = defineType({
   name: "policyPage",

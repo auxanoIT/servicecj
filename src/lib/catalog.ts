@@ -150,19 +150,19 @@ export const launchCategories: LaunchCategory[] = [
 
 const laptopGalleryFallbacks = {
   desk: {
-    src: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/equipment-placeholder.svg",
     alt: "Business laptop on a desk ready for rental use",
   },
   open: {
-    src: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/equipment-placeholder.svg",
     alt: "Open laptop on a clean work desk",
   },
   workstation: {
-    src: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/equipment-placeholder.svg",
     alt: "Laptop workstation prepared for productivity work",
   },
   team: {
-    src: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80",
+    src: "/images/equipment-placeholder.svg",
     alt: "Multiple laptops arranged for business rental",
   },
 };
@@ -181,7 +181,7 @@ export const launchProducts: LaunchProduct[] = [
     rentable: true,
     sellable: false,
     image:
-      "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=1200&q=80",
+      "/images/equipment-placeholder.svg",
     imageAlt: "Dell-style business laptop on a desk ready for rental use",
     galleryImages: [
       laptopGalleryFallbacks.desk,
@@ -238,7 +238,7 @@ export const launchProducts: LaunchProduct[] = [
     rentable: true,
     sellable: false,
     image:
-      "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1200&q=80",
+      "/images/equipment-placeholder.svg",
     imageAlt: "Open laptop with productivity software on a clean desk",
     galleryImages: [
       laptopGalleryFallbacks.open,
@@ -295,7 +295,7 @@ export const launchProducts: LaunchProduct[] = [
     rentable: true,
     sellable: false,
     image:
-      "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
+      "/images/equipment-placeholder.svg",
     imageAlt: "High performance laptop workstation used for technical work",
     galleryImages: [
       laptopGalleryFallbacks.workstation,
@@ -352,7 +352,7 @@ export const launchProducts: LaunchProduct[] = [
     rentable: true,
     sellable: false,
     image:
-      "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80",
+      "/images/equipment-placeholder.svg",
     imageAlt: "Multiple laptops arranged for a custom equipment rental request",
     galleryImages: [
       laptopGalleryFallbacks.team,
@@ -402,7 +402,6 @@ export const staticSeoRoutes = [
   "/bulk-laptop-rental",
   "/laptop-rental-price",
   "/it-equipment-rental-nigeria",
-  "/how-it-works",
   "/sustainability",
   "/faq",
   "/guides",
@@ -525,7 +524,6 @@ export const seoLandingPages: Record<string, SeoLandingPage> = {
         href: "/laptop-rental-for-training-centres-nigeria",
         label: "Training centre solutions",
       },
-      { href: "/how-it-works", label: "How rental works" },
     ],
   },
   "bulk-laptop-rental": {

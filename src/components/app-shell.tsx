@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { Providers } from "@/components/providers";
 import { SiteFooter } from "@/components/site/footer";
 import { SiteHeader } from "@/components/site/header";
+import { TawkChat } from "@/components/site/tawk-chat";
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -18,6 +19,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
       <SiteHeader />
       {children}
       <SiteFooter />
+      <TawkChat />
     </Providers>
   );
 }

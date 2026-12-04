@@ -1,0 +1,23 @@
+{
+  "generator": "Built-in image_gen",
+  "purpose": "Additional illustrative laptop accessories for the moving showcase.",
+  "outputs": [
+    {
+      "file": "public/images/showcase/keyboard-v1.webp",
+      "original": "../client-materials/generated-showcase/keyboard-v1.png",
+      "prompt": "Use case: product-mockup. Create a photorealistic premium ecommerce product photograph for a clean white website showcase of laptop accessories. Square image, all objects entirely visible with generous 14 percent margin, pure white #FFFFFF seamless studio background, subtle realistic soft gray ground shadows, bright neutral light, crisp practical hardware details. Restrained black, navy and silver colors, no labels, brand logos, words, watermarks, people, desk scenery or decorative shapes. Standalone asset, not a website screenshot. Subject: a complete slim black external wireless computer keyboard, standard full size layout including number pad, low-profile keys and silver edge. Three-quarter overhead angle showing the complete keyboard diagonally across the square, no cropping. Faint realistic key legends are acceptable but no readable brand names."
+    },
+    {
+      "file": "public/images/showcase/mouse-v1.webp",
+      "original": "../client-materials/generated-showcase/mouse-v1.png",
+      "prompt": "Use case: product-mockup. Create a photorealistic premium ecommerce product photograph for a clean white website showcase of laptop accessories. Square image, all objects entirely visible with generous 14 percent margin, pure white #FFFFFF seamless studio background, subtle realistic soft gray ground shadows, bright neutral light, crisp practical hardware details. Restrained black, navy and silver colors, no labels, brand logos, words, watermarks, people, desk scenery or decorative shapes. Standalone asset, not a website screenshot. Subject: a single elegant matte navy ergonomic wireless laptop mouse with a silver scroll wheel, three-quarter elevated view. Medium scale, mouse occupies about 60 percent of square height, enough whitespace to look refined. Realistic left/right button seams, subtle thumb contour, ordinary practical business hardware."
+    },
+    {
+      "file": "public/images/showcase/charger-hub-v1.webp",
+      "original": "../client-materials/generated-showcase/charger-hub-v1.png",
+      "prompt": "Use case: product-mockup. Create a photorealistic premium ecommerce product photograph for a clean white website showcase of laptop accessories. Square image, all objects entirely visible with generous 14 percent margin, pure white #FFFFFF seamless studio background, subtle realistic soft gray ground shadows, bright neutral light, crisp practical hardware details. Restrained black, navy and silver colors, no labels, brand logos, words, watermarks, people, desk scenery or decorative shapes. Standalone asset, not a website screenshot. Subject: a compact matte-black USB-C laptop charger with a neatly coiled detachable USB-C cable beside it, and a slim silver USB-C multiport hub with realistic USB-A, HDMI and card-reader ports. Arrange as a beautiful organised flat lay with clear separation and no tangled wires. Entire cables, charger and hub inside frame. Plausible unbranded business laptop accessories."
+    }
+  ],
+  "optimization": "960px WebP, quality 90; originals retained.",
+  "motion": "Seven differently sized items per repeated group; 42-second seamless linear loop. Approximately 73px/second desktop versus 34px/second previously."
+}

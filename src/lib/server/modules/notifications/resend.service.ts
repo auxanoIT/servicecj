@@ -71,17 +71,20 @@ export async function sendAdminOrderAlert(params: {
   reference: string;
   customerName: string;
   total: number;
+  email: string;
+  details: string;
 }) {
   const client = getResend();
-  const adminEmail = process.env.ADMIN_ALERT_EMAIL;
+  const adminEmail = process.env.ADMIN_ALERT_EMAIL ?? process.env.CONTACT_ALERT_EMAIL ?? "info@servicecentre.com.ng";
   if (!client || !adminEmail) return { skipped: true };
 
   return client.emails.send(
     {
       from: process.env.RESEND_FROM_EMAIL ?? "ITShop Rentals <onboarding@resend.dev>",
       to: adminEmail,
+      replyTo: params.email,
       subject: `New rental order ${params.reference}`,
-      html: `<p>${params.customerName} submitted rental order <strong>${params.reference}</strong>.</p><p>Total: ${formatNaira(params.total)}</p>`
+      text: `${params.customerName} submitted rental order ${params.reference}.\nTotal: ${formatNaira(params.total)}\n\n${params.details}`
     },
     {
       headers: {
@@ -91,36 +94,65 @@ export async function sendAdminOrderAlert(params: {
   );
 }
 
-export async function sendAdminRentalReminder(params: {
+export async function sendAdminContactAlert(params: {
   reference: string;
-  customerName: string;
-  customerEmail: string;
-  returnDate: string;
-  reminderLabel: string;
-  adminUrl: string;
-  idempotencyKey: string;
+  name: string;
+  email: string;
+  phone?: string;
+  subject?: string;
+  message: string;
 }) {
   const client = getResend();
-  const adminEmail = process.env.ADMIN_ALERT_EMAIL;
-  if (!client || !adminEmail) return { skipped: true };
+  const recipient = process.env.CONTACT_ALERT_EMAIL ?? "info@servicecentre.com.ng";
+  if (!client) return { skipped: true };
+  return client.emails.send({
+    from: process.env.RESEND_FROM_EMAIL ?? "Service Centre NG <onboarding@resend.dev>",
+    to: recipient,
+    replyTo: params.email,
+    subject: `New quote request: ${params.subject || params.reference}`,
+    text: ["Service Centre NG — customer enquiry", `Reference: ${params.reference}`, `Name: ${params.name}`, `Email: ${params.email}`, `Phone: ${params.phone || "Not provided"}`, `Subject: ${params.subject || "General enquiry"}`, "", params.message].join("\n"),
+  }, { headers: { "Idempotency-Key": `contact-alert-${params.reference}` } });
+}
 
-  return client.emails.send(
-    {
-      from: process.env.RESEND_FROM_EMAIL ?? "ITShop Rentals <onboarding@resend.dev>",
-      to: adminEmail,
-      subject: `Rental return reminder: ${params.reference}`,
-      html: `
-        <p><strong>${params.reminderLabel}</strong></p>
-        <p>Order <strong>${params.reference}</strong> for ${params.customerName} (${params.customerEmail}) has return date ${params.returnDate}.</p>
-        <p><a href="${params.adminUrl}">Open admin order</a></p>
-      `
-    },
-    {
-      headers: {
-        "Idempotency-Key": params.idempotencyKey
-      }
-    }
-  );
+export async function sendContactAcknowledgement(params: {
+  reference: string;
+  name: string;
+  email: string;
+  phone?: string;
+  subject?: string;
+  message: string;
+}) {
+  const client = getResend();
+  if (!client) return { skipped: true };
+
+  const text = [
+    `Hi ${params.name},`,
+    "",
+    "Thanks for contacting Service Centre. We’ve received your enquiry, and our team will review it and get back to you.",
+    `Your reference: ${params.reference}`,
+    "",
+    "Your submitted details",
+    `Name: ${params.name}`,
+    `Email: ${params.email}`,
+    `Phone: ${params.phone || "Not provided"}`,
+    `Subject: ${params.subject || "General enquiry"}`,
+    "",
+    params.message,
+    "",
+    "Need to add anything? Reply to this email or call 0806 460 0743 / 0803 626 9542.",
+    "",
+    "Service Centre NG Limited",
+    "info@servicecentre.com.ng",
+    "Plot 131, Block B, 2nd Floor, Suite 17, Alausa Shopping Mall, Obafemi Awolowo Way, Ikeja, Lagos, Nigeria.",
+  ].join("\n");
+
+  return client.emails.send({
+    from: process.env.RESEND_FROM_EMAIL ?? "Service Centre NG <info@servicecentre.com.ng>",
+    to: params.email,
+    replyTo: "info@servicecentre.com.ng",
+    subject: "We’ve received your enquiry | Service Centre",
+    text,
+  }, { headers: { "Idempotency-Key": `contact-acknowledgement-${params.reference}` } });
 }
 
 export async function sendLeadMagnetEmail(params: {

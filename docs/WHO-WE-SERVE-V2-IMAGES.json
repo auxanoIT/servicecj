@@ -1,0 +1,55 @@
+{
+  "mode": "Built-in image_gen",
+  "note": "Illustrative African audience scenes, not actual customer photographs or endorsements.",
+  "assets": [
+    {
+      "key": "individuals-home",
+      "prompt": "Use case: photorealistic-natural. Premium editorial audience card photograph for Service Centre NG, Nigerian IT equipment sales, repairs, maintenance, printing, networking, CCTV and consultancy company. PORTRAIT 3:4 composition. A Black Nigerian female home-office professional at a tidy desk using a desktop monitor and silver laptop, small white Wi-Fi router visible, relaxed contemporary home setting. Distinct warm pale peach background wall and furnishings, navy workwear and restrained electric blue details. Realistic African people and accurate natural dark skin tones, soft daylight, photographic materials and anatomy. Medium-wide scene with faces and equipment inside central 75 percent, keep bottom 20 percent visually simple because a white title panel will overlay it. Equipment should be recognisable at 350px card width. People in upper and middle area, keep their faces visible above bottom panel. No logos, readable text, branding, badges, captions, UI overlays or watermark. No colour overlay or fade over faces. Full photographic scene, not mockup, not isolated cutout.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-99110d95-4d47-423a-974f-99423ce2f8b4.png",
+      "asset": "public/images/who-we-serve/individuals-home-v2.webp",
+      "original": "../client-materials/generated-who-we-serve/individuals-home-v2.png"
+    },
+    {
+      "key": "businesses-corporate",
+      "prompt": "Use case: photorealistic-natural. Premium editorial audience card photograph for Service Centre NG, Nigerian IT equipment sales, repairs, maintenance, printing, networking, CCTV and consultancy company. PORTRAIT 3:4 composition. Two Black Nigerian business professionals, a man and woman, working beside a desktop workstation, white office printer and small neatly cabled network cabinet, modern office. Distinct soft electric blue background wall and furnishings, navy workwear and restrained electric blue details. Realistic African people and accurate natural dark skin tones, soft daylight, photographic materials and anatomy. Medium-wide scene with faces and equipment inside central 75 percent, keep bottom 20 percent visually simple because a white title panel will overlay it. Equipment should be recognisable at 350px card width. People in upper and middle area, keep their faces visible above bottom panel. No logos, readable text, branding, badges, captions, UI overlays or watermark. No colour overlay or fade over faces. Full photographic scene, not mockup, not isolated cutout.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-10cb5f6b-d216-4237-8bc9-04ad4612602c.png",
+      "asset": "public/images/who-we-serve/businesses-corporate-v2.webp",
+      "original": "../client-materials/generated-who-we-serve/businesses-corporate-v2.png"
+    },
+    {
+      "key": "schools-training",
+      "prompt": "Use case: photorealistic-natural. Premium editorial audience card photograph for Service Centre NG, Nigerian IT equipment sales, repairs, maintenance, printing, networking, CCTV and consultancy company. PORTRAIT 3:4 composition. Black Nigerian female instructor helping two adult students in a computer lab with desktop monitors and keyboards, education setting. Distinct soft lavender background wall and furnishings, navy workwear and restrained electric blue details. Realistic African people and accurate natural dark skin tones, soft daylight, photographic materials and anatomy. Medium-wide scene with faces and equipment inside central 75 percent, keep bottom 20 percent visually simple because a white title panel will overlay it. Equipment should be recognisable at 350px card width. People in upper and middle area, keep their faces visible above bottom panel. No logos, readable text, branding, badges, captions, UI overlays or watermark. No colour overlay or fade over faces. Full photographic scene, not mockup, not isolated cutout.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-2aa062ab-bae3-4f4b-9247-66211f8edb00.png",
+      "asset": "public/images/who-we-serve/schools-training-v2.webp",
+      "original": "../client-materials/generated-who-we-serve/schools-training-v2.png"
+    },
+    {
+      "key": "retail-hospitality",
+      "prompt": "Use case: photorealistic-natural. Premium editorial audience card photograph for Service Centre NG, Nigerian IT equipment sales, repairs, maintenance, printing, networking, CCTV and consultancy company. PORTRAIT 3:4 composition. Black Nigerian female boutique hotel receptionist at a clean reception counter with desktop computer and compact printer, subtle Wi-Fi access point in background, welcoming modern hospitality setting. Distinct warm sand and muted terracotta background wall and furnishings, navy workwear and restrained electric blue details. Realistic African people and accurate natural dark skin tones, soft daylight, photographic materials and anatomy. Medium-wide scene with faces and equipment inside central 75 percent, keep bottom 20 percent visually simple because a white title panel will overlay it. Equipment should be recognisable at 350px card width. People in upper and middle area, keep their faces visible above bottom panel. No logos, readable text, branding, badges, captions, UI overlays or watermark. No colour overlay or fade over faces. Full photographic scene, not mockup, not isolated cutout.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-1f523c40-2df8-4973-a609-22df080b0a03.png",
+      "asset": "public/images/who-we-serve/retail-hospitality-v2.webp",
+      "original": "../client-materials/generated-who-we-serve/retail-hospitality-v2.png"
+    },
+    {
+      "key": "estates-property",
+      "prompt": "Use case: photorealistic-natural. Premium editorial audience card photograph for Service Centre NG, Nigerian IT equipment sales, repairs, maintenance, printing, networking, CCTV and consultancy company. PORTRAIT 3:4 composition. Black Nigerian male property manager in navy business-casual clothing discussing a CCTV monitor with a Black Nigerian female security technician, white dome camera and network recorder clearly visible, contemporary property management office. Distinct muted teal background wall and furnishings, navy workwear and restrained electric blue details. Realistic African people and accurate natural dark skin tones, soft daylight, photographic materials and anatomy. Medium-wide scene with faces and equipment inside central 75 percent, keep bottom 20 percent visually simple because a white title panel will overlay it. Equipment should be recognisable at 350px card width. People in upper and middle area, keep their faces visible above bottom panel. No logos, readable text, branding, badges, captions, UI overlays or watermark. No colour overlay or fade over faces. Full photographic scene, not mockup, not isolated cutout.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-3ccdcefb-a49b-4438-a141-60b536de3e62.png",
+      "asset": "public/images/who-we-serve/estates-property-v2.webp",
+      "original": "../client-materials/generated-who-we-serve/estates-property-v2.png"
+    },
+    {
+      "key": "events-projects",
+      "prompt": "Use case: photorealistic-natural. Premium editorial audience card photograph for Service Centre NG, Nigerian IT equipment sales, repairs, maintenance, printing, networking, CCTV and consultancy company. PORTRAIT 3:4 composition. Two Black Nigerian event coordinators, man and woman, preparing conference registration with a laptop, compact white printer and neatly organised cables on counter, event setting. Distinct dusty rose background wall and furnishings, navy workwear and restrained electric blue details. Realistic African people and accurate natural dark skin tones, soft daylight, photographic materials and anatomy. Medium-wide scene with faces and equipment inside central 75 percent, keep bottom 20 percent visually simple because a white title panel will overlay it. Equipment should be recognisable at 350px card width. People in upper and middle area, keep their faces visible above bottom panel. No logos, readable text, branding, badges, captions, UI overlays or watermark. No colour overlay or fade over faces. Full photographic scene, not mockup, not isolated cutout.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-63c67087-1e2e-4096-91a6-3fd2fb3c51af.png",
+      "asset": "public/images/who-we-serve/events-projects-v2.webp",
+      "original": "../client-materials/generated-who-we-serve/events-projects-v2.png"
+    },
+    {
+      "key": "ngos-public",
+      "prompt": "Use case: photorealistic-natural. Premium editorial audience card photograph for Service Centre NG, Nigerian IT equipment sales, repairs, maintenance, printing, networking, CCTV and consultancy company. PORTRAIT 3:4 composition. Black Nigerian female programme coordinator and Black Nigerian male colleague using computers in an organised community resource office, shared printer and networking equipment visible, dignified contemporary institutional environment. Distinct sage blue green background wall and furnishings, navy workwear and restrained electric blue details. Realistic African people and accurate natural dark skin tones, soft daylight, photographic materials and anatomy. Medium-wide scene with faces and equipment inside central 75 percent, keep bottom 20 percent visually simple because a white title panel will overlay it. Equipment should be recognisable at 350px card width. People in upper and middle area, keep their faces visible above bottom panel. No logos, readable text, branding, badges, captions, UI overlays or watermark. No colour overlay or fade over faces. Full photographic scene, not mockup, not isolated cutout.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-5bc7e8f9-aaaa-40bb-9c4a-f0cef4e6ae26.png",
+      "asset": "public/images/who-we-serve/ngos-public-v2.webp",
+      "original": "../client-materials/generated-who-we-serve/ngos-public-v2.png"
+    }
+  ]
+}

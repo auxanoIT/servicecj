@@ -1,11 +1,15 @@
-import { faqItem } from "@/sanity/schemas/faq-item";
-import { guideArticle } from "@/sanity/schemas/guide-article";
-import { leadMagnet } from "@/sanity/schemas/lead-magnet";
-import { policyPage } from "@/sanity/schemas/policy-page";
-import { seoLandingPage } from "@/sanity/schemas/seo-landing-page";
-import { testimonial } from "@/sanity/schemas/testimonial";
+import { faqItem } from "./faq-item";
+import { guideArticle } from "./guide-article";
+import { leadMagnet } from "./lead-magnet";
+import { policyPage } from "./policy-page";
+import { seoLandingPage } from "./seo-landing-page";
+import { testimonial } from "./testimonial";
+import { topicCluster } from "./topic-cluster";
+import { articleAuthor } from "./article-author";
 
 export const schemaTypes = [
+  topicCluster,
+  articleAuthor,
   seoLandingPage,
   guideArticle,
   faqItem,

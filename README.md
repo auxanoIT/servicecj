@@ -1,49 +1,22 @@
-# ITShop Equipment Leasing
+# Service Centre NG Limited
 
-`rent.itshop.ng` is a guest-checkout equipment-rental storefront and operations dashboard built for ITShop Nigeria. It combines a public, SEO-focused catalogue with rental pricing, identity verification, document review, online payment, order tracking, delivery/return operations, and CMS-managed content.
+Computer sales, repairs and IT services website for Service Centre NG Limited.
 
-## Documentation
+## Run locally
 
-The complete project and how-to guide is in [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md). It covers:
+Install dependencies with npm install, then run npm run dev -- --port 3100.
+Use npm run typecheck and npm run build for validation.
 
-- architecture and directory structure;
-- local setup and environment variables;
-- storefront, checkout, identity, payment, and tracking workflows;
-- admin operations for products, orders, documents, inventory, delivery, and returns;
-- Neon/PostgreSQL, Cloudflare R2, Dojah, Paystack, Resend, Sanity, and Vercel setup;
-- API routes, data model, deployment, security, QA, and troubleshooting.
+## Enquiries
 
-## Quick start
+The contact form, guided questionnaires and computer quote form submit to /api/contact. Requests are stored in Neon/PostgreSQL and visible at /admin/enquiries. Resend sends a team notification and a customer acknowledgement with all submitted enquiry details and a short SC reference. Customer replies go to info@servicecentre.com.ng.
 
-Requirements: Node.js 20.9 or newer, npm, and PostgreSQL for checkout/admin data.
+Required email configuration: RESEND_API_KEY, RESEND_FROM_EMAIL=Service Centre NG <info@servicecentre.com.ng>, CONTACT_ALERT_EMAIL=info@servicecentre.com.ng. Set these in the hosting environment as well as locally. Keep credentials private.
 
-```powershell
-npm.cmd install
-Copy-Item .env.example .env
-npm.cmd run db:generate
-npm.cmd run db:migrate
-npm.cmd run db:seed
-npm.cmd run dev
-```
+## Content and support
 
-Open `http://localhost:3000`. The seeded admin credentials come from `ADMIN_SEED_EMAIL` and `ADMIN_SEED_PASSWORD`; sign in at `http://localhost:3000/admin/login`.
+Service overviews and industry pages use src/data. Published guides use Sanity. Live chat and AI support use tawk.to.
 
-The public catalogue has local fallback content, but creating orders requires `DATABASE_URL`. In development only, Paystack and private R2 uploads can use safe mock paths when their credentials are absent.
+## Reference source
 
-## Commands
-
-| Command | Purpose |
-| --- | --- |
-| `npm.cmd run dev` | Start the Next.js development server with webpack |
-| `npm.cmd run build` | Generate Prisma Client and make a production build |
-| `npm.cmd run start` | Serve the production build |
-| `npm.cmd run lint` | Run ESLint |
-| `npm.cmd run typecheck` | Run TypeScript checking without emitting files |
-| `npm.cmd run db:generate` | Generate Prisma Client |
-| `npm.cmd run db:migrate` | Create/apply development migrations |
-| `npm.cmd run db:seed` | Seed the admin, catalogue, inventory, pricing, and settings |
-| `npm.cmd run studio:dev` | Start Sanity Studio locally |
-
-## Technology
-
-Next.js 16, React 19, TypeScript, Tailwind CSS 4, Prisma 6, PostgreSQL/Neon, Sanity, Cloudflare R2, Dojah, Paystack, Resend, Zustand, TanStack Query, Zod, and Vercel.
+The original ITShop routes are archived in legacy-itshop, outside the running application. Existing database records and schema were preserved. Historical upstream documentation describes the reference project and does not define Service Centre's enabled features.

@@ -18,7 +18,7 @@ export async function POST(request: NextRequest) {
 
     const result = await sendAdminPushNotification(
       {
-        title: "ITShop notifications are active",
+        title: "Service Centre notifications are active",
         body: "This browser will notify you when a new order or customer message arrives.",
         url: "/admin/dashboard",
         tag: `admin-push-test-${Date.now()}`

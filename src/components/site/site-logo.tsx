@@ -1,31 +1,4 @@
-import Image from "next/image";
-
-import { cn } from "@/lib/utils";
-
-type SiteLogoProps = {
-  className?: string;
-  imageClassName?: string;
-  showTagline?: boolean;
-};
-
-export function SiteLogo({
-  className,
-  imageClassName,
-  showTagline = true,
-}: SiteLogoProps) {
-  return (
-    <span className={cn("inline-flex items-center gap-3", className)}>
-      <Image
-        src="/itshop_logo.svg"
-        alt="ITShop"
-        width={120}
-        height={40}
-        priority
-        className={cn("h-8 w-auto", imageClassName)}
-      />
-      {showTagline ? (
-        <span className="sr-only">Equipment Leasing</span>
-      ) : null}
-    </span>
-  );
-}
+import Image from 'next/image';
+import {cn} from '@/lib/utils';
+type SiteLogoProps={className?:string;variant?:'compact'|'full';size?:'default'|'small';priority?:boolean;showTagline?:boolean};
+export function SiteLogo({className,variant='compact',size='default',priority=false,showTagline=true}:SiteLogoProps){return <span className={cn('sc-brand',className)}>{variant==='full'?<Image src="/brand/service-centre-refined-v1.png" alt="Service Centre NG Limited" width={250} height={167} sizes="260px" className="sc-brand-full"/>:<span className={cn('sc-brand-compact',size==='small'&&'sc-brand-small')}><Image src="/brand/service-centre-horizontal-compact-v2.png" alt="Service Centre" width={218} height={73} sizes="240px" priority={priority}/></span>}{showTagline&&<span className="sr-only">Your Technology Partner</span>}</span>}

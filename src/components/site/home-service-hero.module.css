@@ -1,0 +1,62 @@
+.hero {
+  background: #fff;
+  color: #08234a;
+  padding: 48px 0 30px;
+}
+
+.intro { text-align: center; padding: 12px 20px 8px; }
+.intro h1 { max-width: 1040px; margin-inline: auto; font-size: clamp(52px, 6.2vw, 84px); font-weight: 750; line-height: 1.12; letter-spacing: -0.025em; }
+.intro h1 span { color: #0075ed; }
+.intro p { margin: 26px auto 26px; color: #506177; font-size: 17px; line-height: 1.6; }
+.quote { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 26px; border-radius: 8px; background: #0075ed; color: white; font-size: 15px; font-weight: 650; transition: background 180ms; }
+.quote:hover { background: #005dc0; }
+.quote:focus-visible, .card:focus-visible, .arrows button:focus-visible { outline: 3px solid #0075ed; outline-offset: 4px; }
+.carousel { position: relative; max-width: 1120px; margin: 0 auto; padding: 0 56px; }
+.rail { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 36px 4px 12px; scroll-padding-inline: 4px; }
+.rail::-webkit-scrollbar { display: none; }
+.card { --card-color: #dceeff; flex: 0 0 calc((100% - 60px) / 4); position: relative; isolation: isolate; display: flex; flex-direction: column; scroll-snap-align: start; min-height: 270px; border-radius: 18px; text-align: center; }
+.card::before { content: ""; position: absolute; inset: 44px 0 0; z-index: -1; border-radius: 18px; background: var(--card-color); transition: filter 180ms; }
+.card:nth-child(2) { --card-color: #e4e8ff; }
+.card:nth-child(3) { --card-color: #cceff4; }
+.card:nth-child(4) { --card-color: #dce4ef; }
+.card:nth-child(5) { --card-color: #123c6b; color: #fff; }
+.card:nth-child(6) { --card-color: #c2defb; }
+.card:nth-child(7) { --card-color: #e6edfa; }
+.card:hover::before { filter: brightness(.96); }
+.artwork { position: relative; height: 196px; margin: 0 7px; transition: transform 220ms ease; }
+.artwork img { object-fit: contain; object-position: center bottom; }
+.card:hover .artwork { transform: translateY(-5px); }
+.card h2 { display: flex; align-items: center; justify-content: center; flex: 1; padding: 18px 15px 20px; font-size: 16px; font-weight: 650; line-height: 1.35; }
+.controls { display: flex; align-items: center; margin: 16px 4px 0; }
+.track { position: relative; flex: 1; height: 3px; background: #e5ecf3; border-radius: 6px; overflow: hidden; }
+.track span { position: absolute; height: 100%; border-radius: inherit; background: #0075ed; }
+.arrows button { position: absolute; top: 156px; display: grid; place-items: center; height: 42px; width: 42px; border: 1px solid #dce5ef; border-radius: 50%; background: white; color: #08234a; box-shadow: 0 3px 12px #08234a12; cursor: pointer; }
+.arrows button:first-child { left: 0; }
+.arrows button:last-child { right: 0; }
+.arrows button:hover:not(:disabled) { background: #edf5fe; border-color: #0075ed; }
+.arrows button:disabled { visibility: hidden; pointer-events: none; }
+@media (max-width: 900px) and (min-width: 641px) {
+  .carousel { padding-inline: 52px; }
+  .card { flex-basis: calc((100% - 40px) / 3); }
+  .arrows button:first-child { left: 5px; }
+  .arrows button:last-child { right: 5px; }
+}
+@media (max-width: 640px) {
+  .hero { padding-top: 32px; padding-bottom: 24px; }
+  .intro { padding-top: 4px; }
+  .intro h1 { font-size: clamp(32px, 8.8vw, 54px); line-height: 1.16; }
+  .intro p { font-size: 15px; max-width: 310px; margin-top: 15px; }
+  .carousel { padding-inline: 28px; }
+  .rail { gap: 20px; padding: 30px 4px 10px; scroll-padding-inline: 4px; }
+  .card { flex-basis: 180px; min-height: 238px; }
+  .artwork { height: 164px; margin-inline: 4px; }
+  .card::before { top: 35px; }
+  .card h2 { font-size: 15px; padding: 16px 12px 18px; }
+  .arrows button { top: 133px; height: 32px; width: 32px; }
+  .arrows button:first-child { left: 4px; }
+  .arrows button:last-child { right: 4px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .artwork, .card::before, .quote { transition: none; }
+  .card:hover .artwork { transform: none; }
+}

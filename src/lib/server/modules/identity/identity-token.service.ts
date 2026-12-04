@@ -13,9 +13,9 @@ export type IdentitySession = {
 };
 
 function getIdentitySecret() {
-  const value = process.env.DOJAH_IDENTITY_HASH_SECRET;
+  const value = process.env.IDENTITY_HASH_SECRET;
   if (!value || value.length < 32) {
-    throw new Error("DOJAH_IDENTITY_HASH_SECRET must be at least 32 characters");
+    throw new Error("IDENTITY_HASH_SECRET must be at least 32 characters");
   }
   return new TextEncoder().encode(value);
 }

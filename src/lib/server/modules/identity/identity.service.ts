@@ -1,7 +1,7 @@
 import crypto from "node:crypto";
 
 import { Prisma } from "@prisma/client";
-import { z } from "zod";
+
 
 import { getPrisma, hasDatabaseUrl } from "@/lib/server/db/prisma";
 import { AppError, badRequest, conflict, rateLimited } from "@/lib/server/errors";
@@ -12,24 +12,13 @@ import {
   type NinVerificationInput,
 } from "@/lib/server/modules/identity/identity.validation";
 
-const dojahResponseSchema = z.object({
-  entity: z.object({
-    first_name: z.string(),
-    last_name: z.string(),
-    middle_name: z.string().optional().nullable(),
-    date_of_birth: z.string(),
-    photo: z.string().optional(),
-    phone_number: z.string().optional().nullable()
-  })
-});
-
 const SESSION_MINUTES = 20;
 const ATTEMPT_WINDOW_MS = 60 * 60 * 1000;
 
 function getHashSecret() {
-  const secret = process.env.DOJAH_IDENTITY_HASH_SECRET;
+  const secret = process.env.IDENTITY_HASH_SECRET;
   if (!secret || secret.length < 32) {
-    throw new Error("DOJAH_IDENTITY_HASH_SECRET must be at least 32 characters");
+    throw new Error("IDENTITY_HASH_SECRET must be at least 32 characters");
   }
   return secret;
 }
@@ -38,9 +27,6 @@ function keyedHash(value: string) {
   return crypto.createHmac("sha256", getHashSecret()).update(value).digest("hex");
 }
 
-function normalizeName(value: string) {
-  return value.normalize("NFKD").replace(/[^a-zA-Z0-9]/g, "").toLowerCase();
-}
 
 function parseDateOnly(value: string) {
   const date = new Date(`${value}T00:00:00.000Z`);
@@ -161,9 +147,6 @@ async function markTechnicalFallback(id: string, failureCategory: string, provid
   });
 }
 
-function isTechnicalStatus(status: number) {
-  return [401, 402, 403, 408, 424, 429].includes(status) || status >= 500;
-}
 
 export async function verifyNinIdentity(payload: unknown, ipAddress: string) {
   if (!hasDatabaseUrl()) throw new AppError("Identity verification requires the configured database", 503, "DATABASE_REQUIRED");
@@ -186,77 +169,7 @@ export async function verifyNinIdentity(payload: unknown, ipAddress: string) {
     throw conflict("Identity verification is already processing");
   }
 
-  if (process.env.DOJAH_VERIFICATION_ENABLED !== "true") {
-    return sessionResponse(await markTechnicalFallback(pending.id, "PROVIDER_DISABLED"));
-  }
-
-  if (!process.env.DOJAH_APP_ID || !process.env.DOJAH_SECRET_KEY) {
-    return sessionResponse(await markTechnicalFallback(pending.id, "PROVIDER_NOT_CONFIGURED"));
-  }
-
-  const controller = new AbortController();
-  const timeout = setTimeout(() => controller.abort(), 9_000);
-  try {
-    const baseUrl = (process.env.DOJAH_BASE_URL || "https://sandbox.dojah.io").replace(/\/$/, "");
-    const url = new URL(`${baseUrl}/api/v1/kyc/nin`);
-    url.searchParams.set("nin", input.nin);
-    const response = await fetch(url, {
-      method: "GET",
-      headers: {
-        AppId: process.env.DOJAH_APP_ID,
-        Authorization: process.env.DOJAH_SECRET_KEY,
-        Accept: "application/json"
-      },
-      signal: controller.signal,
-      cache: "no-store"
-    });
-    const providerReference = response.headers.get("x-request-id") ?? response.headers.get("x-dojah-request-id") ?? undefined;
-
-    if (!response.ok) {
-      if (isTechnicalStatus(response.status)) {
-        return sessionResponse(await markTechnicalFallback(pending.id, `PROVIDER_HTTP_${response.status}`, providerReference));
-      }
-      await getPrisma().identityVerification.update({
-        where: { id: pending.id },
-        data: { status: "REJECTED", failureCategory: "NIN_NOT_FOUND", providerReference }
-      });
-      throw new AppError("The NIN could not be verified. Check the number and try again.", 422, "IDENTITY_NOT_FOUND");
-    }
-
-    const parsed = dojahResponseSchema.safeParse(await response.json());
-    if (!parsed.success) {
-      return sessionResponse(await markTechnicalFallback(pending.id, "INVALID_PROVIDER_RESPONSE", providerReference));
-    }
-
-    const entity = parsed.data.entity;
-    const firstNameMatch = normalizeName(input.firstName) === normalizeName(entity.first_name);
-    const lastNameMatch = normalizeName(input.lastName) === normalizeName(entity.last_name);
-    const dateOfBirthMatch = input.dateOfBirth === entity.date_of_birth.slice(0, 10);
-    const matches = firstNameMatch && lastNameMatch && dateOfBirthMatch;
-    const verification = await getPrisma().identityVerification.update({
-      where: { id: pending.id },
-      data: {
-        status: matches ? "VERIFIED" : "REJECTED",
-        firstNameMatch,
-        lastNameMatch,
-        dateOfBirthMatch,
-        providerReference,
-        failureCategory: matches ? null : "IDENTITY_MISMATCH",
-        verifiedAt: new Date()
-      }
-    });
-
-    if (!matches) {
-      throw new AppError("The NIN details did not match. Check your name and date of birth.", 422, "IDENTITY_MISMATCH");
-    }
-    return sessionResponse(verification);
-  } catch (error) {
-    if (error instanceof AppError) throw error;
-    const category = error instanceof DOMException && error.name === "AbortError" ? "PROVIDER_TIMEOUT" : "PROVIDER_UNAVAILABLE";
-    return sessionResponse(await markTechnicalFallback(pending.id, category));
-  } finally {
-    clearTimeout(timeout);
-  }
+  return sessionResponse(await markTechnicalFallback(pending.id, "MANUAL_REVIEW_REQUIRED"));
 }
 
 export async function createOrganisationIdentity(payload: unknown, ipAddress: string) {

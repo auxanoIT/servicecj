@@ -1,21 +1,11 @@
 "use client";
 
 import {
-  Boxes,
-  ClipboardList,
-  CreditCard,
   ExternalLink,
-  FileCheck,
   HelpCircle,
-  Home,
   Inbox,
-  Laptop,
   Menu,
-  PackageCheck,
-  RotateCcw,
   Settings,
-  Truck,
-  Users,
   X
 } from "lucide-react";
 import Link from "next/link";
@@ -23,50 +13,13 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 import { AdminLogoutButton } from "@/components/admin/admin-logout-button";
-import { AdminQuickTour } from "@/components/admin/admin-quick-tour";
 import { SiteLogo } from "@/components/site/site-logo";
 import { Button } from "@/components/ui/button";
 import { type AdminSession } from "@/lib/server/auth/session";
 
-const adminNavSections = [
-  {
-    label: "Overview",
-    links: [{ href: "/admin/dashboard", label: "Dashboard", icon: Home }]
-  },
-  {
-    label: "Catalogue",
-    links: [
-      { href: "/admin/products", label: "Products", icon: Laptop },
-      { href: "/admin/categories", label: "Categories", icon: Boxes },
-      { href: "/admin/pricing-rules", label: "Pricing rules", icon: ClipboardList },
-      { href: "/admin/inventory", label: "Inventory", icon: PackageCheck }
-    ]
-  },
-  {
-    label: "Operations",
-    links: [
-      { href: "/admin/orders", label: "Orders", icon: ClipboardList },
-      { href: "/admin/enquiries", label: "Enquiries", icon: Inbox },
-      { href: "/admin/special-requests", label: "Special requests", icon: ClipboardList },
-      { href: "/admin/deliveries", label: "Deliveries", icon: Truck },
-      { href: "/admin/returns", label: "Returns", icon: RotateCcw }
-    ]
-  },
-  {
-    label: "Customers and finance",
-    links: [
-      { href: "/admin/customers", label: "Customers", icon: Users },
-      { href: "/admin/documents", label: "Documents", icon: FileCheck },
-      { href: "/admin/payments", label: "Payments", icon: CreditCard }
-    ]
-  },
-  {
-    label: "System",
-    links: [{ href: "/admin/settings", label: "Settings", icon: Settings }]
-  }
-];
+const adminNavSections = [{label:"Service Centre",links:[{href:"/admin/enquiries",label:"Enquiries",icon:Inbox},{href:"/admin/settings",label:"Settings",icon:Settings}]}];
 
-const TOUR_STORAGE_KEY = "itshop-admin-spotlight-tour-v2";
+const TOUR_STORAGE_KEY = "service-centre-enquiries-help-v1";
 
 function AdminNavigation({ pathname, onNavigate }: { pathname: string; onNavigate?: () => void }) {
   return (
@@ -154,7 +107,7 @@ export function AdminShell({
               <Menu className="h-5 w-5" aria-hidden />
             </button>
             <Link href="/admin/dashboard" className="inline-flex items-center gap-3">
-              <SiteLogo imageClassName="h-8" />
+              <SiteLogo size="small" />
               <span className="hidden rounded-full bg-secondary px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.14em] text-primary sm:inline-flex">
                 Admin
               </span>
@@ -202,7 +155,7 @@ export function AdminShell({
           <aside className="absolute inset-y-0 left-0 w-[min(320px,88vw)] overflow-y-auto bg-[#073d2d] px-4 py-5 shadow-2xl">
             <div className="mb-7 flex items-center justify-between">
               <span className="rounded-lg bg-white px-3 py-2">
-                <SiteLogo imageClassName="h-7" />
+                <SiteLogo size="small" />
               </span>
               <button
                 type="button"
@@ -232,7 +185,7 @@ export function AdminShell({
         </div>
       ) : null}
 
-      <AdminQuickTour open={tourOpen} onClose={closeTour} />
+      {tourOpen && <div role="dialog" aria-label="Enquiry dashboard help" className="fixed inset-0 z-50 grid place-items-center bg-black/50 p-6"><div className="max-w-lg rounded-xl bg-white p-8 text-[#08234a]"><h2 className="text-2xl font-semibold">Manage customer enquiries</h2><p className="mt-4">Open Enquiries to review customer contact details, complete requirements and the enquiry reference. Use Reply by email or call the customer to follow up.</p><button onClick={closeTour} className="mt-6 rounded bg-[#0075ed] px-5 py-3 text-white">Got it</button></div></div>}
     </div>
   );
 }

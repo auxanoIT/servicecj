@@ -91,7 +91,6 @@ enum IdentityVerificationMethod {
 }
 
 enum PaymentProvider {
-  PAYSTACK
   BANK_TRANSFER
 }
 

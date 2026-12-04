@@ -1,0 +1,50 @@
+{
+  "mode": "Built-in image_gen; transparent_background: true",
+  "note": "Generation prompt brief recorded from generation notes.",
+  "sharedPrompt": "Use case: product-mockup. Create a premium photorealistic CUTOUT asset for a service category card on a navy, white and electric-blue Nigerian technology company website. Genuine transparent background with alpha, no white or colored background rectangle, no room scenery, no border, no card, no website UI, no text, no logos, no watermarks. All subject edges entirely inside frame with 10 percent safe margin. Square composition. Bright soft neutral studio lighting, realistic materials, sharp detail, clean silhouette. The subject will overlap the top edge of a pale blue card, so top silhouette must be distinct and bottom compact, avoid large empty areas. Palette silver, navy workwear, black equipment, restrained electric blue accents.",
+  "assets": [
+    {
+      "key": "sales",
+      "subject": "Silver laptop and desktop monitor with blue wallpaper, no desk.",
+      "original": "../client-materials/generated-hero/sales-v1.png",
+      "web": "public/images/hero-services/sales-v1.webp"
+    },
+    {
+      "key": "repairs",
+      "subject": "Black Nigerian technician in a navy work shirt, chest-up repairing an exposed laptop, compact workbench base.",
+      "original": "../client-materials/generated-hero/repairs-v1.png",
+      "web": "public/images/hero-services/repairs-v1.webp"
+    },
+    {
+      "key": "maintenance",
+      "subject": "Different Black technician wearing safety glasses and navy workwear checking an open desktop tower.",
+      "original": "../client-materials/generated-hero/maintenance-v1.png",
+      "web": "public/images/hero-services/maintenance-v1.webp"
+    },
+    {
+      "key": "printers",
+      "subject": "Complete white and navy multifunction printer.",
+      "original": "../client-materials/generated-hero/printers-v1.png",
+      "web": "public/images/hero-services/printers-v1.webp"
+    },
+    {
+      "key": "networking",
+      "subject": "Compact network rack with blue cables, isolated.",
+      "original": "../client-materials/generated-hero/networking-v1.png",
+      "web": "public/images/hero-services/networking-v1.webp"
+    },
+    {
+      "key": "security",
+      "subject": "White dome and bullet cameras above a black recorder.",
+      "original": "../client-materials/generated-hero/security-v1.png",
+      "web": "public/images/hero-services/security-v1.webp"
+    },
+    {
+      "key": "consultancy",
+      "subject": "Black Nigerian man wearing glasses and a navy polo holding an open silver laptop, chest-up.",
+      "original": "../client-materials/generated-hero/consultancy-v1.png",
+      "web": "public/images/hero-services/consultancy-v1.webp"
+    }
+  ],
+  "processing": "Trim transparent margins, contain within 660px square, WebP quality 90, preserve alpha."
+}

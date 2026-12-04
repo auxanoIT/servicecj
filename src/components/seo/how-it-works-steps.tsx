@@ -32,8 +32,8 @@ const defaultImages = [
 export function HowItWorksSteps({
   heading = "Getting Started with ITShop",
   steps,
-  ctaLabel = "Find out more",
-  ctaHref = "/how-it-works",
+  ctaLabel = "Request a Quote",
+  ctaHref = "/contact",
 }: HowItWorksStepsProps) {
   const scrollRef = useRef<HTMLDivElement>(null);
   const [progress, setProgress] = useState(12);

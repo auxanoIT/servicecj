@@ -1,4 +1,4 @@
-import { defineField, defineType } from "@/sanity/schema-helpers";
+import { defineField, defineType } from "sanity";
 
 export const seoLandingPage = defineType({
   name: "seoLandingPage",
@@ -8,7 +8,7 @@ export const seoLandingPage = defineType({
     defineField({ name: "title", type: "string", validation: (Rule) => Rule.required() }),
     defineField({ name: "slug", type: "slug", options: { source: "title" }, validation: (Rule) => Rule.required() }),
     defineField({ name: "targetKeyword", type: "string", validation: (Rule) => Rule.required() }),
-    defineField({ name: "cluster", type: "string", initialValue: "Laptop Rental Nigeria" }),
+    defineField({ name: "cluster", title: "Content theme", type: "string", initialValue: "Service Centre NG Technology Services" }),
     defineField({ name: "metaTitle", type: "string", validation: (Rule) => Rule.required().max(70) }),
     defineField({ name: "metaDescription", type: "text", validation: (Rule) => Rule.required().max(170) }),
     defineField({ name: "canonicalPath", type: "string" }),
@@ -19,7 +19,6 @@ export const seoLandingPage = defineType({
       initialValue: "index"
     }),
     defineField({ name: "hero", type: "object", fields: [
-      defineField({ name: "eyebrow", type: "string" }),
       defineField({ name: "heading", type: "string" }),
       defineField({ name: "body", type: "text" })
     ] }),

@@ -110,12 +110,6 @@ const defaultDesign: PageDesign = {
       body: "Order several devices for teams, events, training, or exams.",
       image: "/images/use-cases/training.webp",
     },
-    {
-      href: "/how-it-works",
-      title: "How it works",
-      body: "See the full rental process from checkout to return.",
-      image: "/images/how-it-works/step-delivery-clean.webp",
-    },
   ],
 };
 
@@ -188,12 +182,6 @@ const designs: Record<string, PageDesign> = {
         title: "Business Laptop Rental Nigeria",
         body: "Pricing built for teams, projects, and temporary staff.",
         image: "/images/use-cases/businesses.webp",
-      },
-      {
-        href: "/how-it-works",
-        title: "How It Works",
-        body: "See exactly how price, payment, and delivery fit together.",
-        image: "/images/how-it-works/step-checkout-clean.webp",
       },
     ],
     exploreMore: {
@@ -480,8 +468,8 @@ export async function SeoLandingPage({ page }: { page: SeoLandingPageType }) {
         <HowItWorksSteps
           heading="Getting Started with ITShop"
           steps={gettingStartedSteps}
-          ctaLabel="Find out more"
-          ctaHref="/how-it-works"
+          ctaLabel="Request a Quote"
+          ctaHref="/contact"
         />
 
         <section className="border-y bg-card mb-5">

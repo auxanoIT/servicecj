@@ -25,12 +25,25 @@ const specialRequestUpdateSchema = z.object({
 
 export async function createSpecialRequest(payload: unknown) {
   const input = specialRequestSchema.parse(payload);
+  const notification = {
+    customerName: input.name,
+    total: 0,
+    email: input.email,
+    details: [
+      `Name: ${input.name}`, `Email: ${input.email}`, `Phone: ${input.phone}`,
+      `Company: ${input.companyName || "Not provided"}`,
+      `Location: ${[input.city, input.state].filter(Boolean).join(", ") || "Not provided"}`,
+      `Quantity: ${input.quantity ?? "Not specified"}`,
+      `Start: ${input.startDate?.toISOString() ?? "Not specified"}`,
+      `Return: ${input.returnDate?.toISOString() ?? "Not specified"}`,
+      "Requirements:", input.requirements,
+    ].join("\n"),
+  };
 
   if (!hasDatabaseUrl()) {
     await sendAdminOrderAlert({
       reference: "SPECIAL-REQUEST",
-      customerName: input.name,
-      total: 0
+      ...notification
     });
     return { id: `local_request_${Date.now()}`, status: "NEW", ...input };
   }
@@ -41,8 +54,7 @@ export async function createSpecialRequest(payload: unknown) {
 
   await sendAdminOrderAlert({
     reference: request.id,
-    customerName: input.name,
-    total: 0
+    ...notification
   });
 
   return request;

@@ -1,3 +1,7 @@
+# Current Service Centre configuration
+
+Online payment, external identity verification, scheduled return reminders and remote stock-photo sourcing have been removed from this working project. Checkout submits for manual review and payment arrangements. Identity review remains manual. Product images use a local placeholder pending approved assets. The integration sections below describe the original upstream project, not the current enabled services.
+
 # ITShop Equipment Leasing: Project Documentation and How-To Guide
 
 Last verified against the repository: 15 July 2026.

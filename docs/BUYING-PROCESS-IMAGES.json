@@ -1,0 +1,17 @@
+{
+  "mode": "Built-in image_gen",
+  "assets": [
+    {
+      "key": "requirements",
+      "prompt": "Premium photorealistic isolated studio product illustration for a Nigerian computer sales website process card. silver tablet tilted on a small stand with three large abstract electric-blue check marks and blue horizontal checklist strokes on its screen, white stylus resting beside it. Landscape 4:3 composition, entire object inside frame with 12 percent safe margin, soft realistic contact shadow, front three-quarter view, white silver navy and electric blue palette. Genuine transparent background alpha, no backdrop rectangle, no text, no letters, logos, watermark, card, or UI outside tablet. Clean premium Apple-like product photography.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-9d8fbfe7-c1f5-4f4a-b2f9-c82f1ebc31f1.png",
+      "asset": "public/images/buying-process/requirements-v1.webp"
+    },
+    {
+      "key": "delivery",
+      "prompt": "Premium photorealistic isolated studio product illustration for a Nigerian computer sales website process card. premium clean white rectangular delivery box with navy blue band, large electric-blue three-dimensional location pin standing behind it. Landscape 4:3 composition, entire object inside frame with 12 percent safe margin, soft realistic contact shadow, front three-quarter view, white silver navy and electric blue palette. Genuine transparent background alpha, no backdrop rectangle, no text, no letters, logos, watermark, card, or UI outside tablet. Clean premium Apple-like product photography.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-91e76f15-0b67-4163-a06e-977017ad2eb0.png",
+      "asset": "public/images/buying-process/delivery-v1.webp"
+    }
+  ]
+}

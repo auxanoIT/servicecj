@@ -7,7 +7,7 @@ import type { GuideBodyBlock, SanityGuideImage } from "@/lib/sanity/queries";
 const components: PortableTextComponents<GuideBodyBlock> = {
   block: {
     normal: ({ children }) => (
-      <p className="my-5 text-[1.0625rem] leading-8 text-[#465149]">{children}</p>
+      <p className="my-5 text-[1.0625rem] leading-8 text-[#41536c]">{children}</p>
     ),
     h2: ({ children }) => (
       <h2 className="mb-4 mt-12 scroll-mt-24 text-2xl font-semibold leading-tight tracking-tight text-foreground md:text-3xl">
@@ -30,12 +30,12 @@ const components: PortableTextComponents<GuideBodyBlock> = {
   },
   list: {
     bullet: ({ children }) => (
-      <ul className="my-6 grid list-disc gap-3 pl-6 text-[1.0625rem] leading-8 text-[#465149] marker:text-primary">
+      <ul className="my-6 grid list-disc gap-3 pl-6 text-[1.0625rem] leading-8 text-[#41536c] marker:text-primary">
         {children}
       </ul>
     ),
     number: ({ children }) => (
-      <ol className="my-6 grid list-decimal gap-3 pl-6 text-[1.0625rem] leading-8 text-[#465149] marker:font-semibold marker:text-primary">
+      <ol className="my-6 grid list-decimal gap-3 pl-6 text-[1.0625rem] leading-8 text-[#41536c] marker:font-semibold marker:text-primary">
         {children}
       </ol>
     )
@@ -48,7 +48,8 @@ const components: PortableTextComponents<GuideBodyBlock> = {
     strong: ({ children }) => <strong className="font-semibold text-foreground">{children}</strong>,
     em: ({ children }) => <em className="italic">{children}</em>,
     link: ({ children, value }) => {
-      const href = typeof value?.href === "string" ? value.href : "#";
+      const candidate = typeof value?.href === "string" ? value.href : "";
+      const href = ((candidate.startsWith("/") && !candidate.startsWith("//")) || ["https://", "http://", "mailto:", "tel:", "#"].some(prefix => candidate.startsWith(prefix))) ? candidate : "#";
 
       if (href.startsWith("/")) {
         return (
@@ -83,7 +84,7 @@ const components: PortableTextComponents<GuideBodyBlock> = {
           <div className="overflow-hidden rounded-2xl border bg-muted shadow-[0_18px_45px_rgba(20,54,41,0.08)]">
             <Image
               src={image.url}
-              alt={image.alt?.trim() || "Illustration for this ITShop rental guide"}
+              alt={image.alt?.trim() || "Illustration for this Service Centre NG guide"}
               width={width}
               height={height}
               quality={90}

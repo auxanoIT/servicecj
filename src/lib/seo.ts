@@ -21,7 +21,7 @@ export function buildMetadata({
   openGraphType = "website",
   publishedTime
 }: SeoOptions): Metadata {
-  const siteUrl = getSiteUrl();
+  const siteUrl = "https://servicecentre.ng";
   const canonical = new URL(path, siteUrl).toString();
   const ogImage = image
     ? new URL(image, siteUrl).toString()
@@ -34,12 +34,12 @@ export function buildMetadata({
     alternates: {
       canonical
     },
-    robots: noIndex ? { index: false, follow: false } : { index: true, follow: true },
+    robots: (noIndex || process.env.SITE_INDEXABLE !== "true") ? { index: false, follow: false } : { index: true, follow: true },
     openGraph: {
       title,
       description,
       url: canonical,
-      siteName: "ITShop Equipment Leasing",
+      siteName: "Service Centre NG Limited",
       images: [{ url: ogImage, width: 1200, height: 630 }],
       locale: "en_NG",
       ...(openGraphType === "article"
@@ -55,54 +55,8 @@ export function buildMetadata({
   };
 }
 
-export function organizationJsonLd() {
-  const siteUrl = getSiteUrl();
-  return {
-    "@context": "https://schema.org",
-    "@type": "Organization",
-    "@id": `${siteUrl}/#organization`,
-    name: "ITShop Equipment Leasing",
-    url: siteUrl,
-    logo: new URL("/itshop_logo.svg", siteUrl).toString(),
-    email: "support@itshop.ng",
-    telephone: "+2348062218546",
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "26A Adeshina Street, Off Oluwole Phillips, Obafemi Awolowo Way",
-      addressLocality: "Ikeja",
-      addressRegion: "Lagos",
-      addressCountry: "NG"
-    },
-    parentOrganization: {
-      "@type": "Organization",
-      name: "ITShop.ng",
-      url: "https://itshop.ng"
-    },
-    areaServed: "Nigeria",
-    contactPoint: {
-      "@type": "ContactPoint",
-      contactType: "sales",
-      email: "support@itshop.ng",
-      telephone: "+2348062218546",
-      areaServed: "NG"
-    }
-  };
-}
-
-export function websiteJsonLd() {
-  const siteUrl = getSiteUrl();
-  return {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "@id": `${siteUrl}/#website`,
-    name: "ITShop Equipment Leasing",
-    url: siteUrl,
-    inLanguage: "en-NG",
-    publisher: {
-      "@id": `${siteUrl}/#organization`
-    }
-  };
-}
+export function organizationJsonLd(){const siteUrl='https://servicecentre.ng';return {'@context':'https://schema.org','@type':'Organization','@id':siteUrl+'/#organization',name:'Service Centre NG Limited',url:siteUrl,logo:new URL('/brand/service-centre-refined-v1.png',siteUrl).toString(),email:'info@servicecentre.com.ng',telephone:'+2348064600743',address:{'@type':'PostalAddress',streetAddress:'Plot 131, Block B, 2nd Floor, Suite 17, Alausa Shopping Mall, Obafemi Awolowo Way',addressLocality:'Ikeja',addressRegion:'Lagos',addressCountry:'NG'},areaServed:'Nigeria',contactPoint:{'@type':'ContactPoint',contactType:'sales and technical support',email:'info@servicecentre.com.ng',telephone:'+2348064600743',areaServed:'NG'}}}
+export function websiteJsonLd(){return {'@context':'https://schema.org','@type':'WebSite','@id':'https://servicecentre.ng/#website',name:'Service Centre NG Limited',url:'https://servicecentre.ng',inLanguage:'en-NG',publisher:{'@id':'https://servicecentre.ng/#organization'}}}
 
 export function productJsonLd(product: {
   name: string;
@@ -177,11 +131,11 @@ export function articleJsonLd(article: {
     publisher: {
       "@type": "Organization",
       "@id": `${siteUrl}/#organization`,
-      name: "ITShop Equipment Leasing",
+      name: "Service Centre NG Limited",
       url: siteUrl,
       logo: {
         "@type": "ImageObject",
-        url: new URL("/itshop_logo.svg", siteUrl).toString()
+        url: new URL("/brand/service-centre-horizontal-compact-v2.png", siteUrl).toString()
       }
     }
   };

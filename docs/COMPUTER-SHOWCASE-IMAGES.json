@@ -1,0 +1,29 @@
+{
+  "generator": "Built-in image_gen",
+  "reference": "https://frame.work/",
+  "purpose": "Illustrative marketing imagery for the moving computer showcase, not product inventory photographs.",
+  "originals": "../client-materials/generated-showcase/",
+  "outputs": [
+    {
+      "file": "public/images/showcase/laptop-v1.webp",
+      "original": "laptop-v1.png",
+      "prompt": "Use case: product-mockup. Create a premium photorealistic product image for a Nigerian laptop sales and repair company's white website moving product showcase. One elegant open silver 14-inch business laptop, three-quarter view, screen open 105 degrees showing only a tasteful abstract electric blue and navy flowing wallpaper, no UI or text. Full laptop including all corners entirely visible with generous 12 percent margin. Floating clean studio product isolation against pure white #FFFFFF with a subtle realistic soft gray ground shadow. Restrained silver aluminum, black keys, sharp realistic ports and hinge. Bright quality studio lighting, editorial technology product photography, front slightly elevated camera, square composition. No brand logos, words, watermarks, props, people, cables or decorative shapes. Must look like a real practical laptop, not science fiction. This is a standalone product asset, not a website mockup."
+    },
+    {
+      "file": "public/images/showcase/desktop-v1.webp",
+      "original": "desktop-v1.png",
+      "prompt": "Use case: product-mockup. Premium photorealistic product image for the same white website technology product showcase: a complete modern desktop computer set with an elegant 24-inch slim monitor, compact navy-black desktop tower beside it, low-profile keyboard and mouse neatly arranged. Three-quarter elevated view with every object fully visible and at least 10 percent whitespace margin. Monitor shows abstract flowing electric blue and navy wallpaper only. Pure white #FFFFFF studio background with delicate realistic soft gray shadows, crisp practical hardware details, bright neutral studio lighting. Square composition. No logos, words, UI text, watermarks, people, desk background, decorative elements or science fiction. Scale and material realism. Standalone ecommerce product asset, not website screenshot."
+    },
+    {
+      "file": "public/images/showcase/repair-v1.webp",
+      "original": "repair-v1.png",
+      "prompt": "Use case: product-mockup. Premium photorealistic isolated product photograph of an open silver business laptop laid flat from a near-overhead three-quarter angle, with its bottom panel carefully removed and placed just beside it, revealing a realistic motherboard, black battery, cooling fan, RAM and SSD. A single precision screwdriver with a restrained electric blue handle alongside it. This represents computer repairs and upgrades. Full objects entirely visible, well organised, lots of white space and at least 12 percent outer margin, believable laptop anatomy and hinge. Pure white #FFFFFF seamless studio surface with subtle natural soft gray shadows, sharp details, square framing, matching premium ecommerce photography. No people, hands, logos, branding, words, labels, watermarks, smoke, sparks, decorative graphics or website UI."
+    },
+    {
+      "file": "public/images/showcase/parts-v1.webp",
+      "original": "parts-v1.png",
+      "prompt": "Use case: product-mockup. Photorealistic premium studio flat lay of computer upgrade parts: two realistic dark navy laptop SODIMM RAM memory modules and one realistic slim M.2 SSD, with a small black laptop cooling fan assembly and a neat slim precision screwdriver. Arrange these five objects with deliberate generous separation like an editorial hardware parts catalog. All parts complete and fully inside frame with 15 percent margin. Pure white #FFFFFF seamless background, delicate soft gray shadows, crisp realistic metal and gold contact details, bright neutral light, square composition. No readable text, product labels, logos, brands, watermarks, people, hands, boxes or website interface. Match elegant silver/navy/black computer product photography."
+    }
+  ],
+  "optimization": "960-pixel WebP, quality 90; original PNGs retained."
+}

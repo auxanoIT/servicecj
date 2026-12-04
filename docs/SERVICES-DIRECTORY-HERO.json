@@ -1,0 +1,6 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Use case: product-mockup. Asset type: services directory website hero, image only no UI. Premium photorealistic technology equipment arranged on a low very pale blue plinth: a silver open business laptop front left, slim desktop monitor behind it, compact office laser printer rear right, small navy Wi-Fi router in front, and two white CCTV cameras in front right. All equipment fully visible, correct realistic scale, blue abstract desktop screens without any text or logos. Clean seamless pale icy blue #e1f0ff studio background, soft daylight from upper left, realistic soft shadows. Landscape 3:2 composition with generous empty space around equipment, elegantly balanced central group, no text, no people, no watermark, no labels. Colour accents navy #08234a and electric blue #0075ed. Equipment photograph for a Nigerian IT company, conceptual illustration rather than a specific product offer.",
+  "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1fdc9-4d31-78f2-874d-8f5db455b642\\exec-cad4c6e3-fbe8-4c74-8522-7a0ae4212f68.png",
+  "output": "public/images/services/services-directory-hero-v1.webp"
+}

@@ -1,0 +1,17 @@
+{
+  "mode": "Built-in image_gen",
+  "assets": [
+    {
+      "key": "choosing",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c as C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-2f23eed6-03f6-41de-b7eb-8bf5604b087b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "prompt": "Premium photorealistic website promotional card background for Nigerian IT company Service Centre. Landscape 4:3. Friendly Black Nigerian female customer and professional Black Nigerian male advisor in plain navy polo consulting over a silver laptop in a clean modern technology showroom. A desktop monitor and white multifunction printer visible on right rear counter. People, devices and faces concentrated in lower half and right side. Top 45 percent is mostly uncluttered deep navy #08234a wall with subtle natural lighting, suitable for WHITE text to be added in HTML. Seamless scene, no inset frames. Navy and electric blue accents, realistic natural expressions, crisp editorial photography. No text, logos, letters, branding, watermark, badges, UI, or buttons. Keep full subject and equipment inside edges.",
+      "asset": "public/images/why-choose-us/choosing-v1.webp"
+    },
+    {
+      "key": "support",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c as C:\\Users\\ADMIN\\.codex\\generated_images\\01a23b40-dd7a-7b32-bf3c-4e0c7af7420c\\exec-66798a06-88e6-4b1d-ace6-cb175a94625b.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "prompt": "Premium photorealistic website promotional card background for Nigerian IT company. Landscape 4:3. Experienced Black Nigerian technician wearing plain navy work shirt at clean workbench inspecting an open laptop, compact blue-cabled network rack and white CCTV dome camera on right rear workbench, suggesting broad technical support across computer repairs, maintenance, networks and security. Technician and equipment concentrated in lower half and right side, face lower right. Top 45 percent is uncluttered very pale ice blue wall #e6f4ff suitable for NAVY text added in HTML, soft studio daylight. Seamless realistic professional workshop scene, navy white electric blue palette. No text, logos, letters, branding, watermark, badges, UI or buttons.",
+      "asset": "public/images/why-choose-us/support-v1.webp"
+    }
+  ]
+}
