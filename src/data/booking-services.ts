@@ -27,7 +27,7 @@ export const bookingServices: { id: string; label: string; prompt: string; field
     { id: "help", label: "What do you need?", type: "select", options: ["New installation enquiry", "Existing system support", "Maintenance / upgrade", "Assessment / advice"] },
   ] },
   { id: "technical-support", label: "IT consultancy & support", prompt: "What would you like help with? Tell us about your IT needs and the outcome you’re looking for.", fields: [
-    { id: "help", label: "Support requirement", type: "select", options: ["IT consultancy / assessment", "On-site technical support", "Remote technical support", "Software setup", "Ongoing / managed IT support", "Help me decide"] },
+    { id: "help", label: "Support requirement", type: "select", options: ["IT consultancy / assessment", "On-site technical support", "Remote technical support", "Software setup", "Data Recovery & Backup", "Ongoing / managed IT support", "Help me decide"] },
     { id: "size", label: "Team / equipment size (optional)", placeholder: "e.g. 8 staff and 10 computers" },
   ] },
 ];
@@ -35,7 +35,7 @@ export const bookingServices: { id: string; label: string; prompt: string; field
 export function serviceForRequest(request = "") {
   const term = request.toLowerCase().replaceAll(/[-_]/g, " ");
   return bookingServices.find(service => term.includes(service.id.replaceAll("-", " ")) || term.includes(service.label.toLowerCase()))?.id
-    ?? (/repair|upgrade|fault/.test(term) ? "repairs-maintenance" : /maintenance|relocation/.test(term) ? "upgrades-maintenance" : /printer|copier/.test(term) ? "printer-copier-support" : /network|cabling|wireless|server|firewall/.test(term) ? "network-infrastructure" : /cctv|surveillance|security/.test(term) ? "cctv-security" : /consultancy|support|managed/.test(term) ? "technical-support" : "equipment-supply");
+    ?? (/repair|upgrade|fault/.test(term) ? "repairs-maintenance" : /maintenance|relocation/.test(term) ? "upgrades-maintenance" : /printer|copier/.test(term) ? "printer-copier-support" : /network|cabling|wireless|server|firewall/.test(term) ? "network-infrastructure" : /cctv|surveillance|security/.test(term) ? "cctv-security" : /consultancy|support|managed|data recovery|back\s?up/.test(term) ? "technical-support" : "equipment-supply");
 }
 
 export function buildBookingMessage(serviceId: string, answers: Record<string, string>, requirements: string, location: string, timeline: string, context = "") {

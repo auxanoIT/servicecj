@@ -9,9 +9,9 @@ import { JsonLd } from "@/components/json-ld";
 
 export const metadata: Metadata = {
   ...buildMetadata({
-    title: "Laptop Sales & Repairs in Nigeria | Service Centre NG",
+    title: "Laptop Sales & Repairs in Nigeria | Service Centre NG Limited",
     description:
-      "Shop new and pre-owned laptops and desktops, request computer repairs, and plan IT support. Visit Service Centre NG in Ikeja, Lagos or request a quote.",
+      "Shop new and pre-owned laptops and desktops, request computer repairs, and plan IT support. Visit Service Centre NG Limited in Ikeja, Lagos or request a quote.",
     path: "/"
   }),
   icons: {

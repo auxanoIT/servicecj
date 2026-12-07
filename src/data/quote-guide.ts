@@ -18,7 +18,7 @@ export const guideQuestions: Record<EnquiryKind, GuideQuestion[]> = {
     { id: "goal", label: "What would you like us to do?", options: ["Diagnose & repair", "Upgrade my computer", "Advise on repair or replacement", "Not sure yet"] },
   ],
   business: [
-    { id: "service", label: "Which service do you need?", options: ["IT Equipment Maintenance", "Printer & Copier Support", "Networking & IT Infrastructure", "CCTV & Security Solutions", "IT Consultancy & Technical Support", "Multiple services / not sure"] },
+    { id: "service", label: "Which service do you need?", options: ["IT Equipment Maintenance", "Printer & Copier Support", "Networking & IT Infrastructure", "CCTV & Security Solutions", "IT Consultancy & Technical Support", "Data Recovery & Backup", "Multiple services / not sure"] },
     { id: "scope", label: "What are you planning?", options: ["A new installation or setup", "Help with an existing issue", "Ongoing maintenance or support", "An assessment or advice", "Not sure yet"] },
   ],
 };

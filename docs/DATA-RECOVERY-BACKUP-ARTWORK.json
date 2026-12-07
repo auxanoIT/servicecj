@@ -1,0 +1,7 @@
+{
+  "mode": "built-in image_gen",
+  "prompt": "Use case: product-mockup. Asset type: transparent cutout for a website Data Recovery & Backup service card. Photorealistic desktop arrangement of a black external backup hard drive connected by a short USB cable to an open silver laptop showing a simple blue folder and circular backup arrow symbol without any words, plus a separate silver 2.5 inch SSD and a compact USB flash drive in front. Navy #08234a and electric blue #0075ed accents, realistic hardware, accurate ports and proportions, professional soft studio lighting, no people, no text or logos, no watermark. All devices fully visible, compact central composition with clear edges and generous transparent padding. Transparent background, soft restrained contact shadows only. Subject should clearly communicate file recovery and backups rather than computer repairs or server networking.",
+  "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1fdc9-4d31-78f2-874d-8f5db455b642\\exec-f2ad879e-acc9-4b5e-945c-db6222290926.png",
+  "output": "public/images/subservices/technical-support--data-recovery-backup-v1.webp",
+  "transparent_background": true
+}

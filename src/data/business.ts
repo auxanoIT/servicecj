@@ -232,6 +232,11 @@ export const serviceGroups = [
         "text": "Operating system and software installation, configuration and troubleshooting."
       },
       {
+        "slug": "data-recovery-backup",
+        "title": "Data Recovery & Backup",
+        "text": "Help with recovering lost or inaccessible files and setting up backups for your important data. Recovery options depend on the device’s condition and assessment."
+      },
+      {
         "slug": "infrastructure-assessment",
         "title": "IT Infrastructure Assessment",
         "text": "Review your existing technology environment and discuss issues, priorities and suitable next steps."

@@ -127,7 +127,7 @@ const seeds: ServiceSeed[] = [
   },
   {
     slug: "technical-support", headline: ["Clear IT advice.", "A practical way forward."],
-    description: "IT consultancy and technical support for everyday issues, software setup and bigger decisions about your technology.", photo: "consultancy", cutout: "consultancy",
+    description: "IT consultancy and technical support for everyday issues, software setup, data recovery, backups and bigger decisions about your technology.", photo: "consultancy", cutout: "consultancy",
     guidanceTitle: "Bring the issue. Or the bigger question.", guidance: [
       ["An everyday technical problem", "Tell us what isn’t working, who is affected and what you have already tried."],
       ["A technology decision", "Discuss your existing systems, priorities and the changes you’re considering."],
@@ -136,7 +136,7 @@ const seeds: ServiceSeed[] = [
     comparisonTitle: "A specific task or ongoing support?", comparisonIntro: "Agree the assistance that fits your requirements.", arrangements: [
       ["Help with a defined issue", "Discuss software installation, troubleshooting or an infrastructure assessment for a specific requirement."],
       ["Support for your team", "Discuss corporate or managed IT support. Coverage, availability and service levels are agreed individually."],
-    ], questions: [q("help", "What do you need support with?", ["Software installation or setup", "Troubleshooting", "IT consultancy", "Infrastructure assessment", "Managed or corporate support", "Not sure yet"]), q("format", "How would you prefer to get help?", ["Remote assistance", "On-site support", "An ongoing arrangement", "Advise me on what’s suitable"])],
+    ], questions: [q("help", "What do you need support with?", ["Software installation or setup", "Troubleshooting", "Data Recovery & Backup", "IT consultancy", "Infrastructure assessment", "Managed or corporate support", "Not sure yet"]), q("format", "How would you prefer to get help?", ["Remote assistance", "On-site support", "An ongoing arrangement", "Advise me on what’s suitable"])],
     quoteHeading: "What would you like help with?", processTitle: "From your question to a practical plan.", steps: [
       ["Explain the requirement", "Tell us about the issue, systems and priorities."], ["Agree an approach", "Review the scope, support method and quotation."], ["Arrange the support", "Confirm timing, access and responsibilities before work starts."],
     ], faqs: [

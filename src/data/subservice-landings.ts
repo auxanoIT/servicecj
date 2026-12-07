@@ -39,6 +39,7 @@ const briefs: Record<string, [string, string, string]> = {
   "remote-onsite-support": ["Technical help where your team works.", "Your premises, affected equipment and issue or installation requirements.", "Visit availability, site access, proposed work and any additional equipment."],
   "remote-support": ["A practical next step, wherever you work.", "Your device, operating system and a description of the issue—never passwords.", "Whether remote assistance is appropriate and the access you approve for the session."],
   "software-support": ["Get your software ready for the work ahead.", "Your software, operating system, device specifications and valid licence details.", "Compatibility, installation, configuration and troubleshooting requirements."],
+  "data-recovery-backup": ["Important files. A practical next step.", "Your device or storage type, what happened and the files you need. Do not send private files or passwords in your enquiry.", "Assessment, feasible recovery options and suitable backup arrangements. Recovery depends on the condition of the storage device and cannot be guaranteed."],
   "infrastructure-assessment": ["Understand your setup. Plan what comes next.", "Your equipment, network environment and operational concerns.", "An agreed assessment scope, findings and practical recommendations."],
   "managed-support": ["Support shaped around your organisation.", "Your sites, systems, working hours and ongoing support needs.", "Coverage, responsibilities, escalation arrangements and individually agreed service levels."],
   "troubleshooting": ["Something’s not right. Let’s investigate.", "Your symptoms, error messages and recent changes. Do not send passwords or sensitive files.", "Assessment, troubleshooting and appropriate next steps for software or malware issues."],
@@ -59,7 +60,11 @@ export const subserviceLandings = serviceGroups.flatMap(group => group.items.map
     faqs: [
       { question: `What should I share about ${item.title.toLowerCase()}?`, answer: brief[1] },
       { question: "What will my quotation cover?", answer: `${brief[2]} Our team will confirm availability, the proposed scope, any assessment charges and costs before you approve.` },
-      ...overview.faq.items.slice(0, 3),
+      ...(item.slug === "data-recovery-backup" ? [
+        { question: "Can lost files always be recovered?", answer: "Recovery depends on what happened, the storage device’s condition and whether the data remains accessible. An assessment is needed before options, costs or timing can be confirmed; successful recovery cannot be guaranteed." },
+        { question: "Can you help set up backups?", answer: "Yes. Tell us which devices and files you need to protect, where you want to keep backups and how often the files change. We’ll discuss suitable backup arrangements and the agreed setup scope." },
+        { question: "Should I upload my files with the enquiry?", answer: "No. Describe the device and issue without sending passwords or private files. Our team will explain any access or equipment arrangements needed for an assessment." },
+      ] : overview.faq.items.slice(0, 3)),
     ],
   };
 }));

@@ -28,7 +28,7 @@ export function filterResourceArticles(articles: ResourceArticle[], query: strin
 }
 export const faqGroups = [
   { id: "buying", title: "Buying & equipment", faqs: [1, 8, 9].map(index => serviceCentreFaqs[index]) },
-  { id: "support", title: "Repairs & support", faqs: [2, 3, 6, 7].map(index => serviceCentreFaqs[index]) },
+  { id: "support", title: "Repairs & support", faqs: [2, 3, 6, 7, 12].map(index => serviceCentreFaqs[index]) },
   { id: "connections", title: "Networking & security", faqs: [4, 5].map(index => serviceCentreFaqs[index]) },
   { id: "requests", title: "Requests & visits", faqs: [0, 10, 11].map(index => serviceCentreFaqs[index]) },
 ];

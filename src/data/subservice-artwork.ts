@@ -1,5 +1,9 @@
 // One explicit, service-specific image for every subservice. No shared category fallback.
 export const subserviceArtwork: Record<string, { image: string; alt: string }> = {
+  "technical-support/data-recovery-backup": {
+    "image": "/images/subservices/technical-support--data-recovery-backup-v1.webp",
+    "alt": "Laptop with a backup symbol alongside an external hard drive, SSD and USB flash drive"
+  },
   "equipment-supply/laptops-desktops": {
     "image": "/images/hero-services/sales-v1.webp",
     "alt": "Silver laptop and desktop computer with blue screens"

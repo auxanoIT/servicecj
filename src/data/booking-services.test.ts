@@ -30,4 +30,13 @@ test("existing service links preselect the correct form", () => {
   assert.equal(serviceForRequest("CCTV camera installation"), "cctv-security");
   assert.equal(serviceForRequest("computer-upgrades"), "repairs-maintenance");
   assert.equal(serviceForRequest("technical-support"), "technical-support");
+  assert.equal(serviceForRequest("data-recovery-backup"), "technical-support");
+});
+
+test("data recovery and backup enquiries retain the selected IT support requirement", () => {
+  const support = bookingServices.find(service => service.id === "technical-support")!;
+  assert.ok(support.fields.find(field => field.id === "help")?.options?.includes("Data Recovery & Backup"));
+  const message = buildBookingMessage("technical-support", { help: "Data Recovery & Backup" }, "External drive files are inaccessible", "Ikeja", "Within a week");
+  assert.ok(message.includes("Support requirement: Data Recovery & Backup"));
+  assert.ok(message.includes("External drive files are inaccessible"));
 });
