@@ -2,6 +2,7 @@ import { Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
 
 import { SiteLogo } from "@/components/site/site-logo";
+import { BusinessHours } from "@/components/site/business-hours";
 import { serviceGroups } from "@/data/business";
 
 const footerSections = [
@@ -34,6 +35,7 @@ export function SiteFooter() {
           <div className="mt-4 grid gap-3 text-sm text-[#41536c]">
             <div className="flex items-start gap-3"><Phone className="mt-0.5 h-5 w-5 shrink-0 text-[#006cdb]" aria-hidden /><div className="flex flex-wrap gap-x-4 gap-y-2"><a href="tel:+2348064600743" className="hover:text-[#006cdb] hover:underline">0806 460 0743</a><a href="tel:+2348036269542" className="hover:text-[#006cdb] hover:underline">0803 626 9542</a></div></div>
             <a href="mailto:info@servicecentre.com.ng" className="flex w-fit items-center gap-3 break-all hover:text-[#006cdb] hover:underline"><Mail className="h-5 w-5 shrink-0 text-[#006cdb]" aria-hidden />info@servicecentre.com.ng</a>
+            <BusinessHours />
           </div>
         </div>
         <div className="grid gap-6 sm:grid-cols-3">

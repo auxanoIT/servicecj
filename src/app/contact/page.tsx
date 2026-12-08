@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { CheckCircle2, Mail, MapPin, MessageSquare, MessagesSquare, Phone } from "lucide-react";
 import { BookingForm } from "@/components/contact/booking-form";
+import { BusinessHours } from "@/components/site/business-hours";
 import styles from "@/components/contact/booking-page.module.css";
 import { buildMetadata } from "@/lib/seo";
 import { breadcrumbJsonLd } from "@/lib/seo";
@@ -17,7 +18,7 @@ export default async function ContactPage({ searchParams }: { searchParams?: Pro
  <div className={styles.layout}>
  <aside className={styles.sidebar} aria-label="Contact our team">
  <div className={styles.talkCard}><div className={styles.talkContent}><h2>Prefer to talk?</h2><a href="tel:+2348064600743"><Phone size={23} aria-hidden /><span>0806 460 0743</span></a><a href="tel:+2348036269542"><Phone size={23} aria-hidden /><span>0803 626 9542</span></a><a href="mailto:info@servicecentre.com.ng" className={styles.email}><Mail size={23} aria-hidden /><span>info@servicecentre.com.ng</span></a><a href="tel:+2348064600743" className={styles.callButton}>Call our team</a></div><div className={styles.adviserImage}><Image src="/images/contact/service-adviser-v1.webp" alt="A friendly technology adviser at a computer service desk" fill sizes="(max-width: 760px) 100vw, 400px" /></div></div>
- <div className={styles.visitCard}><h2><MapPin size={29} aria-hidden />Visit Service Centre</h2><address>{address}</address><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`} target="_blank" rel="noopener noreferrer">Get directions</a></div>
+ <div className={styles.visitCard}><h2><MapPin size={29} aria-hidden />Visit Service Centre</h2><address>{address}</address><BusinessHours className="mt-5 border-t border-[#d6e2ef] pt-5" /><a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(address)}`} target="_blank" rel="noopener noreferrer">Get directions</a></div>
  </aside>
  <BookingForm context={context}/>
  </div>

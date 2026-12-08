@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 import { getSiteUrl } from "@/lib/utils";
-import { site, canonicalUrl, isSiteIndexable } from "@/lib/site-config";
+import { site, canonicalUrl, isSiteIndexable, businessHoursSpecification } from "@/lib/site-config";
 
 type SeoOptions = {
   title: string;
@@ -56,7 +56,7 @@ export function buildMetadata({
   };
 }
 
-export function organizationJsonLd(){const siteUrl='https://servicecentre.com.ng';return {'@context':'https://schema.org','@type':['Organization','ComputerStore'],'@id':siteUrl+'/#organization',name:'Service Centre NG Limited',url:siteUrl,logo:new URL('/brand/service-centre-refined-v1.png',siteUrl).toString(),email:'info@servicecentre.com.ng',telephone:'+2348064600743',address:{'@type':'PostalAddress',streetAddress:'Plot 131, Block B, 2nd Floor, Suite 17, Alausa Shopping Mall, Obafemi Awolowo Way',addressLocality:'Ikeja',addressRegion:'Lagos',addressCountry:'NG'},areaServed:'Nigeria',contactPoint:{'@type':'ContactPoint',contactType:'sales and technical support',email:'info@servicecentre.com.ng',telephone:'+2348064600743',areaServed:'NG'}}}
+export function organizationJsonLd(){const siteUrl='https://servicecentre.com.ng';return {'@context':'https://schema.org','@type':['Organization','ComputerStore'],'@id':siteUrl+'/#organization',name:'Service Centre NG Limited',url:siteUrl,logo:new URL('/brand/service-centre-refined-v1.png',siteUrl).toString(),email:'info@servicecentre.com.ng',telephone:'+2348064600743',openingHoursSpecification:businessHoursSpecification,address:{'@type':'PostalAddress',streetAddress:'Plot 131, Block B, 2nd Floor, Suite 17, Alausa Shopping Mall, Obafemi Awolowo Way',addressLocality:'Ikeja',addressRegion:'Lagos',addressCountry:'NG'},areaServed:'Nigeria',contactPoint:{'@type':'ContactPoint',contactType:'sales and technical support',email:'info@servicecentre.com.ng',telephone:'+2348064600743',areaServed:'NG'}}}
 export function websiteJsonLd(){return {'@context':'https://schema.org','@type':'WebSite','@id':'https://servicecentre.com.ng/#website',name:'Service Centre NG Limited',url:'https://servicecentre.com.ng',inLanguage:'en-NG',publisher:{'@id':'https://servicecentre.com.ng/#organization'}}}
 
 export function productJsonLd(product: {
