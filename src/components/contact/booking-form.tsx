@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Check, CheckCircle2, ChevronDown, Headphones, Laptop, Loader2, Network, Printer, ShieldCheck, Wrench, Settings } from "lucide-react";
 import { bookingServices, buildBookingMessage, serviceForRequest } from "@/data/booking-services";
+import { trackLead } from "@/lib/analytics";
 import styles from "./booking-page.module.css";
 
 const icons = [Laptop, Wrench, Settings, Printer, Network, ShieldCheck, Headphones];
@@ -40,6 +41,7 @@ export function BookingForm({ context = "" }: { context?: string }) {
       const result = await response.json().catch(() => null);
       if (!response.ok) throw new Error(result?.error?.message || "We couldn’t send your enquiry. Please try again or call our team.");
       setReference(result?.submission?.id ?? result?.data?.submission?.id ?? "");
+      trackLead("service_booking", service.id);
       setStatus("success");
     } catch (reason) { setError(reason instanceof Error ? reason.message : "Please try again."); setStatus("error"); }
   }

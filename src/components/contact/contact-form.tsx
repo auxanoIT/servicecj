@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
+import { trackLead } from "@/lib/analytics";
 
 type ContactFormProps = {
   defaultSubject?: string;
@@ -46,6 +47,7 @@ export function ContactForm({ defaultSubject = "", defaultMessage = "", guided =
       }
 
       form.reset();
+      trackLead("contact_quote");
       setMessage("");
       setSubject("");
       setState("success");
